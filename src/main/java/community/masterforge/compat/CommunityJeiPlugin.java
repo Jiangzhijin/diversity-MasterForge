@@ -337,7 +337,8 @@ public final class CommunityJeiPlugin implements IModPlugin {
             armorRecipes.add(new ProductionCategory.Entry(id("armor/assembly/" + slot), pattern,
                 List.of(components.getFirst()), armor, ItemStack.EMPTY).requiring(components.subList(1, 3)));
             for (var reagent : List.of(Items.RABBIT_FOOT, Items.FEATHER, Items.GOLDEN_CARROT, Items.TURTLE_SCUTE,
-                    Items.PRISMARINE_SHARD, Items.PRISMARINE_CRYSTALS, Items.SUGAR)) {
+                    Items.PRISMARINE_SHARD, Items.PRISMARINE_CRYSTALS, Items.SUGAR, Items.IRON_BLOCK, Items.BLAZE_POWDER,
+                    Items.OBSIDIAN, Items.ARROW)) {
                 var input = reagent.getDefaultInstance();
                 var upgraded = community.masterforge.tool.ModularArmor.applyArmorUpgrade(CraftingInput.of(2, 1, List.of(armor, input)));
                 if (!upgraded.isEmpty()) {

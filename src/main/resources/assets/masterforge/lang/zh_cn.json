@@ -2211,5 +2211,9 @@
   "modifier.masterforge.respiration": "水下呼吸",
   "modifier.masterforge.aqua_affinity": "水下速掘",
   "modifier.masterforge.depth_strider": "深海探索者",
-  "modifier.masterforge.swiftness": "迅捷"
+  "modifier.masterforge.swiftness": "迅捷",
+  "modifier.masterforge.protection": "保护",
+  "modifier.masterforge.fire_protection": "火焰保护",
+  "modifier.masterforge.blast_protection": "爆炸保护",
+  "modifier.masterforge.projectile_protection": "弹射物保护"
 }

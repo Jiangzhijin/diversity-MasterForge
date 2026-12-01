@@ -59,6 +59,10 @@ public final class MetalFormCheck {
         check(insert(fill, gold, 1000) == 144, "gem template did not cap at one ingot");
         finish(table);
         check(table.take().is(MasterForge.GEM_CAST.get()) && table.take().isEmpty(), "gem cast did not consume the template");
+        check(insert(fill, gold, 1000) == 144, "blank cast did not cap at one ingot");
+        finish(table);
+        check(table.take().is(MasterForge.BLANK_GOLD_CAST.get()) && table.take().isEmpty(),
+            "empty table did not yield one blank gold cast");
         System.out.println("METAL_FORMS_CHECK_PASSED: gold masters, exact 16/144/576 mB, reusable molds and conserved remelting");
     }
 

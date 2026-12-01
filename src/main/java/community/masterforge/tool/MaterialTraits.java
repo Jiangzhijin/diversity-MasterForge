@@ -190,6 +190,14 @@ public final class MaterialTraits {
         if(extra != 0F) event.setAmount(Math.max(0, event.getAmount() + extra));
     }
 
+    @SubscribeEvent
+    public static void protectWithArmor(LivingDamageEvent.Pre event) {
+        float damage = event.getNewDamage();
+        if (damage <= 0F) return;
+        float protection = ModularArmor.damageProtection(event.getEntity(), event.getSource());
+        if (protection > 0F) event.setNewDamage(damage * (1F - protection));
+    }
+
     static float damageBonus(ItemStack weapon, Sources traits, LivingEntity attacker, LivingEntity target, float damage) {
         float extra = 0F;
         if(traits.head(Material.MAGMASLIME) && target.isOnFire()) extra += damage * .35F;

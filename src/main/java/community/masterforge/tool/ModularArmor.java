@@ -255,12 +255,35 @@ public final class ModularArmor extends Item {
         var choices = switch (type) {
             case HELMET -> java.util.List.of(ToolModifiers.Upgrade.NIGHT_VISION, ToolModifiers.Upgrade.RESPIRATION,
                 ToolModifiers.Upgrade.AQUA_AFFINITY);
+            case CHESTPLATE -> java.util.List.of(ToolModifiers.Upgrade.PROTECTION, ToolModifiers.Upgrade.FIRE_PROTECTION,
+                ToolModifiers.Upgrade.BLAST_PROTECTION, ToolModifiers.Upgrade.PROJECTILE_PROTECTION);
             case LEGGINGS -> java.util.List.of(ToolModifiers.Upgrade.SWIFTNESS);
             case BOOTS -> java.util.List.of(ToolModifiers.Upgrade.HIGH_STEP, ToolModifiers.Upgrade.FALL_CUSHION,
                 ToolModifiers.Upgrade.DEPTH_STRIDER);
             default -> java.util.List.<ToolModifiers.Upgrade>of();
         };
         return choices.stream().filter(upgrade -> reagent.is(upgrade.ingredient.get())).findFirst().orElse(null);
+    }
+
+    static float damageProtection(net.minecraft.world.entity.LivingEntity wearer,
+                                  net.minecraft.world.damagesource.DamageSource source) {
+        var stack = wearer.getItemBySlot(EquipmentSlot.CHEST);
+        if (!stack.is(MasterForge.FORGED_CHESTPLATE.get()) || stack.getOrDefault(MasterForge.BROKEN.get(), false)
+                || source.is(net.minecraft.tags.DamageTypeTags.BYPASSES_INVULNERABILITY)
+                || source.is(net.minecraft.tags.DamageTypeTags.BYPASSES_ENCHANTMENTS)) return 0F;
+        var modifiers = ToolModifiers.of(stack);
+        int general = modifiers.points(ToolModifiers.Upgrade.PROTECTION);
+        int specialized = 0;
+        if (source.is(net.minecraft.tags.DamageTypeTags.IS_FIRE)) {
+            specialized = Math.max(specialized, modifiers.points(ToolModifiers.Upgrade.FIRE_PROTECTION));
+        }
+        if (source.is(net.minecraft.tags.DamageTypeTags.IS_EXPLOSION)) {
+            specialized = Math.max(specialized, modifiers.points(ToolModifiers.Upgrade.BLAST_PROTECTION));
+        }
+        if (source.is(net.minecraft.tags.DamageTypeTags.IS_PROJECTILE)) {
+            specialized = Math.max(specialized, modifiers.points(ToolModifiers.Upgrade.PROJECTILE_PROTECTION));
+        }
+        return Math.clamp(general * 0.04F + specialized * 0.08F, 0F, 0.24F);
     }
 
     static void toggleNightVision(net.minecraft.server.level.ServerPlayer player) {

@@ -857,6 +857,27 @@ public final class PartProductionCheck {
         check(bootAttributes.compute(Attributes.STEP_HEIGHT, 0, EquipmentSlot.FEET) == 0.5
             && bootAttributes.compute(Attributes.SAFE_FALL_DISTANCE, 0, EquipmentSlot.FEET) == 1,
             "equipped boot modifiers did not retain both budgets and attributes");
+        var chestplate = community.masterforge.tool.ModularArmor.assembleAtStation(CraftingInput.of(3, 1, armorParts), 1);
+        var fireproof = community.masterforge.tool.ModularArmor.applyArmorUpgrade(CraftingInput.of(2, 1,
+            List.of(chestplate, Items.BLAZE_POWDER.getDefaultInstance())));
+        var wearer = EntityTypes.ZOMBIE.create(level, EntitySpawnReason.COMMAND);
+        wearer.setItemSlot(EquipmentSlot.CHEST, fireproof);
+        var fireDamage = new net.neoforged.neoforge.event.entity.living.LivingDamageEvent.Pre(wearer,
+            new net.neoforged.neoforge.common.damagesource.DamageContainer(level.damageSources().onFire(), 10));
+        community.masterforge.tool.MaterialTraits.protectWithArmor(fireDamage);
+        check(Math.abs(fireDamage.getNewDamage() - 9.2F) < 0.001F, "fire protection did not match incoming damage");
+        var genericDamage = new net.neoforged.neoforge.event.entity.living.LivingDamageEvent.Pre(wearer,
+            new net.neoforged.neoforge.common.damagesource.DamageContainer(level.damageSources().generic(), 10));
+        community.masterforge.tool.MaterialTraits.protectWithArmor(genericDamage);
+        check(genericDamage.getNewDamage() == 10, "fire protection reduced unrelated damage");
+
+        var orb = new net.minecraft.world.entity.ExperienceOrb(level, player.getX() + 1.4, player.getY(), player.getZ(), 1);
+        orb.setDeltaMovement(net.minecraft.world.phys.Vec3.ZERO);
+        level.addFreshEntity(orb);
+        new community.masterforge.tool.MagneticEffect().applyEffectTick(level, player, 0);
+        check(orb.getDeltaMovement().x < 0, "magnetic effect did not attract an experience orb");
+        orb.discard();
+
         var hammer = MasterForge.createTool(new ToolComposition(Material.IRON, Material.WOOD, Material.PAPER)
             .withFourth(Material.PAPER), ToolType.HAMMER);
         for(int n = 0; n < 5; n++) hammer = modify(hammer, new ItemStack(MasterForge.REINFORCEMENT.get()));
