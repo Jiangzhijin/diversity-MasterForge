@@ -61,6 +61,11 @@ public record ToolModifiers(Map<Upgrade, Integer> progress) {
         HARVEST_HEIGHT("harvestheight", 1, 1, () -> MasterForge.EXPANDER_HEIGHT.get(), null, 0),
         HIGH_STEP("high_step", 1, 1, () -> Items.RABBIT_FOOT, null, 0),
         FALL_CUSHION("fall_cushion", 1, 3, () -> Items.FEATHER, null, 0),
+        NIGHT_VISION("night_vision", 1, 1, () -> Items.GOLDEN_CARROT, null, 0),
+        RESPIRATION("respiration", 1, 3, () -> Items.TURTLE_SCUTE, null, 0),
+        AQUA_AFFINITY("aqua_affinity", 1, 1, () -> Items.PRISMARINE_SHARD, null, 0),
+        DEPTH_STRIDER("depth_strider", 1, 3, () -> Items.PRISMARINE_CRYSTALS, null, 0),
+        SWIFTNESS("swiftness", 1, 3, () -> Items.SUGAR, null, 0),
         CREATIVE("creative", 1, 99, () -> MasterForge.CREATIVE_MODIFIER.get(), null, 0);
 
         public final String id;
@@ -90,19 +95,24 @@ public record ToolModifiers(Map<Upgrade, Integer> progress) {
         public int maximum() { return this == LUCK ? 360 : perLevel * levels; }
         public int slots(int points) {
             return switch(this) {
-                case SOULBOUND, CREATIVE, HARVEST_WIDTH, HARVEST_HEIGHT, SILKTOUCH, BLASTING, GLOWING, HIGH_STEP -> 0;
+                case SOULBOUND, CREATIVE, HARVEST_WIDTH, HARVEST_HEIGHT, SILKTOUCH, BLASTING, GLOWING, HIGH_STEP, NIGHT_VISION -> 0;
                 case LUCK -> points > 0 ? 1 : 0;
                 default -> level(points);
             };
         }
         int abilitySlots(int points) {
             return switch (this) {
-                case SILKTOUCH, BLASTING, GLOWING, HIGH_STEP -> points > 0 ? 1 : 0;
+                case SILKTOUCH, BLASTING, GLOWING, HIGH_STEP, NIGHT_VISION -> points > 0 ? 1 : 0;
                 default -> 0;
             };
         }
 
-        boolean armorOnly() { return this == HIGH_STEP || this == FALL_CUSHION; }
+        boolean armorOnly() {
+            return switch (this) {
+                case HIGH_STEP, FALL_CUSHION, NIGHT_VISION, RESPIRATION, AQUA_AFFINITY, DEPTH_STRIDER, SWIFTNESS -> true;
+                default -> false;
+            };
+        }
 
         int level(int points) { return Math.ceilDiv(points, perLevel); }
 

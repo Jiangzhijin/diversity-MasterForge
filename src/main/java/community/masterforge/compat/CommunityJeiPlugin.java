@@ -336,6 +336,16 @@ public final class CommunityJeiPlugin implements IModPlugin {
             if (armor.isEmpty()) continue;
             armorRecipes.add(new ProductionCategory.Entry(id("armor/assembly/" + slot), pattern,
                 List.of(components.getFirst()), armor, ItemStack.EMPTY).requiring(components.subList(1, 3)));
+            for (var reagent : List.of(Items.RABBIT_FOOT, Items.FEATHER, Items.GOLDEN_CARROT, Items.TURTLE_SCUTE,
+                    Items.PRISMARINE_SHARD, Items.PRISMARINE_CRYSTALS, Items.SUGAR)) {
+                var input = reagent.getDefaultInstance();
+                var upgraded = community.masterforge.tool.ModularArmor.applyArmorUpgrade(CraftingInput.of(2, 1, List.of(armor, input)));
+                if (!upgraded.isEmpty()) {
+                    String path = BuiltInRegistries.ITEM.getKey(reagent).getPath();
+                    examples.add(new ProductionCategory.Entry(id("armor/upgrade/" + slot + "/" + path), armor,
+                        List.of(input), upgraded, ItemStack.EMPTY));
+                }
+            }
             var star = Items.NETHER_STAR.getDefaultInstance();
             var soulbound = community.masterforge.tool.ModularArmor.applySoulbound(CraftingInput.of(2, 1, List.of(armor, star)));
             if (!soulbound.isEmpty()) {

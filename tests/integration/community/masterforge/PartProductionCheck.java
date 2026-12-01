@@ -834,7 +834,7 @@ public final class PartProductionCheck {
             MasterForge.part(Material.IRON, Kind.ARMOR_PLATE), MasterForge.part(Material.WOOD, Kind.ARMOR_LINING));
         var helmet = community.masterforge.tool.ModularArmor.assembleAtStation(CraftingInput.of(3, 1, armorParts), 0);
         var armorStation = new community.masterforge.station.ToolStationMenu(13, player.getInventory());
-        armorStation.getSlot(0).set(helmet);
+        armorStation.getSlot(0).set(helmet.copy());
         armorStation.getSlot(1).set(Items.SLIME_BALL.getDefaultInstance());
         armorStation.clicked(armorStation.inputCount(), 0, ContainerInput.PICKUP, player);
         var shieldedArmor = armorStation.getCarried();
@@ -844,6 +844,19 @@ public final class PartProductionCheck {
         check(shieldedArmor.getDamageValue() == 2 && !shieldedArmor.has(MasterForge.OVERSLIME.get()),
             "armor overslime did not absorb wear before durability");
 
+        var vision = community.masterforge.tool.ModularArmor.applyArmorUpgrade(CraftingInput.of(2, 1,
+            List.of(helmet, Items.GOLDEN_CARROT.getDefaultInstance())));
+        check(ToolModifiers.of(vision).points(ToolModifiers.Upgrade.NIGHT_VISION) == 1
+            && ToolModifiers.of(vision).used() == 0, "night vision did not use a separate ability slot");
+        var boots = community.masterforge.tool.ModularArmor.assembleAtStation(CraftingInput.of(3, 1, armorParts), 3);
+        var highStep = community.masterforge.tool.ModularArmor.applyArmorUpgrade(CraftingInput.of(2, 1,
+            List.of(boots, Items.RABBIT_FOOT.getDefaultInstance())));
+        var cushioned = community.masterforge.tool.ModularArmor.applyArmorUpgrade(CraftingInput.of(2, 1,
+            List.of(highStep, Items.FEATHER.getDefaultInstance())));
+        var bootAttributes = cushioned.get(DataComponents.ATTRIBUTE_MODIFIERS);
+        check(bootAttributes.compute(Attributes.STEP_HEIGHT, 0, EquipmentSlot.FEET) == 0.5
+            && bootAttributes.compute(Attributes.SAFE_FALL_DISTANCE, 0, EquipmentSlot.FEET) == 1,
+            "equipped boot modifiers did not retain both budgets and attributes");
         var hammer = MasterForge.createTool(new ToolComposition(Material.IRON, Material.WOOD, Material.PAPER)
             .withFourth(Material.PAPER), ToolType.HAMMER);
         for(int n = 0; n < 5; n++) hammer = modify(hammer, new ItemStack(MasterForge.REINFORCEMENT.get()));

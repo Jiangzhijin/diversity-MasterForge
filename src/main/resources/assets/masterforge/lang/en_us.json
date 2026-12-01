@@ -2185,5 +2185,13 @@
   "tooltip.masterforge.ability_slots": "Ability slots remaining: %s / %s",
   "modifier.masterforge.high_step": "High Step",
   "modifier.masterforge.fall_cushion": "Fall Cushion",
-  "tooltip.masterforge.shift_details": "Hold Shift for material and slot details"
+  "tooltip.masterforge.shift_details": "Hold Shift for material and slot details",
+  "key.masterforge.night_vision": "Toggle helmet night vision",
+  "message.masterforge.vision_enabled": "Helmet night vision enabled",
+  "message.masterforge.vision_disabled": "Helmet night vision disabled",
+  "modifier.masterforge.night_vision": "Night Vision",
+  "modifier.masterforge.respiration": "Respiration",
+  "modifier.masterforge.aqua_affinity": "Aqua Affinity",
+  "modifier.masterforge.depth_strider": "Depth Strider",
+  "modifier.masterforge.swiftness": "Swiftness"
 }

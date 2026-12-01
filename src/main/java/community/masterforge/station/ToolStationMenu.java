@@ -172,8 +172,8 @@ public final class ToolStationMenu extends AbstractContainerMenu {
         if (armorForge || contents.stream().anyMatch(stack -> stack.getItem() instanceof ModularArmor)) {
             var armor = ModularArmor.assemble(crafting);
             if (!armor.isEmpty()) return named(armor);
-            var bootUpgrade = ModularArmor.applyBootUpgrade(crafting);
-            if (!bootUpgrade.isEmpty()) return named(bootUpgrade);
+            var armorUpgrade = ModularArmor.applyArmorUpgrade(crafting);
+            if (!armorUpgrade.isEmpty()) return named(armorUpgrade);
             var upgradedArmor = ModularArmor.applySoulbound(crafting);
             return named(upgradedArmor.isEmpty() ? ModularArmor.repair(crafting) : upgradedArmor);
         }

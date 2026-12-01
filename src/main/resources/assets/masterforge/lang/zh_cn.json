@@ -2203,5 +2203,13 @@
   "tooltip.masterforge.ability_slots": "剩余能力槽：%s / %s",
   "modifier.masterforge.high_step": "高步幅",
   "modifier.masterforge.fall_cushion": "落地缓冲",
-  "tooltip.masterforge.shift_details": "按住 Shift 查看材质与槽位详情"
+  "tooltip.masterforge.shift_details": "按住 Shift 查看材质与槽位详情",
+  "key.masterforge.night_vision": "切换头盔夜视",
+  "message.masterforge.vision_enabled": "已开启头盔夜视",
+  "message.masterforge.vision_disabled": "已关闭头盔夜视",
+  "modifier.masterforge.night_vision": "夜视",
+  "modifier.masterforge.respiration": "水下呼吸",
+  "modifier.masterforge.aqua_affinity": "水下速掘",
+  "modifier.masterforge.depth_strider": "深海探索者",
+  "modifier.masterforge.swiftness": "迅捷"
 }

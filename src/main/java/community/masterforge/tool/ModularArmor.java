@@ -123,6 +123,9 @@ public final class ModularArmor extends Item {
         result.set(DataComponents.MAX_DAMAGE, 5 * armor.type.getDurability(durabilityGrade));
         result.set(MasterForge.ARMOR_DURABILITY_UPGRADED.get(), true);
         result.set(MasterForge.MODIFIERS.get(), ToolModifiers.of(shell));
+        if (reforge && shell.has(MasterForge.ARMOR_VISION.get())) {
+            result.set(MasterForge.ARMOR_VISION.get(), shell.get(MasterForge.ARMOR_VISION.get()));
+        }
         if (reforge && shell.has(MasterForge.OVERSLIME.get())) {
             result.set(MasterForge.OVERSLIME.get(), shell.get(MasterForge.OVERSLIME.get()));
         }
@@ -177,6 +180,17 @@ public final class ModularArmor extends Item {
             attributes.add(Attributes.SAFE_FALL_DISTANCE,
                 new AttributeModifier(id, cushion, AttributeModifier.Operation.ADD_VALUE), slot);
         }
+        int respiration = modifiers.points(ToolModifiers.Upgrade.RESPIRATION);
+        if (respiration > 0) attributes.add(Attributes.OXYGEN_BONUS,
+            new AttributeModifier(id, respiration, AttributeModifier.Operation.ADD_VALUE), slot);
+        if (modifiers.points(ToolModifiers.Upgrade.AQUA_AFFINITY) > 0) attributes.add(Attributes.SUBMERGED_MINING_SPEED,
+            new AttributeModifier(id, 0.8, AttributeModifier.Operation.ADD_VALUE), slot);
+        int depth = modifiers.points(ToolModifiers.Upgrade.DEPTH_STRIDER);
+        if (depth > 0) attributes.add(Attributes.WATER_MOVEMENT_EFFICIENCY,
+            new AttributeModifier(id, depth / 3.0, AttributeModifier.Operation.ADD_VALUE), slot);
+        int swiftness = modifiers.points(ToolModifiers.Upgrade.SWIFTNESS);
+        if (swiftness > 0) attributes.add(Attributes.MOVEMENT_SPEED,
+            new AttributeModifier(id, swiftness * 0.03, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL), slot);
         stack.set(DataComponents.ATTRIBUTE_MODIFIERS, attributes.build());
     }
 
@@ -211,30 +225,56 @@ public final class ModularArmor extends Item {
         return result;
     }
 
-    public static ItemStack applyBootUpgrade(CraftingInput input) {
+    public static ItemStack applyArmorUpgrade(CraftingInput input) {
         var items = input.items().stream().filter(stack -> !stack.isEmpty()).toList();
         if (items.size() != 2) return ItemStack.EMPTY;
-        var boots = items.getFirst().is(MasterForge.FORGED_BOOTS.get()) ? items.getFirst() : items.getLast();
-        var reagent = boots == items.getFirst() ? items.getLast() : items.getFirst();
-        if (!boots.is(MasterForge.FORGED_BOOTS.get()) || boots.getOrDefault(MasterForge.BROKEN.get(), false)) return ItemStack.EMPTY;
-        var parts = boots.get(MasterForge.COMPOSITION.get());
+        var stack = items.getFirst().getItem() instanceof ModularArmor ? items.getFirst() : items.getLast();
+        var reagent = stack == items.getFirst() ? items.getLast() : items.getFirst();
+        if (!(stack.getItem() instanceof ModularArmor armor)
+                || stack.getOrDefault(MasterForge.BROKEN.get(), false)) return ItemStack.EMPTY;
+        var parts = stack.get(MasterForge.COMPOSITION.get());
         if (parts == null) return ItemStack.EMPTY;
-        var upgrade = reagent.is(Items.RABBIT_FOOT) ? ToolModifiers.Upgrade.HIGH_STEP
-            : reagent.is(Items.FEATHER) ? ToolModifiers.Upgrade.FALL_CUSHION : null;
+        var upgrade = armor.upgradeFor(reagent);
         if (upgrade == null) return ItemStack.EMPTY;
-        var modifiers = ToolModifiers.of(boots);
+        var modifiers = ToolModifiers.of(stack);
         int points = modifiers.points(upgrade);
         if (points >= upgrade.maximum()) return ItemStack.EMPTY;
 
         var progress = new java.util.EnumMap<ToolModifiers.Upgrade, Integer>(ToolModifiers.Upgrade.class);
         progress.putAll(modifiers.progress());
         progress.put(upgrade, points + 1);
-        var result = boots.copyWithCount(1);
+        var result = stack.copyWithCount(1);
         var updated = new ToolModifiers(progress);
-        if (!updated.fits(boots, parts)) return ItemStack.EMPTY;
+        if (!updated.fits(stack, parts)) return ItemStack.EMPTY;
         result.set(MasterForge.MODIFIERS.get(), updated);
-        MasterForge.FORGED_BOOTS.get().updateArmorAttributes(result, parts.binding(), parts.handle());
+        armor.updateArmorAttributes(result, parts.binding(), parts.handle());
         return result;
+    }
+
+    private ToolModifiers.Upgrade upgradeFor(ItemStack reagent) {
+        var choices = switch (type) {
+            case HELMET -> java.util.List.of(ToolModifiers.Upgrade.NIGHT_VISION, ToolModifiers.Upgrade.RESPIRATION,
+                ToolModifiers.Upgrade.AQUA_AFFINITY);
+            case LEGGINGS -> java.util.List.of(ToolModifiers.Upgrade.SWIFTNESS);
+            case BOOTS -> java.util.List.of(ToolModifiers.Upgrade.HIGH_STEP, ToolModifiers.Upgrade.FALL_CUSHION,
+                ToolModifiers.Upgrade.DEPTH_STRIDER);
+            default -> java.util.List.<ToolModifiers.Upgrade>of();
+        };
+        return choices.stream().filter(upgrade -> reagent.is(upgrade.ingredient.get())).findFirst().orElse(null);
+    }
+
+    static void toggleNightVision(net.minecraft.server.level.ServerPlayer player) {
+        var helmet = player.getItemBySlot(EquipmentSlot.HEAD);
+        if (player.isSpectator() || !hasNightVision(helmet)) return;
+        boolean enabled = !helmet.getOrDefault(MasterForge.ARMOR_VISION.get(), false);
+        helmet.set(MasterForge.ARMOR_VISION.get(), enabled);
+        player.sendOverlayMessage(Component.translatable(enabled
+            ? "message.masterforge.vision_enabled" : "message.masterforge.vision_disabled"));
+    }
+
+    private static boolean hasNightVision(ItemStack helmet) {
+        return helmet.is(MasterForge.FORGED_HELMET.get()) && !helmet.getOrDefault(MasterForge.BROKEN.get(), false)
+            && ToolModifiers.of(helmet).points(ToolModifiers.Upgrade.NIGHT_VISION) > 0;
     }
 
     public static ItemStack repair(CraftingInput input) {
@@ -256,6 +296,12 @@ public final class ModularArmor extends Item {
     @Override
     public void inventoryTick(ItemStack stack, net.minecraft.server.level.ServerLevel level,
                               net.minecraft.world.entity.Entity owner, EquipmentSlot slot) {
+        if (slot == EquipmentSlot.HEAD && owner instanceof net.minecraft.server.level.ServerPlayer player
+                && !player.isSpectator() && player.tickCount % 20 == 0
+                && hasNightVision(stack) && stack.getOrDefault(MasterForge.ARMOR_VISION.get(), false)) {
+            player.addEffect(new net.minecraft.world.effect.MobEffectInstance(
+                net.minecraft.world.effect.MobEffects.NIGHT_VISION, 240, 0, true, false, false));
+        }
         updateEquipmentAsset(stack);
         if (stack.has(MasterForge.COMPOSITION.get()) && !stack.has(MasterForge.ARMOR_DURABILITY_UPGRADED.get())) {
             stack.set(DataComponents.MAX_DAMAGE, 5 * stack.getMaxDamage());

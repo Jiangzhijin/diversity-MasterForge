@@ -1000,6 +1000,9 @@ public final class MasterForge {
     public static final Supplier<DataComponentType<Integer>> OVERSLIME = COMPONENTS.register("overslime",
         () -> DataComponentType.<Integer>builder().persistent(com.mojang.serialization.Codec.intRange(0, 50))
             .networkSynchronized(ByteBufCodecs.VAR_INT).build());
+    public static final Supplier<DataComponentType<Boolean>> ARMOR_VISION = COMPONENTS.register("armor_vision",
+        () -> DataComponentType.<Boolean>builder().persistent(com.mojang.serialization.Codec.BOOL)
+            .networkSynchronized(ByteBufCodecs.BOOL).build());
     public static final Supplier<DataComponentType<Boolean>> BROKEN = COMPONENTS.register("broken",
         () -> DataComponentType.<Boolean>builder().persistent(com.mojang.serialization.Codec.BOOL)
             .networkSynchronized(ByteBufCodecs.BOOL).build());
@@ -1812,6 +1815,7 @@ public final class MasterForge {
         bus.addListener(community.masterforge.tool.PackMaterial::register);
         if (net.neoforged.fml.ModList.get().isLoaded("ae2")) community.masterforge.compat.AeRouting.register();
         bus.addListener(community.masterforge.station.StationNamePayload::register);
+        bus.addListener(community.masterforge.tool.ArmorVisionPayload::register);
         bus.addListener((net.neoforged.neoforge.event.entity.RegisterSpawnPlacementsEvent event) ->
             event.register(BLUE_SLIME.get(), net.minecraft.world.entity.SpawnPlacementTypes.ON_GROUND,
                 net.minecraft.world.level.levelgen.Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
