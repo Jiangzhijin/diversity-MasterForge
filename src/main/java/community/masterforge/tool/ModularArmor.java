@@ -288,6 +288,16 @@ public final class ModularArmor extends Item {
         }
         var parts = stack.get(MasterForge.COMPOSITION.get());
         if (parts == null) return;
+        var modifiers = ToolModifiers.of(stack);
+        modifiers.addTooltips(output);
+        output.accept(Component.translatable("tooltip.masterforge.durability",
+            stack.getMaxDamage() - stack.getDamageValue(), stack.getMaxDamage()));
+        if (!ModularTool.showsTooltipDetails(flag)) {
+            output.accept(Component.translatable("tooltip.masterforge.shift_details"));
+            return;
+        }
+        output.accept(modifiers.slots(stack, parts));
+        output.accept(modifiers.abilitySlots(stack));
         output.accept(Component.translatable("tooltip.masterforge.armor_parts",
             parts.head().displayName(), parts.binding().displayName(), parts.handle().displayName()));
         PackTrait.of(parts).forEach(trait -> output.accept(trait.tooltip()));

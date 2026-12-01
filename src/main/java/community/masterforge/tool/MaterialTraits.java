@@ -136,12 +136,12 @@ public final class MaterialTraits {
         if(traits.head(Material.KNIGHTSLIME)) output.accept(tooltip("crumbling"));
         if(traits.has(Material.OBSIDIAN)) output.accept(tooltip("duritos"));
         if(traits.has(Material.PRISMARINE)) output.accept(tooltip("aquadynamic"));
-        if(traits.head(Material.PRISMARINE)) output.accept(tooltip("jagged"));
+        if(traits.head(Material.PRISMARINE) || traits.head(Material.FLINT)) output.accept(tooltip("jagged"));
         if(traits.has(Material.NETHERRACK)) output.accept(tooltip("hellish"));
         if(traits.head(Material.NETHERRACK)) output.accept(tooltip("aridiculous"));
         if(traits.head(Material.COBALT)) output.accept(tooltip("momentum"));
         if(traits.has(Material.COBALT)) output.accept(tooltip("lightweight"));
-        if(traits.head(Material.ARDITE)) output.accept(tooltip("stonebound"));
+        if(traits.head(Material.ARDITE) || traits.head(Material.STONE)) output.accept(tooltip("stonebound"));
         if(traits.has(Material.ARDITE)) output.accept(tooltip("petramor"));
         if(traits.head(Material.MANYULLYN)) output.accept(tooltip("insatiable"));
         if(traits.has(Material.MANYULLYN)) output.accept(tooltip("coldblooded"));
@@ -195,6 +195,7 @@ public final class MaterialTraits {
         if(traits.head(Material.MAGMASLIME) && target.isOnFire()) extra += damage * .35F;
         int wear = weapon.getOrDefault(MasterForge.SHOT_WEAR.get(), weapon.getDamageValue());
         if(traits.head(Material.PRISMARINE)) extra += (float)(Math.log1p(wear / 72D) * 2);
+        if(traits.head(Material.FLINT)) extra += Math.clamp((float) wear / Math.max(1, weapon.getMaxDamage()), 0F, 1F);
         if(traits.has(Material.NETHERRACK) && !target.fireImmune()) extra += 4F;
         if(traits.head(Material.NETHERRACK) && attacker != null) extra += 2F * aridBonus(attacker, attacker.blockPosition());
         if(target.getArmorValue() == 0) extra += damage * 0.05F * crudeLevel(traits);
@@ -389,6 +390,10 @@ public final class MaterialTraits {
                 : state.is(net.minecraft.tags.BlockTags.INCORRECT_FOR_STONE_TOOL) ? 2
                 : state.is(net.minecraft.tags.BlockTags.INCORRECT_FOR_WOODEN_TOOL) ? 1 : 0;
             speed += Math.max(0, ToolModifiers.harvestRank(ToolModifiers.harvestLevel(tool, composition)) - required);
+        }
+        if (traits.head(Material.STONE) && tool.isCorrectToolForDrops(state)) {
+            float wear = (float) tool.getDamageValue() / Math.max(1, tool.getMaxDamage());
+            speed *= 1F + 0.25F * Math.clamp(wear, 0F, 1F);
         }
         if(traits.head(Material.ARDITE) && tool.isCorrectToolForDrops(event.getState())) {
             speed += (float)(Math.log1p(tool.getDamageValue() / 72D) * 2);

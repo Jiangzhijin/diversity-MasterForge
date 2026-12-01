@@ -10,6 +10,9 @@ import net.neoforged.neoforge.client.event.RegisterMenuScreensEvent;
 public final class ClientEvents {
     public ClientEvents(IEventBus bus) {
         community.masterforge.guide.BookDefinition.setClientOpener(GuideBookScreen::open);
+        community.masterforge.tool.ModularTool.setTooltipDetails(() ->
+            com.mojang.blaze3d.platform.InputConstants.isKeyDown(com.mojang.blaze3d.platform.InputConstants.KEY_LSHIFT)
+            || com.mojang.blaze3d.platform.InputConstants.isKeyDown(com.mojang.blaze3d.platform.InputConstants.KEY_RSHIFT));
         bus.addListener(this::screens);
         bus.addListener(this::renderers);
         bus.addListener(this::fluidModels);

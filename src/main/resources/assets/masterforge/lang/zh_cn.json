@@ -2202,5 +2202,6 @@
   "item.masterforge.blaze_head": "烈焰人头颅",
   "tooltip.masterforge.ability_slots": "剩余能力槽：%s / %s",
   "modifier.masterforge.high_step": "高步幅",
-  "modifier.masterforge.fall_cushion": "落地缓冲"
+  "modifier.masterforge.fall_cushion": "落地缓冲",
+  "tooltip.masterforge.shift_details": "按住 Shift 查看材质与槽位详情"
 }

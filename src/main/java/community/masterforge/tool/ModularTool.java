@@ -285,6 +285,16 @@ public class ModularTool extends Item {
         return amount;
     }
 
+    private static java.util.function.BooleanSupplier tooltipDetails = () -> false;
+
+    public static void setTooltipDetails(java.util.function.BooleanSupplier details) {
+        tooltipDetails = details;
+    }
+
+    static boolean showsTooltipDetails(TooltipFlag flag) {
+        return flag.isAdvanced() || tooltipDetails.getAsBoolean();
+    }
+
     static void appendOverslimeTooltip(ItemStack stack, Consumer<Component> output) {
         int shield = stack.getOrDefault(MasterForge.OVERSLIME.get(), 0);
         if (shield > 0) output.accept(Component.translatable("tooltip.masterforge.overslime_charge", shield, 50));
@@ -336,7 +346,7 @@ public class ModularTool extends Item {
             default -> { }
         }
         ToolComposition composition = stack.get(MasterForge.COMPOSITION.get());
-        if(composition != null) {
+        if(composition != null && showsTooltipDetails(flag)) {
             var head = partName(composition.head(), type.head);
             var handle = partName(composition.handle(), type.handle);
             if(type == ToolType.BOLT) output.accept(Component.translatable("tooltip.masterforge.parts", head,
@@ -348,7 +358,7 @@ public class ModularTool extends Item {
             composition.fourth().ifPresent(plate -> output.accept(Component.translatable("tooltip.masterforge.fourth_part",
                 partName(plate, type.parts.get(3)))));
         }
-        if(composition != null) {
+        if(composition != null && showsTooltipDetails(flag)) {
             if(composition.head().fromPack()) {
                 output.accept(Component.translatable("tooltip.masterforge.pack_repair", composition.head().displayName()));
             } else {
@@ -357,7 +367,6 @@ public class ModularTool extends Item {
             MaterialTraits.addTooltips(stack, composition, output);
             if(type == ToolType.CLEAVER) output.accept(Component.translatable("tooltip.masterforge.cleaver_beheading"));
             var modifiers = ToolModifiers.of(stack);
-            modifiers.addTooltips(output);
             int mossLevel = modifiers.points(ToolModifiers.Upgrade.MENDING_MOSS);
             if(mossLevel > 0) output.accept(Component.translatable("tooltip.masterforge.moss_xp",
                 stack.getOrDefault(MasterForge.MOSS_XP.get(), 0), MendingMoss.capacity(mossLevel)));
@@ -365,6 +374,11 @@ public class ModularTool extends Item {
             if(fortified != null) output.accept(Component.translatable("tooltip.masterforge.fortified",
                 fortified.displayName()));
             output.accept(modifiers.slots(stack, composition));
+            output.accept(modifiers.abilitySlots(stack));
+        }
+        if (composition != null) {
+            ToolModifiers.of(stack).addTooltips(output);
+            if (!showsTooltipDetails(flag)) output.accept(Component.translatable("tooltip.masterforge.shift_details"));
         }
         if(stack.getOrDefault(MasterForge.BROKEN.get(), false)) {
             output.accept(Component.translatable("tooltip.masterforge.broken"));
