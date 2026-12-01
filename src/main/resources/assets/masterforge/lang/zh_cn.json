@@ -2195,5 +2195,7 @@
   "material.masterforge.turtle_scute": "海龟鳞甲",
   "fluid_type.masterforge.molten_blazing_blood": "熔融烈焰血",
   "block.masterforge.molten_blazing_blood": "熔融烈焰血",
-  "item.masterforge.molten_blazing_blood_bucket": "烈焰血桶"
+  "item.masterforge.molten_blazing_blood_bucket": "烈焰血桶",
+  "tooltip.masterforge.overslime_charge": "过量黏液护盾：%s / %s",
+  "tooltip.masterforge.armor_broken": "已损坏，使用工位修复以恢复防护"
 }

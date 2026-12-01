@@ -2177,5 +2177,7 @@
   "material.masterforge.turtle_scute": "Turtle Scute",
   "fluid_type.masterforge.molten_blazing_blood": "Molten Blazing Blood",
   "block.masterforge.molten_blazing_blood": "Molten Blazing Blood",
-  "item.masterforge.molten_blazing_blood_bucket": "Blazing Blood Bucket"
+  "item.masterforge.molten_blazing_blood_bucket": "Blazing Blood Bucket",
+  "tooltip.masterforge.overslime_charge": "Overslime: %s / %s",
+  "tooltip.masterforge.armor_broken": "Broken — repair at a forge to restore protection"
 }

@@ -285,6 +285,11 @@ public class ModularTool extends Item {
         return amount;
     }
 
+    static void appendOverslimeTooltip(ItemStack stack, Consumer<Component> output) {
+        int shield = stack.getOrDefault(MasterForge.OVERSLIME.get(), 0);
+        if (shield > 0) output.accept(Component.translatable("tooltip.masterforge.overslime_charge", shield, 50));
+    }
+
     static int absorbOverslime(ItemStack stack, int damage) {
         if (damage <= 0) return damage;
         int shield = stack.getOrDefault(MasterForge.OVERSLIME.get(), 0);
@@ -323,6 +328,7 @@ public class ModularTool extends Item {
     @Override
     public void appendHoverText(ItemStack stack, TooltipContext context, TooltipDisplay display,
                                 Consumer<Component> output, TooltipFlag flag) {
+        appendOverslimeTooltip(stack, output);
         community.masterforge.power.PowerCell.tooltip(stack, output);
         switch (stack.getOrDefault(MasterForge.AE_UPGRADE.get(), 0)) {
             case 1 -> output.accept(Component.translatable("tooltip.masterforge.certus_upgrade"));

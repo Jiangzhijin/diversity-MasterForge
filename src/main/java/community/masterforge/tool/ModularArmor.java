@@ -246,6 +246,10 @@ public final class ModularArmor extends Item {
     @Override
     public void appendHoverText(ItemStack stack, TooltipContext context, TooltipDisplay display,
                                 Consumer<Component> output, TooltipFlag flag) {
+        ModularTool.appendOverslimeTooltip(stack, output);
+        if (stack.getOrDefault(MasterForge.BROKEN.get(), false)) {
+            output.accept(Component.translatable("tooltip.masterforge.armor_broken"));
+        }
         var parts = stack.get(MasterForge.COMPOSITION.get());
         if (parts == null) return;
         output.accept(Component.translatable("tooltip.masterforge.armor_parts",
