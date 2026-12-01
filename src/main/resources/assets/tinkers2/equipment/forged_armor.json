@@ -2,35 +2,62 @@
   "layers": {
     "humanoid": [
       {
-        "texture": "tinkers2:forged_plate",
+        "texture": "tinkers2:forged_core",
         "dyeable": {
-          "color_when_undyed": -3617064
+          "color_when_undyed": 12100498
         }
       },
       {
-        "texture": "tinkers2:forged_hardware"
+        "texture": "tinkers2:forged_plate",
+        "dyeable": {
+          "color_when_undyed": 13160152
+        }
+      },
+      {
+        "texture": "tinkers2:forged_trim",
+        "dyeable": {
+          "color_when_undyed": 7833246
+        }
       }
     ],
     "humanoid_baby": [
       {
-        "texture": "tinkers2:forged_plate",
+        "texture": "tinkers2:forged_core",
         "dyeable": {
-          "color_when_undyed": -3617064
+          "color_when_undyed": 12100498
         }
       },
       {
-        "texture": "tinkers2:forged_hardware"
+        "texture": "tinkers2:forged_plate",
+        "dyeable": {
+          "color_when_undyed": 13160152
+        }
+      },
+      {
+        "texture": "tinkers2:forged_trim",
+        "dyeable": {
+          "color_when_undyed": 7833246
+        }
       }
     ],
     "humanoid_leggings": [
       {
-        "texture": "tinkers2:forged_plate",
+        "texture": "tinkers2:forged_core",
         "dyeable": {
-          "color_when_undyed": -3617064
+          "color_when_undyed": 12100498
         }
       },
       {
-        "texture": "tinkers2:forged_hardware"
+        "texture": "tinkers2:forged_plate",
+        "dyeable": {
+          "color_when_undyed": 13160152
+        }
+      },
+      {
+        "texture": "tinkers2:forged_trim",
+        "dyeable": {
+          "color_when_undyed": 7833246
+        }
       }
     ]
   }

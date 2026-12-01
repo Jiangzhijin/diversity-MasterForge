@@ -13,6 +13,7 @@ public final class ClientEvents {
         bus.addListener(this::screens);
         bus.addListener(this::renderers);
         bus.addListener(this::fluidModels);
+        bus.addListener(ArmorLayerTints::register);
         bus.addListener((net.neoforged.neoforge.client.event.RegisterSelectItemModelPropertyEvent event) ->
             event.register(net.minecraft.resources.Identifier.fromNamespaceAndPath(Tinkers2.MOD_ID, "part_skin"), PartSkin.TYPE));
         bus.addListener((net.neoforged.neoforge.client.event.RegisterRangeSelectItemModelPropertyEvent event) ->

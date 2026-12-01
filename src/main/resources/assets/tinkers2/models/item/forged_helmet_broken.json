@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "tinkers2:item/forged_helmet_core",
+    "layer1": "tinkers2:item/forged_helmet_plate",
+    "layer2": "tinkers2:item/forged_helmet_trim",
+    "layer3": "tinkers2:item/forged_helmet_fracture"
+  }
+}

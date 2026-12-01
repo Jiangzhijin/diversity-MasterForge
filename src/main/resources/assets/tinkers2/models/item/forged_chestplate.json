@@ -1,6 +1,8 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "tinkers2:item/forged_chestplate"
+    "layer0": "tinkers2:item/forged_chestplate_core",
+    "layer1": "tinkers2:item/forged_chestplate_plate",
+    "layer2": "tinkers2:item/forged_chestplate_trim"
   }
 }

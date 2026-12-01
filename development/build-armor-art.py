@@ -59,12 +59,22 @@ for layer in ('humanoid', 'humanoid_baby', 'humanoid_leggings'):
         cuboid(base,hardware,0,16,4,12,4,'legging')
     atlases[layer] = (base, hardware)
     root = assets / 'textures/entity/equipment' / layer
-    png(root/'forged_plate.png',64,32,base)
-    png(root/'forged_hardware.png',64,32,hardware)
+    core, plates, trim = {}, {}, {}
+    for xy, pixel in base.items():
+        gray = pixel[0]
+        if xy in hardware or gray in (112, 116, 225):
+            trim[xy] = (gray, gray, gray, 255)
+        elif gray == 242 or (xy[0] % 4 == 2 and xy[1] % 8 in (2, 3, 4)):
+            core[xy] = pixel
+        else:
+            plates[xy] = pixel
+    for name, pixels in (('core', core), ('plate', plates), ('trim', trim)):
+        png(root/f'forged_{name}.png',64,32,pixels)
 
-dye = {'color_when_undyed': -3617064}
-layers = {k:[{'texture':'tinkers2:forged_plate','dyeable':dye},{'texture':'tinkers2:forged_hardware'}]
-          for k in ('humanoid','humanoid_baby','humanoid_leggings')}
+layers = {layer: [
+    {'texture': f'tinkers2:forged_{name}', 'dyeable': {'color_when_undyed': color}}
+    for name, color in (('core', 0xb8a392), ('plate', 0xc8ced8), ('trim', 0x77869e))
+] for layer in atlases}
 (assets/'equipment/forged_armor.json').write_text(json.dumps({'layers':layers},indent=2)+'\n')
 rows = {
     'helmet': [(5,2,6,1),(3,3,10,3),(2,6,12,3),(2,9,3,4),(11,9,3,4),(5,11,6,2)],
@@ -79,9 +89,33 @@ for name, regions in rows.items():
         shade=230 if (x-1,y) not in shape or (x,y-1) not in shape else 120 if (x+1,y) not in shape or (x,y+1) not in shape or y in (7,10) else 190+(x+y)%4*10
         px[x,y]=(shade,shade,shade,255)
     key='forged_'+name
-    png(assets/'textures/item'/f'{key}.png',16,16,px)
-    (assets/'models/item'/f'{key}.json').write_text(json.dumps({'parent':'minecraft:item/generated','textures':{'layer0':f'tinkers2:item/{key}'}}, indent=2)+'\n')
-    (assets/'items'/f'{key}.json').write_text(json.dumps({'model':{'type':'minecraft:model','model':f'tinkers2:item/{key}','tints':[{'type':'minecraft:dye','default':0xc8ced8}]}},indent=2)+'\n')
+    masks = [{}, {}, {}]
+    fracture = {}
+    for (x, y), pixel in px.items():
+        edge = any((x+dx,y+dy) not in shape for dx,dy in ((1,0),(-1,0),(0,1),(0,-1)))
+        layer = 2 if edge else 0 if (x + y) % 4 == 0 else 1
+        masks[layer][x,y] = pixel
+        if x == 6 + (y % 5) and 4 <= y <= 11:
+            fracture[x,y] = (32, 20, 18, 255)
+    textures = {}
+    for index, (part, pixels) in enumerate(zip(('core', 'plate', 'trim'), masks)):
+        png(assets/'textures/item'/f'{key}_{part}.png',16,16,pixels)
+        textures[f'layer{index}'] = f'tinkers2:item/{key}_{part}'
+    png(assets/'textures/item'/f'{key}_fracture.png',16,16,fracture)
+    for broken in (False, True):
+        model = key + ('_broken' if broken else '')
+        model_textures = dict(textures)
+        if broken:
+            model_textures['layer3'] = f'tinkers2:item/{key}_fracture'
+        (assets/'models/item'/f'{model}.json').write_text(json.dumps({
+            'parent':'minecraft:item/generated', 'textures':model_textures},indent=2)+'\n')
+    def model(path):
+        return {'type':'minecraft:model', 'model':f'tinkers2:item/{path}',
+                'tints':[{'type':'tinkers2:tool_material','layer':layer} for layer in (2,1,0)]}
+    (assets/'items'/f'{key}.json').write_text(json.dumps({'model':{
+        'type':'minecraft:condition','property':'tinkers2:broken_tool',
+        'on_true':model(key+'_broken'),'on_false':model(key)}},indent=2)+'\n')
+
 
 project = assets.parents[4]
 source = (project/'src/main/java/community/tinkers2/tool/Material.java').read_text()

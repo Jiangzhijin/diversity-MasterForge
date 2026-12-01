@@ -1,12 +1,42 @@
 {
   "model": {
-    "type": "minecraft:model",
-    "model": "tinkers2:item/forged_boots",
-    "tints": [
-      {
-        "type": "minecraft:dye",
-        "default": 13160152
-      }
-    ]
+    "type": "minecraft:condition",
+    "property": "tinkers2:broken_tool",
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "tinkers2:item/forged_boots_broken",
+      "tints": [
+        {
+          "type": "tinkers2:tool_material",
+          "layer": 2
+        },
+        {
+          "type": "tinkers2:tool_material",
+          "layer": 1
+        },
+        {
+          "type": "tinkers2:tool_material",
+          "layer": 0
+        }
+      ]
+    },
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "tinkers2:item/forged_boots",
+      "tints": [
+        {
+          "type": "tinkers2:tool_material",
+          "layer": 2
+        },
+        {
+          "type": "tinkers2:tool_material",
+          "layer": 1
+        },
+        {
+          "type": "tinkers2:tool_material",
+          "layer": 0
+        }
+      ]
+    }
   }
 }

@@ -28,28 +28,7 @@ public final class ModularArmor extends Item {
     static final EquipmentSlot[] SLOTS = {EquipmentSlot.HEAD, EquipmentSlot.CHEST, EquipmentSlot.LEGS, EquipmentSlot.FEET};
     private static final ResourceKey<EquipmentAsset> FORGED_ASSET = ResourceKey.create(EquipmentAssets.ROOT_ID,
         Identifier.fromNamespaceAndPath(Tinkers2.MOD_ID, "forged_armor"));
-    private static final java.util.Set<String> PAINTED_MATERIALS = loadPaintedMaterials();
     private final ArmorType type;
-
-    private static java.util.Set<String> loadPaintedMaterials() {
-        try (var stream = ModularArmor.class.getResourceAsStream("/toolforge-armor-materials.txt")) {
-            if (stream == null) return java.util.Set.of();
-            try (var reader = new java.io.BufferedReader(new java.io.InputStreamReader(stream, java.nio.charset.StandardCharsets.UTF_8))) {
-                return reader.lines().collect(java.util.stream.Collectors.toUnmodifiableSet());
-            }
-        } catch (java.io.IOException exception) {
-            throw new java.io.UncheckedIOException(exception);
-        }
-    }
-
-    private static ResourceKey<EquipmentAsset> assetFor(ItemStack stack) {
-        var parts = stack.get(Tinkers2.COMPOSITION.get());
-        if (parts == null || !PAINTED_MATERIALS.contains(parts.binding().id)) return FORGED_ASSET;
-        var material = parts.binding();
-        var path = material.fromPack() ? material.id.replace(':', '/') : "builtin/" + material.id;
-        return ResourceKey.create(EquipmentAssets.ROOT_ID, Identifier.fromNamespaceAndPath(Tinkers2.MOD_ID,
-            "forged_materials/" + path));
-    }
 
     private static void updateEquipmentAsset(ItemStack stack) {
         var equip = stack.get(DataComponents.EQUIPPABLE);
@@ -58,10 +37,9 @@ public final class ModularArmor extends Item {
         var id = previous.identifier();
         if (!previous.equals(EquipmentAssets.LEATHER) && !previous.equals(FORGED_ASSET)
                 && !(id.getNamespace().equals(Tinkers2.MOD_ID) && id.getPath().startsWith("forged_materials/"))) return;
-        var target = assetFor(stack);
-        if (previous.equals(target)) return;
+        if (previous.equals(FORGED_ASSET)) return;
         stack.set(DataComponents.EQUIPPABLE, new Equippable(equip.slot(), equip.equipSound(),
-            java.util.Optional.of(target), equip.cameraOverlay(), equip.allowedEntities(),
+            java.util.Optional.of(FORGED_ASSET), equip.cameraOverlay(), equip.allowedEntities(),
             equip.dispensable(), equip.swappable(), equip.damageOnHurt(), equip.equipOnInteract(),
             equip.canBeSheared(), equip.shearingSound()));
     }
@@ -137,8 +115,10 @@ public final class ModularArmor extends Item {
         result.set(DataComponents.DYED_COLOR, new DyedItemColor(plate.color));
         updateEquipmentAsset(result);
         int durabilityGrade = Math.max(8, Math.round(
-            (core.headDurability * .048F + plate.extraDurability * .09F + lining.handleDurability * .12F)
-                * lining.handleMultiplier));
+            (core.armorStats().coreDurability().orElse(core.headDurability * .048F)
+                + plate.armorStats().platesDurability().orElse(plate.extraDurability * .09F)
+                + lining.armorStats().trimDurability().orElse(lining.handleDurability * .12F))
+                * core.armorStats().coreMultiplier() * lining.handleMultiplier));
         result.set(DataComponents.MAX_DAMAGE, 5 * armor.type.getDurability(durabilityGrade));
         result.set(Tinkers2.ARMOR_DURABILITY_UPGRADED.get(), true);
         result.set(Tinkers2.MODIFIERS.get(), ToolModifiers.of(shell));
@@ -173,8 +153,14 @@ public final class ModularArmor extends Item {
         var slot = EquipmentSlotGroup.bySlot(type.getSlot());
         var id = Identifier.fromNamespaceAndPath(Tinkers2.MOD_ID, "forged_" + type.getName());
         var attributes = ItemAttributeModifiers.builder().add(Attributes.ARMOR,
-            new AttributeModifier(id, defense, AttributeModifier.Operation.ADD_VALUE), slot);
-        float toughness = plate.headDurability / 400F + lining.extraDurability / 140F;
+            new AttributeModifier(id, plate.armorStats().platesArmor().orElse((float) defense), AttributeModifier.Operation.ADD_VALUE), slot);
+        float toughness = plate.armorStats().platesToughness().orElse(plate.headDurability / 400F)
+            + lining.armorStats().trimToughness().orElse(lining.extraDurability / 140F);
+        float knockback = lining.armorStats().trimKnockbackResistance();
+        if (knockback > 0F) {
+            attributes.add(Attributes.KNOCKBACK_RESISTANCE,
+                new AttributeModifier(id, knockback, AttributeModifier.Operation.ADD_VALUE), slot);
+        }
         attributes.add(Attributes.ARMOR_TOUGHNESS,
             new AttributeModifier(id, toughness, AttributeModifier.Operation.ADD_VALUE), slot);
         stack.set(DataComponents.ATTRIBUTE_MODIFIERS, attributes.build());

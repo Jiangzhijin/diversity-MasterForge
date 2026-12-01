@@ -10,7 +10,27 @@ import net.neoforged.neoforge.registries.NewDatapackRegistryEvent;
 
 public record PackMaterial(Ingredient ingredient, Material base, int color, int headDurability,
                            float speed, float attack, float handleMultiplier, int handleDurability,
-                           int extraDurability, int unitsPerItem, java.util.Optional<PackTrait> trait, java.util.List<PackTrait> traits) {
+                           int extraDurability, int unitsPerItem, java.util.Optional<PackTrait> trait, java.util.List<PackTrait> traits, ArmorStats armor) {
+    public record ArmorStats(java.util.Optional<Float> coreDurability, float coreMultiplier,
+                             java.util.Optional<Float> platesArmor, java.util.Optional<Float> platesToughness,
+                             java.util.Optional<Float> platesDurability, java.util.Optional<Float> trimToughness,
+                             float trimKnockbackResistance, java.util.Optional<Float> trimDurability) {
+        private static final Codec<Float> STAT = Codec.floatRange(0, 100000);
+        static final ArmorStats DEFAULT = new ArmorStats(java.util.Optional.empty(), 1F,
+            java.util.Optional.empty(), java.util.Optional.empty(), java.util.Optional.empty(),
+            java.util.Optional.empty(), 0F, java.util.Optional.empty());
+        static final Codec<ArmorStats> CODEC = RecordCodecBuilder.create(fields -> fields.group(
+            STAT.optionalFieldOf("core_durability").forGetter(ArmorStats::coreDurability),
+            Codec.floatRange(0, 10).optionalFieldOf("core_multiplier", 1F).forGetter(ArmorStats::coreMultiplier),
+            STAT.optionalFieldOf("plates_armor").forGetter(ArmorStats::platesArmor),
+            STAT.optionalFieldOf("plates_toughness").forGetter(ArmorStats::platesToughness),
+            STAT.optionalFieldOf("plates_durability").forGetter(ArmorStats::platesDurability),
+            STAT.optionalFieldOf("trim_toughness").forGetter(ArmorStats::trimToughness),
+            Codec.floatRange(0, 1).optionalFieldOf("trim_knockback_resistance", 0F).forGetter(ArmorStats::trimKnockbackResistance),
+            STAT.optionalFieldOf("trim_durability").forGetter(ArmorStats::trimDurability)
+        ).apply(fields, ArmorStats::new));
+    }
+
     public static final ResourceKey<Registry<PackMaterial>> KEY = ResourceKey.createRegistryKey(
         Identifier.fromNamespaceAndPath("tinkers2", "tool_material"));
 
@@ -26,7 +46,8 @@ public record PackMaterial(Ingredient ingredient, Material base, int color, int 
         Codec.intRange(0, 1000000).optionalFieldOf("extra_durability", 0).forGetter(PackMaterial::extraDurability),
         Codec.intRange(1, 64).optionalFieldOf("units_per_item", 4).forGetter(PackMaterial::unitsPerItem),
         PackTrait.CODEC.optionalFieldOf("trait").forGetter(PackMaterial::trait),
-        PackTrait.CODEC.listOf(0, 4).optionalFieldOf("traits", java.util.List.of()).forGetter(PackMaterial::traits)
+        PackTrait.CODEC.listOf(0, 4).optionalFieldOf("traits", java.util.List.of()).forGetter(PackMaterial::traits),
+        ArmorStats.CODEC.optionalFieldOf("armor", ArmorStats.DEFAULT).forGetter(PackMaterial::armor)
     ).apply(fields, PackMaterial::new));
 
     public java.util.stream.Stream<PackTrait> allTraits() {

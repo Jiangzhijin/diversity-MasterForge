@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "tinkers2:item/forged_boots_core",
+    "layer1": "tinkers2:item/forged_boots_plate",
+    "layer2": "tinkers2:item/forged_boots_trim",
+    "layer3": "tinkers2:item/forged_boots_fracture"
+  }
+}

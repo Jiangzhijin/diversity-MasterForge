@@ -87,6 +87,10 @@ public final class Material implements StringRepresentable {
             : com.mojang.datafixers.util.Either.right(material.definition));
 
     private Definition definition;
+    PackMaterial.ArmorStats armorStats() {
+        return definition == null ? PackMaterial.ArmorStats.DEFAULT : definition.material().armor();
+    }
+
     public Material base() { return definition == null ? this : definition.material().base(); }
     public Builtin builtin() { return Builtin.valueOf(base().id.toUpperCase(java.util.Locale.ROOT)); }
     public java.util.stream.Stream<PackTrait> packTraits() {
