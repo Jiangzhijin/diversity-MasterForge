@@ -335,12 +335,24 @@ public final class MaterialTraits {
         if(event.getSource().is(CACTUS_THORNS) || event.getSource().is(DamageTypes.THORNS)
             || !(event.getEntity() instanceof Player defender)
             || !(event.getSource().getEntity() instanceof LivingEntity attacker) || attacker == defender) return;
+        if (event.getInflictedDamage() <= 0F) return;
         ItemStack guard = defender.getMainHandItem();
-        if(!(guard.getItem() instanceof ModularTool tool) || guard.getOrDefault(Tinkers2.BROKEN.get(), false)) return;
+        float damage = 0F;
         var composition = guard.get(Tinkers2.COMPOSITION.get());
-        if(composition != null && has(guard, composition, Material.CACTUS)) {
-            traitDamage(defender, attacker, (1F + baseAttack(guard, composition, tool.type)) * 0.5F);
+        if (guard.getItem() instanceof ModularTool tool && !guard.getOrDefault(Tinkers2.BROKEN.get(), false)
+                && composition != null && has(guard, composition, Material.CACTUS)) {
+            damage = (1F + baseAttack(guard, composition, tool.type)) * 0.5F;
         }
+        for (var slot : ModularArmor.SLOTS) {
+            var stack = defender.getItemBySlot(slot);
+            var parts = stack.get(Tinkers2.COMPOSITION.get());
+            if (stack.getItem() instanceof ModularArmor && parts != null
+                    && !stack.getOrDefault(Tinkers2.BROKEN.get(), false)
+                    && has(stack, parts, Material.CACTUS)) {
+                damage += 0.5F;
+            }
+        }
+        traitDamage(defender, attacker, damage);
     }
 
     static void traitDamage(LivingEntity owner, LivingEntity target, float amount) {

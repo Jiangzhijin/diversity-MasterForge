@@ -39,7 +39,8 @@ public record PackTrait(String name, String description, String trigger, String 
 
     private static Stream<PackTrait> worn(LivingEntity owner) {
         return java.util.Arrays.stream(ModularArmor.SLOTS).map(owner::getItemBySlot)
-            .filter(stack -> stack.getItem() instanceof ModularArmor)
+            .filter(stack -> stack.getItem() instanceof ModularArmor
+                && !stack.getOrDefault(Tinkers2.BROKEN.get(), false))
             .map(stack -> stack.get(Tinkers2.COMPOSITION.get())).filter(java.util.Objects::nonNull)
             .flatMap(PackTrait::of);
     }

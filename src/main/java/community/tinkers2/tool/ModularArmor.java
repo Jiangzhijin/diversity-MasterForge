@@ -141,20 +141,11 @@ public final class ModularArmor extends Item {
                 * lining.handleMultiplier));
         result.set(DataComponents.MAX_DAMAGE, 5 * armor.type.getDurability(durabilityGrade));
         result.set(Tinkers2.ARMOR_DURABILITY_UPGRADED.get(), true);
-        int defense = switch (armor.type) {
-            case HELMET, BOOTS -> 1 + plate.headDurability / 375;
-            case CHESTPLATE -> 3 + plate.headDurability / 260;
-            case LEGGINGS -> 2 + plate.headDurability / 300;
-            default -> throw new IllegalStateException("Unsupported armor slot");
-        };
-        var slot = EquipmentSlotGroup.bySlot(armor.type.getSlot());
-        var id = Identifier.fromNamespaceAndPath(Tinkers2.MOD_ID, "forged_" + armor.type.getName());
-        var attributes = ItemAttributeModifiers.builder().add(Attributes.ARMOR,
-            new AttributeModifier(id, defense, AttributeModifier.Operation.ADD_VALUE), slot);
-        float toughness = plate.headDurability / 400F + lining.extraDurability / 140F;
-        attributes.add(Attributes.ARMOR_TOUGHNESS,
-            new AttributeModifier(id, toughness, AttributeModifier.Operation.ADD_VALUE), slot);
-        result.set(DataComponents.ATTRIBUTE_MODIFIERS, attributes.build());
+        result.set(Tinkers2.MODIFIERS.get(), ToolModifiers.of(shell));
+        if (shell.getOrDefault(Tinkers2.BROKEN.get(), false)) {
+            result.set(Tinkers2.BROKEN.get(), true);
+        }
+        armor.updateArmorAttributes(result, plate, lining);
         result.set(DataComponents.ENCHANTMENTS, shell.getOrDefault(DataComponents.ENCHANTMENTS,
             net.minecraft.world.item.enchantment.ItemEnchantments.EMPTY));
         var trim = shell.get(DataComponents.TRIM);
@@ -168,16 +159,69 @@ public final class ModularArmor extends Item {
         return result;
     }
 
+    private void updateArmorAttributes(ItemStack stack, Material plate, Material lining) {
+        if (stack.getOrDefault(Tinkers2.BROKEN.get(), false)) {
+            stack.set(DataComponents.ATTRIBUTE_MODIFIERS, ItemAttributeModifiers.builder().build());
+            return;
+        }
+        int defense = switch (type) {
+            case HELMET, BOOTS -> 1 + plate.headDurability / 375;
+            case CHESTPLATE -> 3 + plate.headDurability / 260;
+            case LEGGINGS -> 2 + plate.headDurability / 300;
+            default -> throw new IllegalStateException("Unsupported armor slot");
+        };
+        var slot = EquipmentSlotGroup.bySlot(type.getSlot());
+        var id = Identifier.fromNamespaceAndPath(Tinkers2.MOD_ID, "forged_" + type.getName());
+        var attributes = ItemAttributeModifiers.builder().add(Attributes.ARMOR,
+            new AttributeModifier(id, defense, AttributeModifier.Operation.ADD_VALUE), slot);
+        float toughness = plate.headDurability / 400F + lining.extraDurability / 140F;
+        attributes.add(Attributes.ARMOR_TOUGHNESS,
+            new AttributeModifier(id, toughness, AttributeModifier.Operation.ADD_VALUE), slot);
+        stack.set(DataComponents.ATTRIBUTE_MODIFIERS, attributes.build());
+    }
+
+    @Override
+    public <T extends net.minecraft.world.entity.LivingEntity> int damageItem(
+            ItemStack stack, int amount, @org.jspecify.annotations.Nullable T entity, Consumer<ItemStack> onBroken) {
+        if (stack.getOrDefault(Tinkers2.BROKEN.get(), false)) return 0;
+        var parts = stack.get(Tinkers2.COMPOSITION.get());
+        int remaining = stack.getMaxDamage() - stack.getDamageValue();
+        if (parts == null || amount <= 0 || amount < remaining) return amount;
+        stack.set(Tinkers2.BROKEN.get(), true);
+        updateArmorAttributes(stack, parts.binding(), parts.handle());
+        return Math.max(0, remaining - 1);
+    }
+
+    public static ItemStack applySoulbound(CraftingInput input) {
+        var items = input.items().stream().filter(stack -> !stack.isEmpty()).toList();
+        if (items.size() != 2) return ItemStack.EMPTY;
+        var armor = items.getFirst().getItem() instanceof ModularArmor ? items.getFirst() : items.getLast();
+        var catalyst = armor == items.getFirst() ? items.getLast() : items.getFirst();
+        var soulbound = ToolModifiers.Upgrade.SOULBOUND;
+        var modifiers = ToolModifiers.of(armor);
+        if (!(armor.getItem() instanceof ModularArmor) || !armor.has(Tinkers2.COMPOSITION.get())
+                || !catalyst.is(soulbound.ingredient.get()) || modifiers.points(soulbound) != 0) return ItemStack.EMPTY;
+        var progress = new java.util.EnumMap<ToolModifiers.Upgrade, Integer>(ToolModifiers.Upgrade.class);
+        progress.putAll(modifiers.progress());
+        progress.put(soulbound, 1);
+        var result = armor.copyWithCount(1);
+        result.set(Tinkers2.MODIFIERS.get(), new ToolModifiers(progress));
+        return result;
+    }
+
     public static ItemStack repair(CraftingInput input) {
         var items = input.items().stream().filter(stack -> !stack.isEmpty()).toList();
         if (items.size() != 2) return ItemStack.EMPTY;
         var armor = items.getFirst().getItem() instanceof ModularArmor ? items.getFirst() : items.getLast();
         var material = armor == items.getFirst() ? items.getLast() : items.getFirst();
-        if (!(armor.getItem() instanceof ModularArmor) || !armor.isDamaged()) return ItemStack.EMPTY;
+        if (!(armor.getItem() instanceof ModularArmor item)
+                || !armor.isDamaged() && !armor.getOrDefault(Tinkers2.BROKEN.get(), false)) return ItemStack.EMPTY;
         var parts = armor.get(Tinkers2.COMPOSITION.get());
         if (parts == null || !parts.head().acceptsRepairMaterial(material)) return ItemStack.EMPTY;
         var repaired = armor.copyWithCount(1);
         repaired.setDamageValue(Math.max(0, armor.getDamageValue() - Math.max(1, armor.getMaxDamage() / 4)));
+        repaired.remove(Tinkers2.BROKEN.get());
+        item.updateArmorAttributes(repaired, parts.binding(), parts.handle());
         return repaired;
     }
 
