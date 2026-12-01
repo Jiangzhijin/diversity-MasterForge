@@ -88,7 +88,7 @@ public final class PublicBetaCheck {
         station.getSlot(1).set(Items.DIAMOND.getDefaultInstance());
         station.clicked(result, 0, ContainerInput.PICKUP, player);
         var upgraded = station.getCarried();
-        check(upgraded.getMaxDamage() == durability + 500
+        check(upgraded.getMaxDamage() == durability + 2500
             && ToolModifiers.of(upgraded).points(ToolModifiers.Upgrade.DIAMOND) == 1
             && station.getSlot(1).getItem().isEmpty(), "upgrade result or deduction failed");
         System.out.println("PUBLIC_BETA_CHAIN_PASSED: two ingots, faucet, reusable cast, assembly and diamond upgrade");

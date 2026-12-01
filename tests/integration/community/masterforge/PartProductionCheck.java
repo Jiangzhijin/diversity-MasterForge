@@ -122,14 +122,14 @@ public final class PartProductionCheck {
         check(!restoredTool.getOrDefault(MasterForge.BROKEN.get(), false), "matching kit did not restore broken tool");
 
         check(MasterForge.createTool(new ToolComposition(Material.STONE, Material.STONE, Material.STONE), ToolType.PICKAXE)
-            .getMaxDamage() == 16, "stone head durability penalty missing");
+            .getMaxDamage() == 80, "stone head durability penalty missing");
         ToolComposition oldStoneParts = new ToolComposition(Material.STONE, Material.STONE, Material.STONE);
         ItemStack legacyStone = MasterForge.createTool(oldStoneParts, ToolType.PICKAXE);
-        legacyStone.set(DataComponents.MAX_DAMAGE, 20);
+        legacyStone.set(DataComponents.MAX_DAMAGE, 100);
         legacyStone.set(DataComponents.CUSTOM_NAME, net.minecraft.network.chat.Component.literal("Old stone pick"));
-        legacyStone.setDamageValue(18);
+        legacyStone.setDamageValue(90);
         ((ModularTool) legacyStone.getItem()).inventoryTick(legacyStone, level, player, EquipmentSlot.MAINHAND);
-        check(legacyStone.getMaxDamage() == 16 && legacyStone.getDamageValue() == 15
+        check(legacyStone.getMaxDamage() == 80 && legacyStone.getDamageValue() == 79
             && legacyStone.getOrDefault(MasterForge.BROKEN.get(), false)
             && legacyStone.getCustomName().getString().equals("Old stone pick"), "legacy stone tool migration lost data");
         ItemStack fractured = MasterForge.createTool(new ToolComposition(Material.IRON, Material.BONE, Material.BONE), ToolType.PICKAXE);
@@ -804,7 +804,7 @@ public final class PartProductionCheck {
         station.getSlot(0).set(plain);
         station.getSlot(1).set(new ItemStack(Items.DIAMOND, 3));
         var preview = station.getSlot(station.inputCount()).getItem();
-        check(preview.getMaxDamage() == plain.getMaxDamage() + 500 && preview.getDamageValue() == 23,
+        check(preview.getMaxDamage() == plain.getMaxDamage() + 2500 && preview.getDamageValue() == 23,
             "diamond preview durability");
         check(!plain.has(MasterForge.MODIFIERS.get()), "preview mutated original tool");
         station.clicked(station.inputCount(), 0, ContainerInput.PICKUP, player);
@@ -815,7 +815,7 @@ public final class PartProductionCheck {
         check(upgraded.isCorrectToolForDrops(net.minecraft.world.level.block.Blocks.OBSIDIAN.defaultBlockState()),
             "diamond did not promote iron mining level");
         var emerald = modify(upgraded, new ItemStack(Items.EMERALD));
-        check(emerald.getMaxDamage() == baseDurability + 500 + baseDurability / 2, "emerald bonus included diamond");
+        check(emerald.getMaxDamage() == baseDurability + 2500 + (baseDurability / 5 / 2) * 5, "emerald bonus included diamond");
         var haste = modify(emerald, new ItemStack(Items.REDSTONE_BLOCK, 64));
         check(ToolModifiers.of(haste).points(ToolModifiers.Upgrade.HASTE) == 9 && ToolModifiers.of(haste).used() == 3, "redstone block or slots");
         for(int n = 9; n < 50; n++) haste = modify(haste, new ItemStack(Items.REDSTONE));

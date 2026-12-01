@@ -448,6 +448,7 @@ public final class MaterialTraits {
     private static void smeltDrops(BlockDropsEvent event) {
         var level = event.getLevel();
         int xp = 0;
+        var additionalDrops = new java.util.ArrayList<net.minecraft.world.entity.item.ItemEntity>();
         for(var drop : event.getDrops()) {
             var input = new net.minecraft.world.item.crafting.SingleRecipeInput(drop.getItem().copyWithCount(1));
             var recipe = level.recipeAccess().getRecipeFor(net.minecraft.world.item.crafting.RecipeType.SMELTING, input, level);
@@ -455,12 +456,25 @@ public final class MaterialTraits {
             var smelted = recipe.get().value().assemble(input);
             if(smelted.isEmpty()) continue;
             int inputCount = drop.getItem().getCount();
-            smelted.setCount(inputCount);
-            drop.setItem(smelted);
+            // Fortune has already determined the number of items in this drop.
+            long remaining = (long) smelted.getCount() * inputCount;
+            int stackLimit = smelted.getMaxStackSize();
+            int firstCount = (int) Math.min(stackLimit, remaining);
+            drop.setItem(smelted.copyWithCount(firstCount));
+            remaining -= firstCount;
+            while (remaining > 0) {
+                int count = (int) Math.min(stackLimit, remaining);
+                var extra = new net.minecraft.world.entity.item.ItemEntity(level, drop.getX(), drop.getY(), drop.getZ(),
+                    smelted.copyWithCount(count));
+                extra.setDeltaMovement(drop.getDeltaMovement());
+                additionalDrops.add(extra);
+                remaining -= count;
+            }
             float experience = recipe.get().value().experience() * inputCount;
             xp += (int)experience;
             if(level.getRandom().nextFloat() < experience % 1) xp++;
         }
+        event.getDrops().addAll(additionalDrops);
         event.setDroppedExperience(event.getDroppedExperience() + xp);
     }
 

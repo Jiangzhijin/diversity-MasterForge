@@ -20,18 +20,24 @@ public final class MaximumSmelteryCheck {
 
     public static void run(ServerLevel level, Player viewer) {
         var origin = new BlockPos(83, -35, 41);
+        int side = 16;
+        for (int x = (origin.getX() - 1) >> 4; x <= (origin.getX() + side) >> 4; x++) {
+            for (int z = (origin.getZ() - 1) >> 4; z <= (origin.getZ() + side) >> 4; z++) {
+                level.getChunk(x, z);
+            }
+        }
         var controller = origin.west();
         var tankPos = controller.south();
         var brick = MasterForge.SEARED_BRICKS.get().defaultBlockState();
-        for(int x = 0; x < 7; x++) {
-            for(int z = 0; z < 7; z++) level.setBlock(origin.offset(x, -1, z), brick, Block.UPDATE_CLIENTS);
+        for(int x = 0; x < side; x++) {
+            for(int z = 0; z < side; z++) level.setBlock(origin.offset(x, -1, z), brick, Block.UPDATE_CLIENTS);
         }
         for(int y = 0; y < FurnaceStructure.MAX_HEIGHT; y++) {
-            for(int offset = 0; offset < 7; offset++) {
+            for(int offset = 0; offset < side; offset++) {
                 level.setBlock(origin.offset(-1, y, offset), brick, Block.UPDATE_CLIENTS);
-                level.setBlock(origin.offset(7, y, offset), brick, Block.UPDATE_CLIENTS);
+                level.setBlock(origin.offset(side, y, offset), brick, Block.UPDATE_CLIENTS);
                 level.setBlock(origin.offset(offset, y, -1), brick, Block.UPDATE_CLIENTS);
-                level.setBlock(origin.offset(offset, y, 7), brick, Block.UPDATE_CLIENTS);
+                level.setBlock(origin.offset(offset, y, side), brick, Block.UPDATE_CLIENTS);
             }
         }
         level.setBlockAndUpdate(controller, MasterForge.SMELTERY_CONTROLLER.get().defaultBlockState()
@@ -39,7 +45,7 @@ public final class MaximumSmelteryCheck {
         level.setBlockAndUpdate(tankPos, MasterForge.SEARED_TANK.get().defaultBlockState());
         var device = (SmelteryEntity)level.getBlockEntity(controller);
         device.refreshStructure(level, controller);
-        check(device.center() != null && device.width() == 7 && device.depth() == 7
+        check(device.center() != null && device.width() == side && device.depth() == side
             && device.height() == 256 && device.inputCount() == SmelteryMenu.MAX_INPUT, "maximum chamber did not form");
         var tank = (SearedTankEntity)level.getBlockEntity(tankPos);
         var rawGold = ItemResource.of(Items.RAW_GOLD);
@@ -66,7 +72,7 @@ public final class MaximumSmelteryCheck {
         for(int i = 0; i < 371; i++) restored.tick();
         check(restored.amount(Metal.GOLD) == 1 && restored.input().getItem(last).getCount() == 1
             && restored.occupiedInputExtent() == SmelteryMenu.MAX_INPUT, "last slot progress or material lost on reload");
-        System.out.println("MAXIMUM_SMELTERY_CHECK_PASSED: 7x7x256, item rollback, last page and saved heating");
+        System.out.println("MAXIMUM_SMELTERY_CHECK_PASSED: 16x16x256, item rollback, last page and saved heating");
     }
 
     private static void check(boolean expected, String failure) {

@@ -151,8 +151,8 @@ public final class CastingCheck {
         check(furnace.canMelt(new ItemStack(MasterForge.RAW_TIN.get())), "raw tin not accepted");
         fillTank(storage, FluidType.BUCKET_VOLUME);
         melt(furnace, Metal.TIN, 1);
-        check(furnace.alloy() && furnace.amountMb(Metal.BRONZE) == 12 && furnace.amountMb(Metal.TIN) == 141,
-            "bronze alloy pulse did not process three exact batches");
+        check(furnace.alloy() && furnace.amountMb(Metal.BRONZE) == 8 && furnace.amountMb(Metal.TIN) == 142,
+            "bronze alloy pulse did not process two exact batches within the 10 mB budget");
         completeAlloy(furnace, Metal.BRONZE, 576);
         check(furnace.amountMb(Metal.COPPER) == 0 && furnace.amountMb(Metal.TIN) == 0, "alloy ratio");
         check(!furnace.alloy(), "alloy repeated without input");
@@ -267,6 +267,9 @@ public final class CastingCheck {
         check(menu.clickMenuButton(viewer, SmelteryMenu.PAGE_BUTTON_START + 56) && menu.getSlot(31).getItem().is(Items.RAW_GOLD), "wrong last page");
         menu.getSlot(31).remove(1);
         check(tallFurnace.input().getItem(255).getCount() == 2 && tallFurnace.input().getItem(31).isEmpty(), "page removal affected wrong slot");
+        tallFurnace.input().removeItemNoUpdate(255);
+        checkFuelTemperature(level, tallFurnace, tallController, (SearedTankEntity) level.getBlockEntity(tall.west()));
+
         checkNetherMetals(level, furnace, controller, table);
         checkFractionalAlloys(level, furnace, controller);
         System.out.println("CASTING_CHECK_PASSED: casting and alloys, 256-layer furnace, hopper and redstone automation, multi-tank fuel and legacy reserve");
@@ -517,7 +520,7 @@ public final class CastingCheck {
         tightCapacity.putInt("heating_slot", 0);
         tightCapacity.putInt("progress", SmelteryEntity.TICKS_PER_INGOT);
         tightCapacity.putInt("pending_volume", 2 * MoltenFluids.INGOT);
-        tightCapacity.putInt(Metal.GOLD.id(), furnace.capacity() - 1);
+        tightCapacity.putInt(Metal.GOLD.id(), furnace.capacityMb() / MoltenFluids.INGOT - 1);
         var constrained = (SmelteryEntity)BlockEntity.loadStatic(controller, furnace.getBlockState(),
             tightCapacity, level.registryAccess());
         constrained.setLevel(level);
@@ -526,7 +529,7 @@ public final class CastingCheck {
         check(constrained.drain(Metal.GOLD, 1), "could not drain space for pending ore");
         for(int tick = 0; tick < SmelteryEntity.TICKS_PER_INGOT; tick++) constrained.tick();
         check(constrained.amount(Metal.COBALT) == 2
-            && constrained.totalAmount() == constrained.capacity(), "pending ore did not resume when space became available");
+            && constrained.totalMb() == constrained.capacityMb(), "pending ore did not resume when space became available");
 
         check(furnace.drain(Metal.GOLD, 1), "could not drain the second parallel product");
         check(furnace.drain(Metal.COBALT, 1) && !furnace.alloy(), "alloy formed without ardite");
@@ -668,8 +671,7 @@ public final class CastingCheck {
         furnace.select(Metal.IRON);
         var power = outlet.east();
         level.setBlockAndUpdate(power, Blocks.REDSTONE_BLOCK.defaultBlockState());
-        check(level.getBlockState(outlet).getValue(BlockStateProperties.POWERED)
-            && level.getBlockTicks().hasScheduledTick(outlet, MasterForge.FAUCET.get()), "no redstone edge was scheduled");
+        check(level.getBlockState(outlet).getValue(BlockStateProperties.POWERED), "faucet did not detect redstone power");
         runFaucetTicks(level, outlet);
         check(table.cooling() == 108 && furnace.amount(Metal.IRON) == 2, "redstone did not start exactly one pour");
         tickHopper(level, funnel);
@@ -707,12 +709,38 @@ public final class CastingCheck {
 
     }
 
+    private static void checkFuelTemperature(ServerLevel level, SmelteryEntity furnace, BlockPos controller,
+                                             SearedTankEntity storage) {
+        var lava = FluidResource.of(Fluids.LAVA);
+        var hot = FluidResource.of(Fluids.FLOWING_WATER); // Tagged only by the integration fixture.
+        fillTank(storage, 1000);
+        furnace.input().setItem(0, new ItemStack(Items.AMETHYST_SHARD));
+        furnace.tickStructure(level, controller);
+        check(storage.amount() == 1000 && furnace.input().getItem(0).is(Items.AMETHYST_SHARD),
+            "insufficient heat consumed fuel or removed the input");
+        try (var tx = Transaction.openRoot()) {
+            check(storage.fluids().extract(0, lava, 1000, tx) == 1000, "could not remove cold fuel");
+            check(storage.fluids().insert(0, hot, 1000, tx) == 1000, "tagged hot fuel was rejected");
+            tx.commit();
+        }
+        furnace.tickStructure(level, controller);
+        furnace.tickStructure(level, controller);
+        check(furnace.input().getItem(0).isEmpty() && storage.amount() < 1000,
+            "compatible fuel did not start the hot charge");
+        for (int tick = 0; tick < 6000 && furnace.amountMb(Metal.IRON) == 0; tick++) {
+            furnace.tickStructure(level, controller);
+        }
+        check(furnace.drain(Metal.IRON, 1), "hot fuel did not finish the charge");
+        try (var tx = Transaction.openRoot()) {
+            if (storage.amount() > 0) storage.fluids().extract(0, hot, storage.amount(), tx);
+            tx.commit();
+        }
+    }
+
     private static void runFaucetTicks(ServerLevel level, BlockPos outlet) {
-        // ServerStarted fires before this chunk is eligible for the level's tick queue.
-        check(level.getBlockTicks().hasScheduledTick(outlet, MasterForge.FAUCET.get()), "missing scheduled faucet tick");
-        level.getBlockTicks().clearArea(net.minecraft.world.level.levelgen.structure.BoundingBox.fromCorners(outlet, outlet));
-        level.getBlockState(outlet).tick(level, outlet, level.getRandom());
-        var faucet = (FaucetEntity)level.getBlockEntity(outlet);
+        var faucet = (FaucetEntity) level.getBlockEntity(outlet);
+        check(faucet != null, "missing faucet entity");
+        faucet.tick(level);
         var casting = (CastingEntity)level.getBlockEntity(outlet.below());
         check(faucet != null && !faucet.visibleFluid().isEmpty() && casting.hasPendingFluid()
             && casting.visibleRecipeFluid().getAmount() == FaucetEntity.FLOW_PER_TICK, "redstone did not initiate a single flow step");

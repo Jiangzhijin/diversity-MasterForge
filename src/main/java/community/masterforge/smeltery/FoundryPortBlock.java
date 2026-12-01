@@ -181,7 +181,12 @@ public final class FoundryPortBlock extends Block implements EntityBlock {
             if(structure == null) return null;
             controller = level.getBlockEntity(structure.controller());
         }
-        if(!(controller instanceof SmelteryEntity smeltery) || smeltery.center() == null) return null;
+        if (!(controller instanceof SmelteryEntity smeltery)) return null;
+        if (strict) {
+            smeltery.refreshStructure(level, smeltery.getBlockPos());
+            if (FoundryDrainLinks.controllerAt(level, attached) != smeltery) return null;
+        }
+        if (smeltery.center() == null) return null;
         BlockPos origin = smeltery.center();
         Direction outward = attached.getX() < origin.getX() ? Direction.WEST
             : attached.getX() >= origin.getX() + smeltery.width() ? Direction.EAST

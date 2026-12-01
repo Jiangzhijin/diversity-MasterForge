@@ -22,6 +22,7 @@ import net.neoforged.neoforge.fluids.FluidStackTemplate;
 public record Melting(Ingredient ingredient, FluidStackTemplate result, int ticks, int temperature) implements Recipe<SingleRecipeInput> {
     public static final int STANDARD_TICKS = 100;
     public static final int LAVA_TEMPERATURE = 1300;
+    public static final int BLAZING_BLOOD_TEMPERATURE = 1800;
     private static final int AMBIENT_TEMPERATURE = 300;
     private static final int HEATING_INTERVAL = 4;
     private static final int HEAT_MULTIPLIER = 8;
@@ -30,7 +31,7 @@ public record Melting(Ingredient ingredient, FluidStackTemplate result, int tick
         Ingredient.CODEC.fieldOf("ingredient").forGetter(Melting::ingredient),
         FluidStackTemplate.CODEC.fieldOf("result").forGetter(Melting::result),
         TICKS.optionalFieldOf("time", STANDARD_TICKS).forGetter(Melting::ticks),
-        Codec.intRange(0, LAVA_TEMPERATURE).optionalFieldOf("temperature", 0).forGetter(Melting::temperature)
+        Codec.intRange(0, BLAZING_BLOOD_TEMPERATURE).optionalFieldOf("temperature", 0).forGetter(Melting::temperature)
     ).apply(fields, Melting::new));
 
     public static final StreamCodec<RegistryFriendlyByteBuf, Melting> STREAM_CODEC = StreamCodec.composite(
