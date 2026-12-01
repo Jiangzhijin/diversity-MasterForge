@@ -67,5 +67,6 @@ tasks.register('ominiworldMasterForge', Jar) {
 }
 
 tasks.withType(Jar).configureEach {
+    includeEmptyDirs = false
     from('LICENSE') { into 'META-INF' }
 }

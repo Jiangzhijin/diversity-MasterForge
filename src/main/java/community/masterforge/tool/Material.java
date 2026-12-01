@@ -114,6 +114,9 @@ public final class Material implements StringRepresentable {
     public boolean fromPack() { return definition != null; }
 
     public static Material fromPack(net.minecraft.resources.Identifier id, PackMaterial data) {
+        if (id.getNamespace().equals(community.masterforge.MasterForge.LEGACY_MOD_ID)) {
+            id = net.minecraft.resources.Identifier.fromNamespaceAndPath(community.masterforge.MasterForge.MOD_ID, id.getPath());
+        }
         Material material = new Material(id.toString(), data.headDurability(), data.speed(), data.attack(),
             data.handleMultiplier(), data.handleDurability(), data.extraDurability(), data.base().harvestMaterial,
             data.color(), false, data::ingredient);

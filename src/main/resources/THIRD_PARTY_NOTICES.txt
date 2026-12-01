@@ -1,6 +1,6 @@
 Tinkers' Construct artwork
 
-Some PNG textures under assets/tinkers2/textures come from
+Some PNG textures under assets/masterforge/textures come from
 SlimeKnights/TinkersConstruct, tag 2.13.0, commit
 b0637856200a1f63c6bed40c98e89bdf142908ad.
 Source: https://github.com/SlimeKnights/TinkersConstruct/tree/2.13.0
