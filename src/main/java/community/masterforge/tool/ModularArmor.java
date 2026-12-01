@@ -167,6 +167,16 @@ public final class ModularArmor extends Item {
         }
         attributes.add(Attributes.ARMOR_TOUGHNESS,
             new AttributeModifier(id, toughness, AttributeModifier.Operation.ADD_VALUE), slot);
+        var modifiers = ToolModifiers.of(stack);
+        if (modifiers.points(ToolModifiers.Upgrade.HIGH_STEP) > 0) {
+            attributes.add(Attributes.STEP_HEIGHT,
+                new AttributeModifier(id, 0.5, AttributeModifier.Operation.ADD_VALUE), slot);
+        }
+        int cushion = modifiers.points(ToolModifiers.Upgrade.FALL_CUSHION);
+        if (cushion > 0) {
+            attributes.add(Attributes.SAFE_FALL_DISTANCE,
+                new AttributeModifier(id, cushion, AttributeModifier.Operation.ADD_VALUE), slot);
+        }
         stack.set(DataComponents.ATTRIBUTE_MODIFIERS, attributes.build());
     }
 
@@ -198,6 +208,32 @@ public final class ModularArmor extends Item {
         progress.put(soulbound, 1);
         var result = armor.copyWithCount(1);
         result.set(MasterForge.MODIFIERS.get(), new ToolModifiers(progress));
+        return result;
+    }
+
+    public static ItemStack applyBootUpgrade(CraftingInput input) {
+        var items = input.items().stream().filter(stack -> !stack.isEmpty()).toList();
+        if (items.size() != 2) return ItemStack.EMPTY;
+        var boots = items.getFirst().is(MasterForge.FORGED_BOOTS.get()) ? items.getFirst() : items.getLast();
+        var reagent = boots == items.getFirst() ? items.getLast() : items.getFirst();
+        if (!boots.is(MasterForge.FORGED_BOOTS.get()) || boots.getOrDefault(MasterForge.BROKEN.get(), false)) return ItemStack.EMPTY;
+        var parts = boots.get(MasterForge.COMPOSITION.get());
+        if (parts == null) return ItemStack.EMPTY;
+        var upgrade = reagent.is(Items.RABBIT_FOOT) ? ToolModifiers.Upgrade.HIGH_STEP
+            : reagent.is(Items.FEATHER) ? ToolModifiers.Upgrade.FALL_CUSHION : null;
+        if (upgrade == null) return ItemStack.EMPTY;
+        var modifiers = ToolModifiers.of(boots);
+        int points = modifiers.points(upgrade);
+        if (points >= upgrade.maximum()) return ItemStack.EMPTY;
+
+        var progress = new java.util.EnumMap<ToolModifiers.Upgrade, Integer>(ToolModifiers.Upgrade.class);
+        progress.putAll(modifiers.progress());
+        progress.put(upgrade, points + 1);
+        var result = boots.copyWithCount(1);
+        var updated = new ToolModifiers(progress);
+        if (!updated.fits(boots, parts)) return ItemStack.EMPTY;
+        result.set(MasterForge.MODIFIERS.get(), updated);
+        MasterForge.FORGED_BOOTS.get().updateArmorAttributes(result, parts.binding(), parts.handle());
         return result;
     }
 

@@ -59,6 +59,8 @@ public record ToolModifiers(Map<Upgrade, Integer> progress) {
         FINS("fins", 2, 1, () -> Items.COD, null, 0),
         HARVEST_WIDTH("harvestwidth", 1, 1, () -> MasterForge.EXPANDER_WIDTH.get(), null, 0),
         HARVEST_HEIGHT("harvestheight", 1, 1, () -> MasterForge.EXPANDER_HEIGHT.get(), null, 0),
+        HIGH_STEP("high_step", 1, 1, () -> Items.RABBIT_FOOT, null, 0),
+        FALL_CUSHION("fall_cushion", 1, 3, () -> Items.FEATHER, null, 0),
         CREATIVE("creative", 1, 99, () -> MasterForge.CREATIVE_MODIFIER.get(), null, 0);
 
         public final String id;
@@ -88,11 +90,20 @@ public record ToolModifiers(Map<Upgrade, Integer> progress) {
         public int maximum() { return this == LUCK ? 360 : perLevel * levels; }
         public int slots(int points) {
             return switch(this) {
-                case SOULBOUND, CREATIVE, HARVEST_WIDTH, HARVEST_HEIGHT -> 0;
-                case LUCK, BLASTING -> points > 0 ? 1 : 0;
+                case SOULBOUND, CREATIVE, HARVEST_WIDTH, HARVEST_HEIGHT, SILKTOUCH, BLASTING, GLOWING, HIGH_STEP -> 0;
+                case LUCK -> points > 0 ? 1 : 0;
                 default -> level(points);
             };
         }
+        int abilitySlots(int points) {
+            return switch (this) {
+                case SILKTOUCH, BLASTING, GLOWING, HIGH_STEP -> points > 0 ? 1 : 0;
+                default -> 0;
+            };
+        }
+
+        boolean armorOnly() { return this == HIGH_STEP || this == FALL_CUSHION; }
+
         int level(int points) { return Math.ceilDiv(points, perLevel); }
 
         int value(ItemStack stack) {
@@ -156,6 +167,7 @@ public record ToolModifiers(Map<Upgrade, Integer> progress) {
             }
             Upgrade matched = null;
             for(Upgrade candidate : Upgrade.values()) {
+                if (candidate.armorOnly()) continue;
                 int value = candidate.value(stack);
                 if(value > 0) {
                     matched = candidate;
@@ -260,7 +272,9 @@ public record ToolModifiers(Map<Upgrade, Integer> progress) {
         var traits = MaterialTraits.sources(stack, composition);
         int exclusive = Integer.signum(points(Upgrade.SILKTOUCH)) + Integer.signum(points(Upgrade.LUCK))
             + Integer.signum(points(Upgrade.BLASTING));
-        return used() <= totalSlots(stack, composition) && exclusive <= 1
+        return used() <= totalSlots(stack, composition)
+            && usedAbilities() <= Math.max(baseAbilities(stack), of(stack).usedAbilities())
+            && exclusive <= 1
             && (exclusive == 0 || !traits.has(Material.SPONGE))
             && (!traits.has(Material.FIREWOOD) || !traits.has(Material.SPONGE)
                 && points(Upgrade.SILKTOUCH) == 0 && points(Upgrade.BLASTING) == 0);
@@ -352,6 +366,20 @@ public record ToolModifiers(Map<Upgrade, Integer> progress) {
 
     private static int writableSlots(MaterialTraits.Sources traits) {
         return 3 + (traits.head(Material.PAPER) ? 2 : 0) + (traits.has(Material.PAPER) ? 1 : 0);
+    }
+
+    private int usedAbilities() {
+        return progress.entrySet().stream().mapToInt(entry -> entry.getKey().abilitySlots(entry.getValue())).sum();
+    }
+
+    private static int baseAbilities(ItemStack stack) {
+        return stack.getItem() instanceof ModularTool tool && tool.type.requiresForge() ? 2 : 1;
+    }
+
+    public Component abilitySlots(ItemStack stack) {
+        int used = usedAbilities();
+        int total = Math.max(baseAbilities(stack), used);
+        return Component.translatable("tooltip.masterforge.ability_slots", total - used, total);
     }
 
     public Component slots(ItemStack stack, ToolComposition composition) {

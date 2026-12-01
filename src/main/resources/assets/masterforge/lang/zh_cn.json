@@ -2199,5 +2199,8 @@
   "tooltip.masterforge.overslime_charge": "过量黏液护盾：%s / %s",
   "tooltip.masterforge.armor_broken": "已损坏，使用工位修复以恢复防护",
   "item.masterforge.blank_gold_cast": "空白金铸模",
-  "item.masterforge.blaze_head": "烈焰人头颅"
+  "item.masterforge.blaze_head": "烈焰人头颅",
+  "tooltip.masterforge.ability_slots": "剩余能力槽：%s / %s",
+  "modifier.masterforge.high_step": "高步幅",
+  "modifier.masterforge.fall_cushion": "落地缓冲"
 }

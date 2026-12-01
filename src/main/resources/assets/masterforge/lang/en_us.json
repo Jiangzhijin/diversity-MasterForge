@@ -2181,5 +2181,8 @@
   "tooltip.masterforge.overslime_charge": "Overslime: %s / %s",
   "tooltip.masterforge.armor_broken": "Broken — repair at a forge to restore protection",
   "item.masterforge.blank_gold_cast": "Blank Gold Cast",
-  "item.masterforge.blaze_head": "Blaze Head"
+  "item.masterforge.blaze_head": "Blaze Head",
+  "tooltip.masterforge.ability_slots": "Ability slots remaining: %s / %s",
+  "modifier.masterforge.high_step": "High Step",
+  "modifier.masterforge.fall_cushion": "Fall Cushion"
 }
