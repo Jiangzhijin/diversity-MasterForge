@@ -31,7 +31,8 @@ public enum Metal implements net.minecraft.util.StringRepresentable {
     MUD(0xFF836247, () -> MasterForge.MUD_BRICK.get(), () -> MasterForge.MUD_BRICKS_ITEM.get(), () -> Items.DIRT),
     WATER(0xFF456FC7, () -> Items.WATER_BUCKET, () -> Items.AIR, () -> Items.ICE),
     LAVA(0xFFFFFFFF, () -> Items.LAVA_BUCKET, () -> Items.AIR, () -> Items.LAVA_BUCKET),
-    MILK(0xFFF6EFE0, () -> Items.MILK_BUCKET, () -> Items.AIR, () -> Items.MILK_BUCKET);
+    MILK(0xFFF6EFE0, () -> Items.MILK_BUCKET, () -> Items.AIR, () -> Items.MILK_BUCKET),
+    BLAZING_BLOOD(0xFFFF851B, () -> Items.AIR, () -> Items.AIR, () -> Items.BLAZE_ROD);
 
     public final int color;
     private final Supplier<Item> ingot, block, raw;
@@ -77,7 +78,7 @@ public enum Metal implements net.minecraft.util.StringRepresentable {
     public boolean canForge() {
         return switch(this) {
             case BLOOD, CLAY, BLUE_SLIME, PURPLE_SLIME, SEARED_STONE,
-                OBSIDIAN, EMERALD, GLASS, MUD, WATER, LAVA, MILK -> false;
+                OBSIDIAN, EMERALD, GLASS, MUD, WATER, LAVA, MILK, BLAZING_BLOOD -> false;
             default -> true;
         };
     }
@@ -110,6 +111,7 @@ public enum Metal implements net.minecraft.util.StringRepresentable {
             case WATER -> 300;
             case LAVA -> 1300;
             case MILK -> 320;
+            case BLAZING_BLOOD -> Melting.BLAZING_BLOOD_TEMPERATURE;
         };
     }
 

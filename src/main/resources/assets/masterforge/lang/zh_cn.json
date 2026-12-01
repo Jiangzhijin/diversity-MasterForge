@@ -2192,5 +2192,8 @@
   "material.masterforge.stick": "木棍",
   "material.masterforge.terracotta": "陶瓦",
   "material.masterforge.tuff": "凝灰岩",
-  "material.masterforge.turtle_scute": "海龟鳞甲"
+  "material.masterforge.turtle_scute": "海龟鳞甲",
+  "fluid_type.masterforge.molten_blazing_blood": "熔融烈焰血",
+  "block.masterforge.molten_blazing_blood": "熔融烈焰血",
+  "item.masterforge.molten_blazing_blood_bucket": "烈焰血桶"
 }
