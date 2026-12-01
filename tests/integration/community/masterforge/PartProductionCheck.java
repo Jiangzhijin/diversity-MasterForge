@@ -830,6 +830,20 @@ public final class PartProductionCheck {
         check(ToolModifiers.of(reinforced).points(ToolModifiers.Upgrade.REINFORCED) == 5, "paper head did not grant two slots");
         check(community.masterforge.tool.PartReplacement.assemble(CraftingInput.of(2, 1,
             List.of(reinforced, MasterForge.part(Material.IRON, Kind.HEAD)))).isEmpty(), "replacement invalidated modifier slots");
+        var armorParts = List.of(MasterForge.part(Material.IRON, Kind.ARMOR_CORE),
+            MasterForge.part(Material.IRON, Kind.ARMOR_PLATE), MasterForge.part(Material.WOOD, Kind.ARMOR_LINING));
+        var helmet = community.masterforge.tool.ModularArmor.assembleAtStation(CraftingInput.of(3, 1, armorParts), 0);
+        var armorStation = new community.masterforge.station.ToolStationMenu(13, player.getInventory());
+        armorStation.getSlot(0).set(helmet);
+        armorStation.getSlot(1).set(Items.SLIME_BALL.getDefaultInstance());
+        armorStation.clicked(armorStation.inputCount(), 0, ContainerInput.PICKUP, player);
+        var shieldedArmor = armorStation.getCarried();
+        check(shieldedArmor.getOrDefault(MasterForge.OVERSLIME.get(), 0) == 10
+            && armorStation.getSlot(1).getItem().isEmpty(), "armor overslime charging failed");
+        shieldedArmor.hurtAndBreak(12, level, (net.minecraft.world.entity.LivingEntity) null, unused -> {});
+        check(shieldedArmor.getDamageValue() == 2 && !shieldedArmor.has(MasterForge.OVERSLIME.get()),
+            "armor overslime did not absorb wear before durability");
+
         var hammer = MasterForge.createTool(new ToolComposition(Material.IRON, Material.WOOD, Material.PAPER)
             .withFourth(Material.PAPER), ToolType.HAMMER);
         for(int n = 0; n < 5; n++) hammer = modify(hammer, new ItemStack(MasterForge.REINFORCEMENT.get()));

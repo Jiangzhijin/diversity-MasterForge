@@ -9,9 +9,8 @@ printf '%s\n' 'server-ip=127.0.0.1' 'server-port=0' 'online-mode=false' \
   'generator-settings={"layers":[{"height":1,"block":"minecraft:bedrock"},{"height":2,"block":"minecraft:dirt"},{"height":1,"block":"minecraft:grass_block"}],"biome":"minecraft:plains"}' \
   > "$scratch/server.properties"
 fixture="$scratch/world/datapacks/fuel-check"
-mkdir -p "$fixture/data/c/tags/fluid" "$fixture/data/masterforge_test/recipe"
+mkdir -p "$fixture/data/masterforge_test/recipe"
 printf '%s\n' '{"pack":{"min_format":121,"max_format":121,"description":"Fuel regression fixture"}}' > "$fixture/pack.mcmeta"
-printf '%s\n' '{"values":["minecraft:flowing_water"]}' > "$fixture/data/c/tags/fluid/blazing_blood.json"
 printf '%s\n' '{"type":"masterforge:melting","ingredient":"minecraft:amethyst_shard","result":{"id":"masterforge:molten_iron","amount":144},"temperature":1800}' > "$fixture/data/masterforge_test/recipe/hot_melting.json"
 printf 'Test log: %s\n' "$log"
 ./gradlew runServer --offline --no-daemon -I tests/part-production.init.gradle \

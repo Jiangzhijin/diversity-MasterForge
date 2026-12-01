@@ -712,14 +712,20 @@ public final class CastingCheck {
     private static void checkFuelTemperature(ServerLevel level, SmelteryEntity furnace, BlockPos controller,
                                              SearedTankEntity storage) {
         var lava = FluidResource.of(Fluids.LAVA);
-        var hot = FluidResource.of(Fluids.FLOWING_WATER); // Tagged only by the integration fixture.
+        var hot = MoltenFluids.resource(Metal.BLAZING_BLOOD);
         fillTank(storage, 1000);
         furnace.input().setItem(0, new ItemStack(Items.AMETHYST_SHARD));
         furnace.tickStructure(level, controller);
         check(storage.amount() == 1000 && furnace.input().getItem(0).is(Items.AMETHYST_SHARD),
             "insufficient heat consumed fuel or removed the input");
+        furnace.input().setItem(1, new ItemStack(Items.BLAZE_ROD));
+        for (int tick = 0; tick < 3000 && furnace.amountMb(Metal.BLAZING_BLOOD) == 0; tick++) {
+            furnace.tickStructure(level, controller);
+        }
+        check(furnace.amountMb(Metal.BLAZING_BLOOD) == 250, "lava did not melt a blaze rod into blazing blood");
         try (var tx = Transaction.openRoot()) {
-            check(storage.fluids().extract(0, lava, 1000, tx) == 1000, "could not remove cold fuel");
+            int coldFuel = storage.amount();
+            check(storage.fluids().extract(0, lava, coldFuel, tx) == coldFuel, "could not remove cold fuel");
             check(storage.fluids().insert(0, hot, 1000, tx) == 1000, "tagged hot fuel was rejected");
             tx.commit();
         }
