@@ -1,0 +1,13 @@
+{
+  "type": "tinkers2:table_casting",
+  "fluid": {
+    "ingredient": "tinkers2:molten_obsidian",
+    "amount": 288
+  },
+  "result": {
+    "id": "tinkers2:obsidian_arrow_head"
+  },
+  "time": 150,
+  "mold": "tinkers2:arrow_head_cast",
+  "consume_mold": false
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:chest",
+    "tinkers2:blank_pattern"
+  ],
+  "result": {
+    "id": "tinkers2:pattern_chest"
+  }
+}

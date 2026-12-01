@@ -1,0 +1,10 @@
+{
+  "title": "book.tinkers2.brownstone.title",
+  "text": "book.tinkers2.brownstone.body",
+  "items": [
+    "tinkers2:rough_brownstone",
+    "tinkers2:brownstone_road",
+    "tinkers2:fancy_brownstone_bricks",
+    "tinkers2:dried_clay_bricks"
+  ]
+}

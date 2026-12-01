@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": "tinkers2:blue_slimy_mud",
+  "result": {
+    "id": "tinkers2:blue_slime_crystal"
+  },
+  "experience": 0.5,
+  "cookingtime": 200
+}

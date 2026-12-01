@@ -1,0 +1,29 @@
+{
+  "ingredient": "mekanism:ingot_refined_glowstone",
+  "base": "firewood",
+  "color": 14596429,
+  "head_durability": 550,
+  "speed": 7.3,
+  "attack": 4.6,
+  "handle_multiplier": 1.08,
+  "handle_durability": 68,
+  "extra_durability": 34,
+  "traits": [
+    {
+      "name": "辉光巡线",
+      "description": "黑暗中正确采掘时，获得 7 秒速度。",
+      "trigger": "mine",
+      "condition": "dark",
+      "effect": "speed",
+      "strength": 140
+    },
+    {
+      "name": "精辉照明",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到弹射物伤害时，获得 16 秒夜视。",
+      "trigger": "guard",
+      "condition": "#minecraft:is_projectile",
+      "effect": "vision",
+      "strength": 320
+    }
+  ]
+}

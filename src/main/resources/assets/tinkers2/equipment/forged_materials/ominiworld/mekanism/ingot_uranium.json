@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "tinkers2:forged_materials/ominiworld/mekanism/ingot_uranium",
+        "dyeable": {
+          "color_when_undyed": 7836243
+        }
+      },
+      {
+        "texture": "tinkers2:forged_materials/ominiworld/mekanism/ingot_uranium_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "tinkers2:forged_materials/ominiworld/mekanism/ingot_uranium",
+        "dyeable": {
+          "color_when_undyed": 7836243
+        }
+      },
+      {
+        "texture": "tinkers2:forged_materials/ominiworld/mekanism/ingot_uranium_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "tinkers2:forged_materials/ominiworld/mekanism/ingot_uranium",
+        "dyeable": {
+          "color_when_undyed": 7836243
+        }
+      },
+      {
+        "texture": "tinkers2:forged_materials/ominiworld/mekanism/ingot_uranium_hardware"
+      }
+    ]
+  }
+}

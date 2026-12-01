@@ -1,0 +1,29 @@
+{
+  "ingredient": "minecraft:rabbit_hide",
+  "base": "wood",
+  "color": 13213822,
+  "head_durability": 80,
+  "speed": 3.0,
+  "attack": 1.9,
+  "handle_multiplier": 1.04,
+  "handle_durability": 22,
+  "extra_durability": 11,
+  "traits": [
+    {
+      "name": "兔径",
+      "description": "采掘泥土类方块时，获得 5.5 秒跳跃提升。",
+      "trigger": "mine",
+      "condition": "#minecraft:dirt",
+      "effect": "jump",
+      "strength": 110
+    },
+    {
+      "name": "兔影逃奔",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到近战伤害时，获得 3 秒速度。",
+      "trigger": "guard",
+      "condition": "melee",
+      "effect": "speed",
+      "strength": 60
+    }
+  ]
+}

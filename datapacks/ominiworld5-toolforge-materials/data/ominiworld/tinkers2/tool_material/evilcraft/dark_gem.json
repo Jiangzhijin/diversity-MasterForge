@@ -1,0 +1,29 @@
+{
+  "ingredient": "evilcraft:dark_gem",
+  "base": "obsidian",
+  "color": 5646160,
+  "head_durability": 405,
+  "speed": 5.9,
+  "attack": 4.0,
+  "handle_multiplier": 1.04,
+  "handle_durability": 48,
+  "extra_durability": 24,
+  "traits": [
+    {
+      "name": "暗晶伏击",
+      "description": "潜行近战命中时，使目标获得 4 秒缓慢。",
+      "trigger": "hit",
+      "condition": "crouching",
+      "effect": "slow",
+      "strength": 80
+    },
+    {
+      "name": "黑晶勒影",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到近战伤害时，使攻击者获得 5.25 秒缓慢。",
+      "trigger": "guard",
+      "condition": "melee",
+      "effect": "slow",
+      "strength": 105
+    }
+  ]
+}

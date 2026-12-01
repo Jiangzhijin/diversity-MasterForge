@@ -1,0 +1,13 @@
+{
+  "type": "tinkers2:table_casting",
+  "mold": "tinkers2:gear_cast",
+  "fluid": {
+    "ingredient": "tinkers2:molten_alubrass",
+    "amount": 576
+  },
+  "result": {
+    "id": "tinkers2:alubrass_gear"
+  },
+  "time": 96,
+  "consume_mold": false
+}

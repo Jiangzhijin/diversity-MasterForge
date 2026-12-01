@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "tinkers2:rough_brownstone_slab",
+                "state": {
+                  "type": "double"
+                }
+              },
+              "count": 2
+            },
+            {
+              "type": "minecraft:explosion_decay"
+            }
+          ],
+          "name": "tinkers2:rough_brownstone_slab"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "tinkers2:blocks/rough_brownstone_slab"
+}

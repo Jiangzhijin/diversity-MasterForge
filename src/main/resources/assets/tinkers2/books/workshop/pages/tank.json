@@ -1,0 +1,8 @@
+{
+  "title": "book.tinkers2.workshop.tank.title",
+  "text": "book.tinkers2.workshop.tank.body",
+  "items": [
+    "tinkers2:tinker_tank_controller",
+    "tinkers2:seared_glass"
+  ]
+}

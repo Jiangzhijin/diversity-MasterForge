@@ -1,0 +1,29 @@
+{
+  "ingredient": "minecraft:deepslate",
+  "base": "stone",
+  "color": 5592160,
+  "head_durability": 245,
+  "speed": 4.3,
+  "attack": 3.4,
+  "handle_multiplier": 1.0,
+  "handle_durability": 40,
+  "extra_durability": 20,
+  "traits": [
+    {
+      "name": "深壁凿",
+      "description": "采掘深板岩及深板岩圆石时，使用合适的工具可额外提高 70% 挖掘速度。",
+      "trigger": "speed",
+      "condition": "minecraft:deepslate,minecraft:cobbled_deepslate",
+      "effect": "speedup",
+      "strength": 70
+    },
+    {
+      "name": "深岩挡刃",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到近战伤害减少 15%。同时满足多条时取最高值。",
+      "trigger": "guard",
+      "condition": "melee",
+      "effect": "guard",
+      "strength": 15
+    }
+  ]
+}

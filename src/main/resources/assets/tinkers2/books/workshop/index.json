@@ -1,0 +1,62 @@
+[
+  {
+    "name": "intro",
+    "title": "book.tinkers2.workshop.start.title",
+    "icon": "tinkers2:blank_pattern",
+    "data": "sections/intro.json"
+  },
+  {
+    "name": "tools",
+    "title": "book.tinkers2.workshop.assembly.title",
+    "icon": "tinkers2:tool_station",
+    "data": "sections/tools.json"
+  },
+  {
+    "name": "smeltery",
+    "title": "book.tinkers2.workshop.melting.title",
+    "icon": "tinkers2:smeltery_controller",
+    "data": "sections/smeltery.json"
+  },
+  {
+    "name": "seared_furnace",
+    "title": "book.tinkers2.workshop.furnace.title",
+    "icon": "tinkers2:seared_furnace_controller",
+    "data": "sections/seared_furnace.json"
+  },
+  {
+    "name": "tinker_tank",
+    "title": "book.tinkers2.workshop.tank.title",
+    "icon": "tinkers2:tinker_tank_controller",
+    "data": "sections/tinker_tank.json"
+  },
+  {
+    "name": "help",
+    "title": "book.tinkers2.workshop.troubleshooting.title",
+    "icon": "tinkers2:seared_bricks",
+    "data": "sections/help.json"
+  },
+  {
+    "name": "materials",
+    "title": "book.tinkers2.workshop.materials.title",
+    "icon": "tinkers2:blue_slime_crystal",
+    "data": "sections/materials.json"
+  },
+  {
+    "name": "upgrades",
+    "title": "book.tinkers2.workshop.upgrades.title",
+    "icon": "tinkers2:expander_width",
+    "data": "sections/upgrades.json"
+  },
+  {
+    "name": "ranged",
+    "title": "book.tinkers2.ranged.title",
+    "icon": "tinkers2:shortbow",
+    "data": "sections/ranged.json"
+  },
+  {
+    "name": "gadgets",
+    "title": "book.tinkers2.gadgets",
+    "icon": "tinkers2:wooden_hopper",
+    "data": "sections/gadgets.json"
+  }
+]

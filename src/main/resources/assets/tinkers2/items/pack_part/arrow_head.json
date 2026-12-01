@@ -1,0 +1,613 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "tinkers2:part_skin",
+    "cases": [
+      {
+        "when": "ominiworld:ae2/certus_quartz_crystal",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/ominiworld/ae2/certus_quartz_crystal/arrow_head"
+        }
+      },
+      {
+        "when": "ominiworld:ae2/charged_certus_quartz_crystal",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/ominiworld/ae2/charged_certus_quartz_crystal/arrow_head"
+        }
+      },
+      {
+        "when": "ominiworld:ae2/fluix_crystal",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/ominiworld/ae2/fluix_crystal/arrow_head"
+        }
+      },
+      {
+        "when": "ominiworld:aquaculture/neptunium_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/ominiworld/aquaculture/neptunium_ingot/arrow_head"
+        }
+      },
+      {
+        "when": "ominiworld:energizedpower/advanced_alloy_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/ominiworld/energizedpower/advanced_alloy_ingot/arrow_head"
+        }
+      },
+      {
+        "when": "ominiworld:energizedpower/crystallized_alloy_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/ominiworld/energizedpower/crystallized_alloy_ingot/arrow_head"
+        }
+      },
+      {
+        "when": "ominiworld:energizedpower/energized_alloy_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/ominiworld/energizedpower/energized_alloy_ingot/arrow_head"
+        }
+      },
+      {
+        "when": "ominiworld:evilcraft/dark_gem",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/ominiworld/evilcraft/dark_gem/arrow_head"
+        }
+      },
+      {
+        "when": "ominiworld:evilcraft/dark_power_gem",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/ominiworld/evilcraft/dark_power_gem/arrow_head"
+        }
+      },
+      {
+        "when": "ominiworld:forcecraft/force_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/ominiworld/forcecraft/force_ingot/arrow_head"
+        }
+      },
+      {
+        "when": "ominiworld:integrateddynamics/crystalized_chorus_chunk",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/ominiworld/integrateddynamics/crystalized_chorus_chunk/arrow_head"
+        }
+      },
+      {
+        "when": "ominiworld:integrateddynamics/crystalized_menril_chunk",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/ominiworld/integrateddynamics/crystalized_menril_chunk/arrow_head"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/alloy_atomic",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/ominiworld/mekanism/alloy_atomic/arrow_head"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/alloy_infused",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/ominiworld/mekanism/alloy_infused/arrow_head"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/alloy_reinforced",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/ominiworld/mekanism/alloy_reinforced/arrow_head"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/fluorite_gem",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/ominiworld/mekanism/fluorite_gem/arrow_head"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/ingot_lead",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/ominiworld/mekanism/ingot_lead/arrow_head"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/ingot_osmium",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/ominiworld/mekanism/ingot_osmium/arrow_head"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/ingot_refined_glowstone",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/ominiworld/mekanism/ingot_refined_glowstone/arrow_head"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/ingot_refined_obsidian",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/ominiworld/mekanism/ingot_refined_obsidian/arrow_head"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/ingot_steel",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/ominiworld/mekanism/ingot_steel/arrow_head"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/ingot_tin",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/ominiworld/mekanism/ingot_tin/arrow_head"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/ingot_uranium",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/ominiworld/mekanism/ingot_uranium/arrow_head"
+        }
+      },
+      {
+        "when": "ominiworld:minecraft/poplar_planks",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/ominiworld/minecraft/poplar_planks/arrow_head"
+        }
+      },
+      {
+        "when": "ominiworld:minecraft/sulfur",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/ominiworld/minecraft/sulfur/arrow_head"
+        }
+      },
+      {
+        "when": "ominiworld:minecraft/sulfur_bricks",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/ominiworld/minecraft/sulfur_bricks/arrow_head"
+        }
+      },
+      {
+        "when": "ominiworld:occultism/iesnium_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/ominiworld/occultism/iesnium_ingot/arrow_head"
+        }
+      },
+      {
+        "when": "ominiworld:occultism/silver_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/ominiworld/occultism/silver_ingot/arrow_head"
+        }
+      },
+      {
+        "when": "ominiworld:powah/crystal_blazing",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/ominiworld/powah/crystal_blazing/arrow_head"
+        }
+      },
+      {
+        "when": "ominiworld:powah/crystal_niotic",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/ominiworld/powah/crystal_niotic/arrow_head"
+        }
+      },
+      {
+        "when": "ominiworld:powah/crystal_nitro",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/ominiworld/powah/crystal_nitro/arrow_head"
+        }
+      },
+      {
+        "when": "ominiworld:powah/crystal_spirited",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/ominiworld/powah/crystal_spirited/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:amethyst_shard",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/amethyst_shard/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:andesite",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/andesite/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:armadillo_scute",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/armadillo_scute/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:bamboo",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/bamboo/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:basalt",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/basalt/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:blackstone",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/blackstone/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:breeze_rod",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/breeze_rod/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:brick",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/brick/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:calcite",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/calcite/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:charcoal",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/charcoal/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:clay_ball",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/clay_ball/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:coal",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/coal/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:crying_obsidian",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/crying_obsidian/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:deepslate",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/deepslate/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:diamond",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/diamond/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:diorite",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/diorite/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:dried_kelp",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/dried_kelp/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:echo_shard",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/echo_shard/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:emerald",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/emerald/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:ender_pearl",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/ender_pearl/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:ghast_tear",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/ghast_tear/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:glass",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/glass/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:glowstone_dust",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/glowstone_dust/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:gold_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/gold_ingot/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:granite",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/granite/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:gunpowder",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/gunpowder/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:heart_of_the_sea",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/heart_of_the_sea/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:heavy_core",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/heavy_core/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:honeycomb",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/honeycomb/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:lapis_lazuli",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/lapis_lazuli/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:leather",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/leather/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:nautilus_shell",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/nautilus_shell/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:nether_brick",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/nether_brick/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:nether_star",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/nether_star/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:netherite_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/netherite_ingot/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:phantom_membrane",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/phantom_membrane/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:popped_chorus_fruit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/popped_chorus_fruit/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:prismarine_crystals",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/prismarine_crystals/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:purpur_block",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/purpur_block/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:quartz",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/quartz/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:rabbit_hide",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/rabbit_hide/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:red_sandstone",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/red_sandstone/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:redstone",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/redstone/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:resin_brick",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/resin_brick/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:resin_clump",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/resin_clump/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:rotten_flesh",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/rotten_flesh/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:sandstone",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/sandstone/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:shulker_shell",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/shulker_shell/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:spider_eye",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/spider_eye/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:stick",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/stick/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:terracotta",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/terracotta/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:tuff",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/tuff/arrow_head"
+        }
+      },
+      {
+        "when": "tinkers2:turtle_scute",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/material_parts/tinkers2/turtle_scute/arrow_head"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "tinkers2:item/material_parts/fallback/arrow_head",
+      "tints": [
+        {
+          "type": "tinkers2:tool_material",
+          "layer": 2
+        }
+      ]
+    }
+  }
+}

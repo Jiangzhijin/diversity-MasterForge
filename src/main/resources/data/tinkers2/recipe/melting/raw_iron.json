@@ -1,0 +1,9 @@
+{
+  "type": "tinkers2:melting",
+  "ingredient": "minecraft:raw_iron",
+  "result": {
+    "id": "tinkers2:molten_iron",
+    "amount": 144
+  },
+  "temperature": 534
+}

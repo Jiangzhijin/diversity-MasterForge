@@ -1,0 +1,8 @@
+{
+  "title": "book.tinkers2.workshop.transfer.title",
+  "text": "book.tinkers2.workshop.transfer.body",
+  "items": [
+    "tinkers2:smeltery_drain",
+    "tinkers2:fluid_channel"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "type": "tinkers2:melting",
+  "ingredient": "#tinkers2:recycling/pigiron_1",
+  "result": {
+    "id": "tinkers2:molten_pigiron",
+    "amount": 144
+  },
+  "temperature": 450
+}

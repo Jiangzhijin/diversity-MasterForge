@@ -1,0 +1,12 @@
+{
+  "type": "tinkers2:table_casting",
+  "mold": "tinkers2:hard_spaghetti",
+  "fluid": {
+    "ingredient": "minecraft:water",
+    "amount": 3000
+  },
+  "result": {
+    "id": "tinkers2:wet_spaghetti"
+  },
+  "time": 18000
+}

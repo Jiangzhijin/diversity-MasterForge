@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "B  ",
+    "BB ",
+    "BBB"
+  ],
+  "key": {
+    "B": "tinkers2:smooth_seared_bricks"
+  },
+  "result": {
+    "id": "tinkers2:smooth_seared_brick_stairs",
+    "count": 4
+  }
+}

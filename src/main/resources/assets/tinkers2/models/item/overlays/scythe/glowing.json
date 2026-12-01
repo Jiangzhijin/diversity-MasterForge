@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "tinkers2:item/overlays/scythe/mod_glowing"
+  }
+}

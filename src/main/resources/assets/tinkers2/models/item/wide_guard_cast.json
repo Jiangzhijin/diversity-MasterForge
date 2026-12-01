@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "tinkers2:item/workshop_molds/wide_guard_cast"
+  }
+}

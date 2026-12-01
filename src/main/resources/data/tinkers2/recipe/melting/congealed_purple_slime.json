@@ -1,0 +1,9 @@
+{
+  "type": "tinkers2:melting",
+  "ingredient": "tinkers2:congealed_purple_slime",
+  "result": {
+    "id": "tinkers2:molten_purple_slime",
+    "amount": 1000
+  },
+  "temperature": 364
+}

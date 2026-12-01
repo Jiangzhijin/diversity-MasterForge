@@ -1,0 +1,29 @@
+{
+  "ingredient": "energizedpower:energized_alloy_ingot",
+  "base": "iron",
+  "color": 15770440,
+  "head_durability": 490,
+  "speed": 6.9,
+  "attack": 4.2,
+  "handle_multiplier": 1.09,
+  "handle_durability": 60,
+  "extra_durability": 30,
+  "traits": [
+    {
+      "name": "激能步频",
+      "description": "冲刺时正确采掘时，获得 5.5 秒速度。",
+      "trigger": "mine",
+      "condition": "sprinting",
+      "effect": "speed",
+      "strength": 110
+    },
+    {
+      "name": "激能应急推进",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到弹射物伤害时，获得 5.75 秒速度。",
+      "trigger": "guard",
+      "condition": "#minecraft:is_projectile",
+      "effect": "speed",
+      "strength": 115
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "type": "tinkers2:melting",
+  "ingredient": "tinkers2:ardite_nugget",
+  "result": {
+    "id": "tinkers2:molten_ardite",
+    "amount": 16
+  },
+  "temperature": 440
+}

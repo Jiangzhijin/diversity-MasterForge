@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "tinkers2:block/seared_gauge"
+    },
+    "facing=east": {
+      "model": "tinkers2:block/seared_gauge",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "tinkers2:block/seared_gauge",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "tinkers2:block/seared_gauge",
+      "y": 270
+    }
+  }
+}

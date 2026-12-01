@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "tinkers2:forged_materials/builtin/cobalt",
+        "dyeable": {
+          "color_when_undyed": 2324189
+        }
+      },
+      {
+        "texture": "tinkers2:forged_materials/builtin/cobalt_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "tinkers2:forged_materials/builtin/cobalt",
+        "dyeable": {
+          "color_when_undyed": 2324189
+        }
+      },
+      {
+        "texture": "tinkers2:forged_materials/builtin/cobalt_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "tinkers2:forged_materials/builtin/cobalt",
+        "dyeable": {
+          "color_when_undyed": 2324189
+        }
+      },
+      {
+        "texture": "tinkers2:forged_materials/builtin/cobalt_hardware"
+      }
+    ]
+  }
+}

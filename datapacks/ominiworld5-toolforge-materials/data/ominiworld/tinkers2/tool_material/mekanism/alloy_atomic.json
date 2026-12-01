@@ -1,0 +1,37 @@
+{
+  "ingredient": "mekanism:alloy_atomic",
+  "base": "cobalt",
+  "color": 7384773,
+  "head_durability": 940,
+  "speed": 8.8,
+  "attack": 5.4,
+  "handle_multiplier": 1.16,
+  "handle_durability": 100,
+  "extra_durability": 50,
+  "traits": [
+    {
+      "name": "原子分选",
+      "description": "Y=0 以下正确采掘时，掉落物直接进入背包，装不下的照常掉落。",
+      "trigger": "mine",
+      "condition": "deep",
+      "effect": "collect",
+      "strength": 1
+    },
+    {
+      "name": "原子卸载",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到爆炸伤害减少 36%。同时满足多条时取最高值。",
+      "trigger": "guard",
+      "condition": "#minecraft:is_explosion",
+      "effect": "guard",
+      "strength": 36
+    },
+    {
+      "name": "原子脉冲",
+      "trigger": "mine",
+      "condition": "#c:ores",
+      "effect": "vein",
+      "strength": 320,
+      "description": "潜行采掘矿石时，最多额外连采 320 块相邻的同种矿石。"
+    }
+  ]
+}

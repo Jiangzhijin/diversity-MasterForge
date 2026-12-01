@@ -1,0 +1,29 @@
+{
+  "ingredient": "minecraft:calcite",
+  "base": "stone",
+  "color": 14013382,
+  "head_durability": 162,
+  "speed": 4.4,
+  "attack": 2.9,
+  "handle_multiplier": 0.96,
+  "handle_durability": 25,
+  "extra_durability": 12,
+  "traits": [
+    {
+      "name": "方解引晶",
+      "description": "采掘方解石或紫水晶块时，获得 6 秒急迫。",
+      "trigger": "mine",
+      "condition": "minecraft:calcite,minecraft:amethyst_block",
+      "effect": "haste",
+      "strength": 120
+    },
+    {
+      "name": "解晶识光",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到魔法伤害时，获得 16 秒夜视。",
+      "trigger": "guard",
+      "condition": "magic",
+      "effect": "vision",
+      "strength": 320
+    }
+  ]
+}

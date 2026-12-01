@@ -1,0 +1,29 @@
+{
+  "ingredient": "mekanism:ingot_uranium",
+  "base": "iron",
+  "color": 7836243,
+  "head_durability": 440,
+  "speed": 6.0,
+  "attack": 4.0,
+  "handle_multiplier": 1.04,
+  "handle_durability": 56,
+  "extra_durability": 28,
+  "traits": [
+    {
+      "name": "铀脉回响",
+      "description": "采掘铀矿石时，若有经验掉落，有 25% 概率额外获得 6 点经验。",
+      "trigger": "mine",
+      "condition": "#c:ores/uranium",
+      "effect": "xp",
+      "strength": 6
+    },
+    {
+      "name": "辐铀逆光",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到近战伤害时，使攻击者获得 7 秒发光。",
+      "trigger": "guard",
+      "condition": "melee",
+      "effect": "glow",
+      "strength": 140
+    }
+  ]
+}

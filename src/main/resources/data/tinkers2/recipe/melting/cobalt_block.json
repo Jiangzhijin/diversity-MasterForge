@@ -1,0 +1,9 @@
+{
+  "type": "tinkers2:melting",
+  "ingredient": "tinkers2:cobalt_block",
+  "result": {
+    "id": "tinkers2:molten_cobalt",
+    "amount": 1296
+  },
+  "temperature": 950
+}

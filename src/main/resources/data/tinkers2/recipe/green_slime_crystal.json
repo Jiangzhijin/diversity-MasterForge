@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": "tinkers2:green_slimy_mud",
+  "result": {
+    "id": "tinkers2:green_slime_crystal"
+  },
+  "experience": 0.5,
+  "cookingtime": 200
+}

@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "tinkers2:block/fluid_channel",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "tinkers2:block/fluid_channel",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "tinkers2:block/fluid_channel",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "tinkers2:block/fluid_channel",
+      "y": 270
+    }
+  }
+}

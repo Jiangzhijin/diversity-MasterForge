@@ -1,0 +1,12 @@
+{
+  "type": "tinkers2:table_casting",
+  "mold": "#tinkers2:cast_template/nugget",
+  "fluid": {
+    "ingredient": "tinkers2:molten_alubrass",
+    "amount": 144
+  },
+  "result": {
+    "id": "tinkers2:nugget_cast"
+  },
+  "time": 42
+}

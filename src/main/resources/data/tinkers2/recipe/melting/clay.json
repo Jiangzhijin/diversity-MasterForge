@@ -1,0 +1,9 @@
+{
+  "type": "tinkers2:melting",
+  "ingredient": "minecraft:clay",
+  "result": {
+    "id": "tinkers2:molten_clay",
+    "amount": 576
+  },
+  "temperature": 609
+}

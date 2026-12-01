@@ -1,0 +1,9 @@
+{
+  "type": "tinkers2:melting",
+  "ingredient": "tinkers2:obsidian_head",
+  "result": {
+    "id": "tinkers2:molten_obsidian",
+    "amount": 288
+  },
+  "temperature": 735
+}

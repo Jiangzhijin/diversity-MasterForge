@@ -1,0 +1,38 @@
+{
+  "textures": {
+    "edge": "tinkers2:block/seared_glass_frame",
+    "particle": "#edge"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        14,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "west": {
+          "texture": "#edge",
+          "cullface": "west"
+        },
+        "east": {
+          "texture": "#edge",
+          "cullface": "east"
+        },
+        "north": {
+          "texture": "#edge",
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#edge",
+          "cullface": "south"
+        }
+      }
+    }
+  ]
+}

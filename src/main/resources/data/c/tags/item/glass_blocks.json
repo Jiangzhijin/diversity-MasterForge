@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    "tinkers2:clear_glass",
+    "tinkers2:white_clear_stained_glass",
+    "tinkers2:orange_clear_stained_glass",
+    "tinkers2:magenta_clear_stained_glass",
+    "tinkers2:light_blue_clear_stained_glass",
+    "tinkers2:yellow_clear_stained_glass",
+    "tinkers2:lime_clear_stained_glass",
+    "tinkers2:pink_clear_stained_glass",
+    "tinkers2:gray_clear_stained_glass",
+    "tinkers2:light_gray_clear_stained_glass",
+    "tinkers2:cyan_clear_stained_glass",
+    "tinkers2:purple_clear_stained_glass",
+    "tinkers2:blue_clear_stained_glass",
+    "tinkers2:brown_clear_stained_glass",
+    "tinkers2:green_clear_stained_glass",
+    "tinkers2:red_clear_stained_glass",
+    "tinkers2:black_clear_stained_glass"
+  ]
+}

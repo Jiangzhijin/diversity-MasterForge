@@ -1,0 +1,9 @@
+{
+  "title": "book.tinkers2.alubrass.title",
+  "text": "book.tinkers2.alubrass.body",
+  "items": [
+    "tinkers2:aluminum_ore",
+    "tinkers2:alubrass_ingot",
+    "tinkers2:fancy_frame_alubrass"
+  ]
+}

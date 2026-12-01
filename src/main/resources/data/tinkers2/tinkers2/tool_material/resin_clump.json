@@ -1,0 +1,29 @@
+{
+  "ingredient": "minecraft:resin_clump",
+  "base": "slime",
+  "color": 15502649,
+  "head_durability": 110,
+  "speed": 3.7,
+  "attack": 2.3,
+  "handle_multiplier": 1.03,
+  "handle_durability": 30,
+  "extra_durability": 15,
+  "traits": [
+    {
+      "name": "琥珀黏刃",
+      "description": "冲刺近战命中时，使目标获得 3 秒缓慢。",
+      "trigger": "hit",
+      "condition": "sprinting",
+      "effect": "slow",
+      "strength": 60
+    },
+    {
+      "name": "琥珀卸力",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到摔落伤害时，获得 3.25 秒缓降。",
+      "trigger": "guard",
+      "condition": "#minecraft:is_fall",
+      "effect": "slowfall",
+      "strength": 65
+    }
+  ]
+}

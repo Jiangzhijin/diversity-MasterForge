@@ -1,0 +1,201 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "rung": "minecraft:block/andesite",
+    "particle": "minecraft:block/andesite"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        0,
+        14
+      ],
+      "to": [
+        4,
+        16,
+        16
+      ],
+      "faces": {
+        "up": {
+          "texture": "#rung"
+        },
+        "down": {
+          "texture": "#rung"
+        },
+        "north": {
+          "texture": "#rung"
+        },
+        "south": {
+          "texture": "#rung"
+        },
+        "east": {
+          "texture": "#rung"
+        },
+        "west": {
+          "texture": "#rung"
+        }
+      }
+    },
+    {
+      "from": [
+        12,
+        0,
+        14
+      ],
+      "to": [
+        14,
+        16,
+        16
+      ],
+      "faces": {
+        "up": {
+          "texture": "#rung"
+        },
+        "down": {
+          "texture": "#rung"
+        },
+        "north": {
+          "texture": "#rung"
+        },
+        "south": {
+          "texture": "#rung"
+        },
+        "east": {
+          "texture": "#rung"
+        },
+        "west": {
+          "texture": "#rung"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        1,
+        14
+      ],
+      "to": [
+        13,
+        3,
+        16
+      ],
+      "faces": {
+        "up": {
+          "texture": "#rung"
+        },
+        "down": {
+          "texture": "#rung"
+        },
+        "north": {
+          "texture": "#rung"
+        },
+        "south": {
+          "texture": "#rung"
+        },
+        "east": {
+          "texture": "#rung"
+        },
+        "west": {
+          "texture": "#rung"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        5,
+        14
+      ],
+      "to": [
+        13,
+        7,
+        16
+      ],
+      "faces": {
+        "up": {
+          "texture": "#rung"
+        },
+        "down": {
+          "texture": "#rung"
+        },
+        "north": {
+          "texture": "#rung"
+        },
+        "south": {
+          "texture": "#rung"
+        },
+        "east": {
+          "texture": "#rung"
+        },
+        "west": {
+          "texture": "#rung"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        9,
+        14
+      ],
+      "to": [
+        13,
+        11,
+        16
+      ],
+      "faces": {
+        "up": {
+          "texture": "#rung"
+        },
+        "down": {
+          "texture": "#rung"
+        },
+        "north": {
+          "texture": "#rung"
+        },
+        "south": {
+          "texture": "#rung"
+        },
+        "east": {
+          "texture": "#rung"
+        },
+        "west": {
+          "texture": "#rung"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        13,
+        14
+      ],
+      "to": [
+        13,
+        15,
+        16
+      ],
+      "faces": {
+        "up": {
+          "texture": "#rung"
+        },
+        "down": {
+          "texture": "#rung"
+        },
+        "north": {
+          "texture": "#rung"
+        },
+        "south": {
+          "texture": "#rung"
+        },
+        "east": {
+          "texture": "#rung"
+        },
+        "west": {
+          "texture": "#rung"
+        }
+      }
+    }
+  ]
+}

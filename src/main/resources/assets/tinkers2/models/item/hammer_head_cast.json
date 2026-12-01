@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "tinkers2:item/workshop_molds/hammer_head_cast"
+  }
+}

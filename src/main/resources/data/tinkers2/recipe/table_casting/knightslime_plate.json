@@ -1,0 +1,13 @@
+{
+  "type": "tinkers2:table_casting",
+  "mold": "tinkers2:plate_cast",
+  "fluid": {
+    "ingredient": "tinkers2:molten_knightslime",
+    "amount": 144
+  },
+  "result": {
+    "id": "tinkers2:knightslime_plate"
+  },
+  "time": 43,
+  "consume_mold": false
+}

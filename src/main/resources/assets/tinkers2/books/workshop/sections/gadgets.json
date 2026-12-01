@@ -1,0 +1,62 @@
+[
+  {
+    "name": "slime_islands",
+    "type": "text",
+    "data": "pages/slime_islands.json"
+  },
+  {
+    "name": "slime_gadgets",
+    "type": "text",
+    "data": "pages/slime_gadgets.json"
+  },
+  {
+    "name": "surface_gadgets",
+    "type": "text",
+    "data": "pages/surface_gadgets.json"
+  },
+  {
+    "name": "drying",
+    "type": "text",
+    "data": "pages/drying.json"
+  },
+  {
+    "name": "wood_transport",
+    "type": "text",
+    "data": "pages/wood_transport.json"
+  },
+  {
+    "name": "fancy_frames",
+    "type": "text",
+    "data": "pages/fancy_frames.json"
+  },
+  {
+    "name": "brownstone",
+    "type": "text",
+    "data": "pages/brownstone.json"
+  },
+  {
+    "name": "piggyback_pack",
+    "type": "text",
+    "data": "pages/piggyback_pack.json"
+  },
+  {
+    "name": "spaghetti",
+    "type": "text",
+    "data": "pages/spaghetti.json"
+  },
+  {
+    "name": "slime_channels",
+    "type": "text",
+    "data": "pages/slime_channels.json"
+  },
+  {
+    "name": "metal_forms",
+    "type": "text",
+    "data": "pages/metal_forms.json"
+  },
+  {
+    "name": "alubrass",
+    "type": "text",
+    "data": "pages/alubrass.json"
+  }
+]

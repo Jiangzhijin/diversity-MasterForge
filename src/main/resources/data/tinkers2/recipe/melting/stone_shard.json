@@ -1,0 +1,9 @@
+{
+  "type": "tinkers2:melting",
+  "ingredient": "tinkers2:stone_shard",
+  "result": {
+    "id": "tinkers2:molten_seared_stone",
+    "amount": 36
+  },
+  "temperature": 550
+}

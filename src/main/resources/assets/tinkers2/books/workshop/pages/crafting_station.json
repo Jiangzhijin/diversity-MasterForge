@@ -1,0 +1,8 @@
+{
+  "title": "book.tinkers2.crafting_station.title",
+  "text": "book.tinkers2.crafting_station.body",
+  "items": [
+    "tinkers2:crafting_station",
+    "minecraft:chest"
+  ]
+}

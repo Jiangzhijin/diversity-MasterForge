@@ -1,0 +1,9 @@
+{
+  "type": "tinkers2:melting",
+  "ingredient": "minecraft:gold_block",
+  "result": {
+    "id": "tinkers2:molten_gold",
+    "amount": 1296
+  },
+  "temperature": 532
+}

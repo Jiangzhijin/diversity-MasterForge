@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "tinkers2:forged_materials/tinkers2/echo_shard",
+        "dyeable": {
+          "color_when_undyed": 2324344
+        }
+      },
+      {
+        "texture": "tinkers2:forged_materials/tinkers2/echo_shard_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "tinkers2:forged_materials/tinkers2/echo_shard",
+        "dyeable": {
+          "color_when_undyed": 2324344
+        }
+      },
+      {
+        "texture": "tinkers2:forged_materials/tinkers2/echo_shard_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "tinkers2:forged_materials/tinkers2/echo_shard",
+        "dyeable": {
+          "color_when_undyed": 2324344
+        }
+      },
+      {
+        "texture": "tinkers2:forged_materials/tinkers2/echo_shard_hardware"
+      }
+    ]
+  }
+}

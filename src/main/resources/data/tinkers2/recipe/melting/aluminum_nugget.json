@@ -1,0 +1,9 @@
+{
+  "type": "tinkers2:melting",
+  "ingredient": "tinkers2:aluminum_nugget",
+  "result": {
+    "id": "tinkers2:molten_aluminum",
+    "amount": 16
+  },
+  "temperature": 307
+}

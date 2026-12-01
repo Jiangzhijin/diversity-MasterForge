@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "tinkers2:item/axe",
+    "tints": [
+      {
+        "type": "tinkers2:tool_material",
+        "layer": 0
+      },
+      {
+        "type": "tinkers2:tool_material",
+        "layer": 1
+      },
+      {
+        "type": "tinkers2:tool_material",
+        "layer": 2
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "ingredient": "minecraft:turtle_scute",
+  "base": "prismarine",
+  "color": 6588723,
+  "head_durability": 360,
+  "speed": 4.7,
+  "attack": 3.2,
+  "handle_multiplier": 1.12,
+  "handle_durability": 75,
+  "extra_durability": 37,
+  "traits": [
+    {
+      "name": "龟息作业",
+      "description": "在水中正确采掘时，获得 10 秒水下呼吸。",
+      "trigger": "mine",
+      "condition": "water",
+      "effect": "breath",
+      "strength": 200
+    },
+    {
+      "name": "龟壳封潮",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到溺水伤害时，获得 5 秒水下呼吸。",
+      "trigger": "guard",
+      "condition": "#minecraft:is_drowning",
+      "effect": "breath",
+      "strength": 100
+    }
+  ]
+}

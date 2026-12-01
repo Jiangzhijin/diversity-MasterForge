@@ -1,0 +1,37 @@
+{
+  "ingredient": "minecraft:gold_ingot",
+  "base": "copper",
+  "color": 16370517,
+  "head_durability": 136,
+  "speed": 9.5,
+  "attack": 3.2,
+  "handle_multiplier": 0.95,
+  "handle_durability": 25,
+  "extra_durability": 12,
+  "traits": [
+    {
+      "name": "鎏金拾遗",
+      "description": "采掘矿石时，掉落物直接进入背包，装不下的照常掉落。",
+      "trigger": "mine",
+      "condition": "#c:ores",
+      "effect": "collect",
+      "strength": 1
+    },
+    {
+      "name": "金箔避溅",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到火焰伤害减少 18%。同时满足多条时取最高值。",
+      "trigger": "guard",
+      "condition": "#minecraft:is_fire",
+      "effect": "guard",
+      "strength": 18
+    },
+    {
+      "name": "金流回铸",
+      "trigger": "mine",
+      "condition": "#c:ores",
+      "effect": "xp_mend",
+      "strength": 12,
+      "description": "矿石的经验优先修复手持工具，每点经验修复 12 点耐久。"
+    }
+  ]
+}

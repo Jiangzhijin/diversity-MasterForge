@@ -1,0 +1,11 @@
+{
+  "ingredient": "minecraft:sulfur_bricks",
+  "base": "stone",
+  "color": 12551439,
+  "head_durability": 460,
+  "speed": 6.6,
+  "attack": 4.2,
+  "handle_multiplier": 1.1,
+  "handle_durability": 45,
+  "extra_durability": 30
+}

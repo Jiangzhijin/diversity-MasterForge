@@ -1,0 +1,8 @@
+{
+  "type": "tinkers2:drying",
+  "ingredient": "minecraft:salmon",
+  "result": {
+    "id": "tinkers2:jerky_salmon"
+  },
+  "time": 6000
+}

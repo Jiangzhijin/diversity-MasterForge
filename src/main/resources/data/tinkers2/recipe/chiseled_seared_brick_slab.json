@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "BBB"
+  ],
+  "key": {
+    "B": "tinkers2:chiseled_seared_bricks"
+  },
+  "result": {
+    "id": "tinkers2:chiseled_seared_brick_slab",
+    "count": 6
+  }
+}

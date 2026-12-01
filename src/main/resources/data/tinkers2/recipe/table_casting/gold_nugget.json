@@ -1,0 +1,13 @@
+{
+  "type": "tinkers2:table_casting",
+  "mold": "tinkers2:nugget_cast",
+  "fluid": {
+    "ingredient": "tinkers2:molten_gold",
+    "amount": 16
+  },
+  "result": {
+    "id": "minecraft:gold_nugget"
+  },
+  "time": 26,
+  "consume_mold": false
+}

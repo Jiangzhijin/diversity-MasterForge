@@ -1,0 +1,37 @@
+{
+  "ingredient": "minecraft:spider_eye",
+  "base": "cactus",
+  "color": 11352129,
+  "head_durability": 130,
+  "speed": 3.4,
+  "attack": 3.1,
+  "handle_multiplier": 0.9,
+  "handle_durability": 20,
+  "extra_durability": 10,
+  "traits": [
+    {
+      "name": "蛛丝反咬",
+      "description": "近战命中节肢生物时，使目标获得 5 秒缓慢。",
+      "trigger": "hit",
+      "condition": "arthropod",
+      "effect": "slow",
+      "strength": 100
+    },
+    {
+      "name": "缠丝反制",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到近战伤害时，使攻击者获得 4 秒缓慢。",
+      "trigger": "guard",
+      "condition": "melee",
+      "effect": "slow",
+      "strength": 80
+    },
+    {
+      "name": "织网汲取",
+      "trigger": "hit",
+      "condition": "arthropod",
+      "effect": "siphon",
+      "strength": 4,
+      "description": "近战命中仍存活的节肢生物时，回复自身 2 点生命。"
+    }
+  ]
+}

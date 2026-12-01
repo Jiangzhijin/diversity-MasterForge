@@ -1,0 +1,12 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:single",
+      "resource": "tinkers2:block/molten_metal"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "tinkers2:block/molten_metal_flow"
+    }
+  ]
+}

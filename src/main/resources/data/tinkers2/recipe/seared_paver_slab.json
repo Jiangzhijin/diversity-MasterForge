@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "BBB"
+  ],
+  "key": {
+    "B": "tinkers2:seared_paver"
+  },
+  "result": {
+    "id": "tinkers2:seared_paver_slab",
+    "count": 6
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "tinkers2:table_casting",
+  "fluid": {
+    "ingredient": "tinkers2:molten_seared_stone",
+    "amount": 576
+  },
+  "result": {
+    "id": "tinkers2:seared_furnace_controller"
+  },
+  "time": 204,
+  "mold": "minecraft:furnace",
+  "basin": true
+}

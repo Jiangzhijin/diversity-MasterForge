@@ -1,0 +1,8 @@
+{
+  "parent": "tinkers2:block/tool_forge",
+  "textures": {
+    "leg": "minecraft:block/copper_block",
+    "legBottom": "minecraft:block/copper_block",
+    "bottom": "minecraft:block/copper_block"
+  }
+}

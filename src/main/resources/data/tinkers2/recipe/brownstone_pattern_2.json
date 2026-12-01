@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "tinkers2:brownstone",
+  "ingredients": [
+    "tinkers2:brownstone_paver"
+  ],
+  "result": {
+    "id": "tinkers2:brownstone_bricks"
+  }
+}

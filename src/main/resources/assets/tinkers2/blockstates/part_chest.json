@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "tinkers2:block/part_chest"
+    },
+    "facing=east": {
+      "model": "tinkers2:block/part_chest",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "tinkers2:block/part_chest",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "tinkers2:block/part_chest",
+      "y": 270
+    }
+  }
+}

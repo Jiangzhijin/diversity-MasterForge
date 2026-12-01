@@ -1,0 +1,37 @@
+{
+  "ingredient": "minecraft:nether_star",
+  "base": "manyullyn",
+  "color": 15068371,
+  "head_durability": 1450,
+  "speed": 8.4,
+  "attack": 6.7,
+  "handle_multiplier": 1.19,
+  "handle_durability": 120,
+  "extra_durability": 60,
+  "traits": [
+    {
+      "name": "星辉续命",
+      "description": "半血及以下近战击杀时，恢复 5 点生命值。",
+      "trigger": "kill",
+      "condition": "hurt",
+      "effect": "heal",
+      "strength": 5
+    },
+    {
+      "name": "星环避震",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到爆炸伤害减少 34%。同时满足多条时取最高值。",
+      "trigger": "guard",
+      "condition": "#minecraft:is_explosion",
+      "effect": "guard",
+      "strength": 34
+    },
+    {
+      "name": "星核爆裂",
+      "trigger": "kill",
+      "condition": "always",
+      "effect": "shockwave",
+      "strength": 16,
+      "description": "近战击杀时，从目标位置放出冲击，对周围 3 格内敌对生物造成 16 点伤害。"
+    }
+  ]
+}

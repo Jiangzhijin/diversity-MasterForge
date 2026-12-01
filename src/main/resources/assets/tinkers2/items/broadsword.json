@@ -1,0 +1,662 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "tinkers2:broken_tool",
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "tinkers2:item/broadsword_broken",
+      "tints": [
+        {
+          "type": "tinkers2:tool_material",
+          "layer": 0
+        },
+        {
+          "type": "tinkers2:tool_material",
+          "layer": 1
+        },
+        {
+          "type": "tinkers2:tool_material",
+          "layer": 2
+        }
+      ]
+    },
+    "on_false": {
+      "type": "minecraft:composite",
+      "models": [
+        {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/broadsword",
+          "tints": [
+            {
+              "type": "tinkers2:tool_material",
+              "layer": 0
+            },
+            {
+              "type": "tinkers2:tool_material",
+              "layer": 1
+            },
+            {
+              "type": "tinkers2:tool_material",
+              "layer": 2
+            }
+          ]
+        },
+        {
+          "type": "minecraft:condition",
+          "property": "tinkers2:tool_modifier",
+          "modifier": "haste",
+          "on_true": {
+            "type": "minecraft:composite",
+            "transformation": {
+              "scale": [
+                1,
+                1,
+                1.015
+              ],
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "left_rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "right_rotation": [
+                0,
+                0,
+                0,
+                1
+              ]
+            },
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "tinkers2:item/overlays/broadsword/haste"
+              }
+            ]
+          },
+          "on_false": {
+            "type": "minecraft:empty"
+          }
+        },
+        {
+          "type": "minecraft:condition",
+          "property": "tinkers2:tool_modifier",
+          "modifier": "sharpness",
+          "on_true": {
+            "type": "minecraft:composite",
+            "transformation": {
+              "scale": [
+                1,
+                1,
+                1.02
+              ],
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "left_rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "right_rotation": [
+                0,
+                0,
+                0,
+                1
+              ]
+            },
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "tinkers2:item/overlays/broadsword/sharpness"
+              }
+            ]
+          },
+          "on_false": {
+            "type": "minecraft:empty"
+          }
+        },
+        {
+          "type": "minecraft:condition",
+          "property": "tinkers2:tool_modifier",
+          "modifier": "reinforced",
+          "on_true": {
+            "type": "minecraft:composite",
+            "transformation": {
+              "scale": [
+                1,
+                1,
+                1.025
+              ],
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "left_rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "right_rotation": [
+                0,
+                0,
+                0,
+                1
+              ]
+            },
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "tinkers2:item/overlays/broadsword/reinforced"
+              }
+            ]
+          },
+          "on_false": {
+            "type": "minecraft:empty"
+          }
+        },
+        {
+          "type": "minecraft:condition",
+          "property": "tinkers2:tool_modifier",
+          "modifier": "luck",
+          "on_true": {
+            "type": "minecraft:composite",
+            "transformation": {
+              "scale": [
+                1,
+                1,
+                1.03
+              ],
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "left_rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "right_rotation": [
+                0,
+                0,
+                0,
+                1
+              ]
+            },
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "tinkers2:item/overlays/broadsword/luck"
+              }
+            ]
+          },
+          "on_false": {
+            "type": "minecraft:empty"
+          }
+        },
+        {
+          "type": "minecraft:condition",
+          "property": "tinkers2:tool_modifier",
+          "modifier": "diamond",
+          "on_true": {
+            "type": "minecraft:composite",
+            "transformation": {
+              "scale": [
+                1,
+                1,
+                1.035
+              ],
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "left_rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "right_rotation": [
+                0,
+                0,
+                0,
+                1
+              ]
+            },
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "tinkers2:item/overlays/broadsword/diamond"
+              }
+            ]
+          },
+          "on_false": {
+            "type": "minecraft:empty"
+          }
+        },
+        {
+          "type": "minecraft:condition",
+          "property": "tinkers2:tool_modifier",
+          "modifier": "emerald",
+          "on_true": {
+            "type": "minecraft:composite",
+            "transformation": {
+              "scale": [
+                1,
+                1,
+                1.04
+              ],
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "left_rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "right_rotation": [
+                0,
+                0,
+                0,
+                1
+              ]
+            },
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "tinkers2:item/overlays/broadsword/emerald"
+              }
+            ]
+          },
+          "on_false": {
+            "type": "minecraft:empty"
+          }
+        },
+        {
+          "type": "minecraft:condition",
+          "property": "tinkers2:tool_modifier",
+          "modifier": "fiery",
+          "on_true": {
+            "type": "minecraft:composite",
+            "transformation": {
+              "scale": [
+                1,
+                1,
+                1.045
+              ],
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "left_rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "right_rotation": [
+                0,
+                0,
+                0,
+                1
+              ]
+            },
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "tinkers2:item/overlays/broadsword/fiery"
+              }
+            ]
+          },
+          "on_false": {
+            "type": "minecraft:empty"
+          }
+        },
+        {
+          "type": "minecraft:condition",
+          "property": "tinkers2:tool_modifier",
+          "modifier": "silktouch",
+          "on_true": {
+            "type": "minecraft:composite",
+            "transformation": {
+              "scale": [
+                1,
+                1,
+                1.05
+              ],
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "left_rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "right_rotation": [
+                0,
+                0,
+                0,
+                1
+              ]
+            },
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "tinkers2:item/overlays/broadsword/silktouch"
+              }
+            ]
+          },
+          "on_false": {
+            "type": "minecraft:empty"
+          }
+        },
+        {
+          "type": "minecraft:condition",
+          "property": "tinkers2:tool_modifier",
+          "modifier": "necrotic",
+          "on_true": {
+            "type": "minecraft:composite",
+            "transformation": {
+              "scale": [
+                1,
+                1,
+                1.055
+              ],
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "left_rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "right_rotation": [
+                0,
+                0,
+                0,
+                1
+              ]
+            },
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "tinkers2:item/overlays/broadsword/necrotic"
+              }
+            ]
+          },
+          "on_false": {
+            "type": "minecraft:empty"
+          }
+        },
+        {
+          "type": "minecraft:condition",
+          "property": "tinkers2:tool_modifier",
+          "modifier": "glowing",
+          "on_true": {
+            "type": "minecraft:composite",
+            "transformation": {
+              "scale": [
+                1,
+                1,
+                1.06
+              ],
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "left_rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "right_rotation": [
+                0,
+                0,
+                0,
+                1
+              ]
+            },
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "tinkers2:item/overlays/broadsword/glowing"
+              }
+            ]
+          },
+          "on_false": {
+            "type": "minecraft:empty"
+          }
+        },
+        {
+          "type": "minecraft:condition",
+          "property": "tinkers2:tool_modifier",
+          "modifier": "mending_moss",
+          "on_true": {
+            "type": "minecraft:composite",
+            "transformation": {
+              "scale": [
+                1,
+                1,
+                1.065
+              ],
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "left_rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "right_rotation": [
+                0,
+                0,
+                0,
+                1
+              ]
+            },
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "tinkers2:item/overlays/broadsword/mending_moss"
+              }
+            ]
+          },
+          "on_false": {
+            "type": "minecraft:empty"
+          }
+        },
+        {
+          "type": "minecraft:condition",
+          "property": "tinkers2:tool_modifier",
+          "modifier": "soulbound",
+          "on_true": {
+            "type": "minecraft:composite",
+            "transformation": {
+              "scale": [
+                1,
+                1,
+                1.07
+              ],
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "left_rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "right_rotation": [
+                0,
+                0,
+                0,
+                1
+              ]
+            },
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "tinkers2:item/overlays/broadsword/soulbound"
+              }
+            ]
+          },
+          "on_false": {
+            "type": "minecraft:empty"
+          }
+        },
+        {
+          "type": "minecraft:condition",
+          "property": "tinkers2:tool_modifier",
+          "modifier": "smite",
+          "on_true": {
+            "type": "minecraft:composite",
+            "transformation": {
+              "scale": [
+                1,
+                1,
+                1.08
+              ],
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "left_rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "right_rotation": [
+                0,
+                0,
+                0,
+                1
+              ]
+            },
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "tinkers2:item/overlays/broadsword/smite"
+              }
+            ]
+          },
+          "on_false": {
+            "type": "minecraft:empty"
+          }
+        },
+        {
+          "type": "minecraft:condition",
+          "property": "tinkers2:tool_modifier",
+          "modifier": "bane_of_arthopods",
+          "on_true": {
+            "type": "minecraft:composite",
+            "transformation": {
+              "scale": [
+                1,
+                1,
+                1.085
+              ],
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "left_rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "right_rotation": [
+                0,
+                0,
+                0,
+                1
+              ]
+            },
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "tinkers2:item/overlays/broadsword/bane_of_arthopods"
+              }
+            ]
+          },
+          "on_false": {
+            "type": "minecraft:empty"
+          }
+        },
+        {
+          "type": "minecraft:condition",
+          "property": "tinkers2:tool_modifier",
+          "modifier": "beheading",
+          "on_true": {
+            "type": "minecraft:composite",
+            "transformation": {
+              "scale": [
+                1,
+                1,
+                1.09
+              ],
+              "translation": [
+                0,
+                0,
+                0
+              ],
+              "left_rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "right_rotation": [
+                0,
+                0,
+                0,
+                1
+              ]
+            },
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "tinkers2:item/overlays/broadsword/beheading"
+              }
+            ]
+          },
+          "on_false": {
+            "type": "minecraft:empty"
+          }
+        }
+      ]
+    }
+  }
+}

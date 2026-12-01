@@ -1,0 +1,29 @@
+{
+  "ingredient": "mekanism:alloy_reinforced",
+  "base": "iron",
+  "color": 6925956,
+  "head_durability": 670,
+  "speed": 7.1,
+  "attack": 4.5,
+  "handle_multiplier": 1.13,
+  "handle_durability": 79,
+  "extra_durability": 39,
+  "traits": [
+    {
+      "name": "强化回弹",
+      "description": "Y=0 以下正确采掘时，有 20% 概率为手中的工具恢复 5 点耐久。",
+      "trigger": "mine",
+      "condition": "deep",
+      "effect": "repair",
+      "strength": 5
+    },
+    {
+      "name": "强化迎击",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到近战伤害时，使攻击者获得 4.25 秒虚弱。",
+      "trigger": "guard",
+      "condition": "melee",
+      "effect": "weak",
+      "strength": 85
+    }
+  ]
+}

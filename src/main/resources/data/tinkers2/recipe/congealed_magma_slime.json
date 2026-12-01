@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SS",
+    "SS"
+  ],
+  "key": {
+    "S": "tinkers2:magma_slimeball"
+  },
+  "result": {
+    "id": "tinkers2:congealed_magma_slime"
+  }
+}

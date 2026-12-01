@@ -1,0 +1,29 @@
+{
+  "ingredient": "minecraft:emerald",
+  "base": "prismarine",
+  "color": 3200103,
+  "head_durability": 590,
+  "speed": 7.2,
+  "attack": 4.4,
+  "handle_multiplier": 1.13,
+  "handle_durability": 90,
+  "extra_durability": 45,
+  "traits": [
+    {
+      "name": "翠砂凝华",
+      "description": "采掘绿宝石矿石时，若有经验掉落，有 25% 概率额外获得 5 点经验。",
+      "trigger": "mine",
+      "condition": "minecraft:emerald_ore,minecraft:deepslate_emerald_ore",
+      "effect": "xp",
+      "strength": 5
+    },
+    {
+      "name": "翠光退敌",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到近战伤害时，使攻击者获得 5 秒发光。",
+      "trigger": "guard",
+      "condition": "melee",
+      "effect": "glow",
+      "strength": 100
+    }
+  ]
+}

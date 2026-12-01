@@ -1,0 +1,9 @@
+{
+  "type": "tinkers2:melting",
+  "ingredient": "minecraft:golden_horse_armor",
+  "result": {
+    "id": "tinkers2:molten_gold",
+    "amount": 576
+  },
+  "temperature": 479
+}

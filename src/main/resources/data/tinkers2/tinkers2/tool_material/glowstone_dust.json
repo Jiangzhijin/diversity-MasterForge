@@ -1,0 +1,29 @@
+{
+  "ingredient": "minecraft:glowstone_dust",
+  "base": "firewood",
+  "color": 15121496,
+  "head_durability": 140,
+  "speed": 5.5,
+  "attack": 3.1,
+  "handle_multiplier": 0.98,
+  "handle_durability": 25,
+  "extra_durability": 12,
+  "traits": [
+    {
+      "name": "萤火入瞳",
+      "description": "黑暗中正确采掘时，获得 15 秒夜视。",
+      "trigger": "mine",
+      "condition": "dark",
+      "effect": "vision",
+      "strength": 300
+    },
+    {
+      "name": "灼影指路",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到火焰伤害时，获得 14 秒夜视。",
+      "trigger": "guard",
+      "condition": "#minecraft:is_fire",
+      "effect": "vision",
+      "strength": 280
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "tinkers2:block/brownstone_tiles_slab"
+    },
+    "type=double": {
+      "model": "tinkers2:block/brownstone_tiles"
+    },
+    "type=top": {
+      "model": "tinkers2:block/brownstone_tiles_slab_top"
+    }
+  }
+}

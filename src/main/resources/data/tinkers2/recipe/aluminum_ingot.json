@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": "tinkers2:raw_aluminum",
+  "result": {
+    "id": "tinkers2:aluminum_ingot"
+  },
+  "experience": 0.7,
+  "cookingtime": 200
+}

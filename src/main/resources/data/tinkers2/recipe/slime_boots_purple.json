@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "B B",
+    "C C"
+  ],
+  "key": {
+    "C": "tinkers2:congealed_purple_slime",
+    "B": "tinkers2:purple_slimeball"
+  },
+  "result": {
+    "id": "tinkers2:slime_boots_purple"
+  },
+  "group": "tinkers2:slime_boots"
+}

@@ -1,0 +1,29 @@
+{
+  "ingredient": "powah:crystal_niotic",
+  "base": "prismarine",
+  "color": 5619422,
+  "head_durability": 580,
+  "speed": 7.5,
+  "attack": 4.6,
+  "handle_multiplier": 1.08,
+  "handle_durability": 56,
+  "extra_durability": 28,
+  "traits": [
+    {
+      "name": "寒晶止足",
+      "description": "近战命中雨中或水中的目标时，使目标获得 5 秒缓慢。",
+      "trigger": "hit",
+      "condition": "wet_target",
+      "effect": "slow",
+      "strength": 100
+    },
+    {
+      "name": "寒晶防冻",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到冻结伤害减少 42%。同时满足多条时取最高值。",
+      "trigger": "guard",
+      "condition": "#minecraft:is_freezing",
+      "effect": "guard",
+      "strength": 42
+    }
+  ]
+}

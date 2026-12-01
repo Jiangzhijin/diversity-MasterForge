@@ -1,0 +1,29 @@
+{
+  "ingredient": "minecraft:phantom_membrane",
+  "base": "wood",
+  "color": 9739671,
+  "head_durability": 150,
+  "speed": 4.2,
+  "attack": 2.7,
+  "handle_multiplier": 1.15,
+  "handle_durability": 45,
+  "extra_durability": 22,
+  "traits": [
+    {
+      "name": "薄翼缓落",
+      "description": "在空中正确采掘时，获得 4.25 秒缓降。",
+      "trigger": "mine",
+      "condition": "airborne",
+      "effect": "slowfall",
+      "strength": 85
+    },
+    {
+      "name": "回翼",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到摔落伤害时，获得 5 秒缓降。",
+      "trigger": "guard",
+      "condition": "#minecraft:is_fall",
+      "effect": "slowfall",
+      "strength": 100
+    }
+  ]
+}

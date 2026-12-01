@@ -1,0 +1,29 @@
+{
+  "ingredient": "minecraft:purpur_block",
+  "base": "endstone",
+  "color": 11563180,
+  "head_durability": 290,
+  "speed": 4.9,
+  "attack": 3.5,
+  "handle_multiplier": 1.01,
+  "handle_durability": 42,
+  "extra_durability": 21,
+  "traits": [
+    {
+      "name": "紫珀踏风",
+      "description": "采掘紫珀建筑方块时，获得 6 秒缓降。",
+      "trigger": "mine",
+      "condition": "minecraft:purpur_block,minecraft:purpur_pillar,minecraft:purpur_stairs",
+      "effect": "slowfall",
+      "strength": 120
+    },
+    {
+      "name": "紫珀离地",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到摔落伤害时，获得 4.5 秒跳跃提升。",
+      "trigger": "guard",
+      "condition": "#minecraft:is_fall",
+      "effect": "jump",
+      "strength": 90
+    }
+  ]
+}

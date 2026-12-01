@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "tinkers2:forged_materials/tinkers2/diamond",
+        "dyeable": {
+          "color_when_undyed": 6153683
+        }
+      },
+      {
+        "texture": "tinkers2:forged_materials/tinkers2/diamond_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "tinkers2:forged_materials/tinkers2/diamond",
+        "dyeable": {
+          "color_when_undyed": 6153683
+        }
+      },
+      {
+        "texture": "tinkers2:forged_materials/tinkers2/diamond_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "tinkers2:forged_materials/tinkers2/diamond",
+        "dyeable": {
+          "color_when_undyed": 6153683
+        }
+      },
+      {
+        "texture": "tinkers2:forged_materials/tinkers2/diamond_hardware"
+      }
+    ]
+  }
+}

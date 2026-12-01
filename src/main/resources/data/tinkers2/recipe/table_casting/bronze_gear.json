@@ -1,0 +1,13 @@
+{
+  "type": "tinkers2:table_casting",
+  "mold": "tinkers2:gear_cast",
+  "fluid": {
+    "ingredient": "tinkers2:molten_bronze",
+    "amount": 576
+  },
+  "result": {
+    "id": "tinkers2:bronze_gear"
+  },
+  "time": 87,
+  "consume_mold": false
+}

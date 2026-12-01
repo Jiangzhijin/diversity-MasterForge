@@ -1,0 +1,17 @@
+[
+  {
+    "name": "furnace",
+    "type": "text",
+    "data": "pages/furnace.json"
+  },
+  {
+    "name": "furnace_structure",
+    "type": "structure",
+    "data": "pages/furnace_structure.json"
+  },
+  {
+    "name": "fuel",
+    "type": "text",
+    "data": "pages/fuel.json"
+  }
+]

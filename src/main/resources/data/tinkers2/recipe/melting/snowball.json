@@ -1,0 +1,9 @@
+{
+  "type": "tinkers2:melting",
+  "ingredient": "minecraft:snowball",
+  "result": {
+    "id": "minecraft:water",
+    "amount": 125
+  },
+  "temperature": 301
+}

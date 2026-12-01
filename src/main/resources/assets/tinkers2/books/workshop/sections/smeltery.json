@@ -1,0 +1,22 @@
+[
+  {
+    "name": "melting",
+    "type": "text",
+    "data": "pages/melting.json"
+  },
+  {
+    "name": "casting",
+    "type": "text",
+    "data": "pages/casting.json"
+  },
+  {
+    "name": "smeltery_structure",
+    "type": "structure",
+    "data": "pages/smeltery_structure.json"
+  },
+  {
+    "name": "smeltery_heat",
+    "type": "text",
+    "data": "pages/smeltery_heat.json"
+  }
+]

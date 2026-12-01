@@ -1,0 +1,17 @@
+[
+  {
+    "name": "tank",
+    "type": "text",
+    "data": "pages/tank.json"
+  },
+  {
+    "name": "tank_structure",
+    "type": "structure",
+    "data": "pages/tank_structure.json"
+  },
+  {
+    "name": "transfer",
+    "type": "text",
+    "data": "pages/transfer.json"
+  }
+]

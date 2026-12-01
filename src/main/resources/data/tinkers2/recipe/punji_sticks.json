@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "R R",
+    " R ",
+    "R R"
+  ],
+  "key": {
+    "R": "minecraft:sugar_cane"
+  },
+  "result": {
+    "id": "tinkers2:punji_sticks",
+    "count": 3
+  }
+}

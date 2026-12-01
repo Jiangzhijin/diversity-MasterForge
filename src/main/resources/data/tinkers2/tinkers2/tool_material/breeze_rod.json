@@ -1,0 +1,37 @@
+{
+  "ingredient": "minecraft:breeze_rod",
+  "base": "wood",
+  "color": 11059176,
+  "head_durability": 230,
+  "speed": 7.0,
+  "attack": 3.4,
+  "handle_multiplier": 1.1,
+  "handle_durability": 42,
+  "extra_durability": 21,
+  "traits": [
+    {
+      "name": "风切卸力",
+      "description": "空中近战命中时，获得 3.5 秒缓降。",
+      "trigger": "hit",
+      "condition": "airborne",
+      "effect": "slowfall",
+      "strength": 70
+    },
+    {
+      "name": "接风回步",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到摔落伤害时，获得 4.5 秒速度。",
+      "trigger": "guard",
+      "condition": "#minecraft:is_fall",
+      "effect": "speed",
+      "strength": 90
+    },
+    {
+      "name": "逆风击退",
+      "trigger": "hit",
+      "condition": "airborne",
+      "effect": "launch",
+      "strength": 16,
+      "description": "空中近战命中后，把存活的目标击退。"
+    }
+  ]
+}

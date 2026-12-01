@@ -1,0 +1,9 @@
+{
+  "type": "tinkers2:melting",
+  "ingredient": "#c:glass_blocks",
+  "result": {
+    "id": "tinkers2:molten_glass",
+    "amount": 1000
+  },
+  "temperature": 599
+}

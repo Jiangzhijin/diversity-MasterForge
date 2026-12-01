@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "tinkers2:brownstone",
+  "ingredients": [
+    "tinkers2:creeper_brownstone_bricks"
+  ],
+  "result": {
+    "id": "tinkers2:small_brownstone_bricks"
+  }
+}

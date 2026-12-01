@@ -1,0 +1,87 @@
+[
+  {
+    "name": "assembly",
+    "type": "text",
+    "data": "pages/assembly.json"
+  },
+  {
+    "name": "crafting_station",
+    "type": "text",
+    "data": "pages/crafting_station.json"
+  },
+  {
+    "name": "tool_pickaxe",
+    "type": "tool",
+    "data": "pages/tool_pickaxe.json"
+  },
+  {
+    "name": "tool_axe",
+    "type": "tool",
+    "data": "pages/tool_axe.json"
+  },
+  {
+    "name": "tool_shovel",
+    "type": "tool",
+    "data": "pages/tool_shovel.json"
+  },
+  {
+    "name": "tool_broadsword",
+    "type": "tool",
+    "data": "pages/tool_broadsword.json"
+  },
+  {
+    "name": "tool_hammer",
+    "type": "tool",
+    "data": "pages/tool_hammer.json"
+  },
+  {
+    "name": "tool_excavator",
+    "type": "tool",
+    "data": "pages/tool_excavator.json"
+  },
+  {
+    "name": "tool_lumberaxe",
+    "type": "tool",
+    "data": "pages/tool_lumberaxe.json"
+  },
+  {
+    "name": "tool_cleaver",
+    "type": "tool",
+    "data": "pages/tool_cleaver.json"
+  },
+  {
+    "name": "tool_kama",
+    "type": "tool",
+    "data": "pages/tool_kama.json"
+  },
+  {
+    "name": "tool_scythe",
+    "type": "tool",
+    "data": "pages/tool_scythe.json"
+  },
+  {
+    "name": "tool_mattock",
+    "type": "tool",
+    "data": "pages/tool_mattock.json"
+  },
+  {
+    "name": "tool_longsword",
+    "type": "tool",
+    "data": "pages/tool_longsword.json"
+  },
+  {
+    "name": "tool_rapier",
+    "type": "tool",
+    "data": "pages/tool_rapier.json"
+  },
+  {
+    "name": "tool_battle_sign",
+    "type": "tool",
+    "data": "pages/tool_battle_sign.json"
+  },
+  {
+    "name": "tool_fry_pan",
+    "type": "tool",
+    "data": "pages/tool_fry_pan.json"
+  }
+]

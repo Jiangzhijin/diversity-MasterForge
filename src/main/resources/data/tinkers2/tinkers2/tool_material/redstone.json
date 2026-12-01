@@ -1,0 +1,29 @@
+{
+  "ingredient": "minecraft:redstone",
+  "base": "copper",
+  "color": 12922412,
+  "head_durability": 170,
+  "speed": 6.4,
+  "attack": 3.4,
+  "handle_multiplier": 1.01,
+  "handle_durability": 30,
+  "extra_durability": 15,
+  "traits": [
+    {
+      "name": "红线回流",
+      "description": "采掘红石矿石时，有 20% 概率为手中的工具恢复 6 点耐久。",
+      "trigger": "mine",
+      "condition": "minecraft:redstone_ore,minecraft:deepslate_redstone_ore",
+      "effect": "repair",
+      "strength": 6
+    },
+    {
+      "name": "红线预警",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到弹射物伤害时，获得 3.25 秒速度。",
+      "trigger": "guard",
+      "condition": "#minecraft:is_projectile",
+      "effect": "speed",
+      "strength": 65
+    }
+  ]
+}

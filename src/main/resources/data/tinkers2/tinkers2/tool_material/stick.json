@@ -1,0 +1,29 @@
+{
+  "ingredient": "minecraft:stick",
+  "base": "wood",
+  "color": 9729094,
+  "head_durability": 40,
+  "speed": 2.4,
+  "attack": 1.6,
+  "handle_multiplier": 1.0,
+  "handle_durability": 10,
+  "extra_durability": 5,
+  "traits": [
+    {
+      "name": "拾枝练手",
+      "description": "采掘树叶时，使用合适的工具可额外提高 65% 挖掘速度。",
+      "trigger": "speed",
+      "condition": "#minecraft:leaves",
+      "effect": "speedup",
+      "strength": 65
+    },
+    {
+      "name": "棍节回步",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到近战伤害时，获得 3.5 秒跳跃提升。",
+      "trigger": "guard",
+      "condition": "melee",
+      "effect": "jump",
+      "strength": 70
+    }
+  ]
+}

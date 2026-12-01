@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "tinkers2:item/material_parts/fallback/bolt_shaft",
+    "layer1": "tinkers2:item/material_parts/tinkers2/builtin/bronze_bolt_core"
+  }
+}

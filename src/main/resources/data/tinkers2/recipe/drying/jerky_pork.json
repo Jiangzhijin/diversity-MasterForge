@@ -1,0 +1,8 @@
+{
+  "type": "tinkers2:drying",
+  "ingredient": "minecraft:porkchop",
+  "result": {
+    "id": "tinkers2:jerky_pork"
+  },
+  "time": 6000
+}

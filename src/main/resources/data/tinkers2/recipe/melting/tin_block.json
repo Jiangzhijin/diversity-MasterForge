@@ -1,0 +1,9 @@
+{
+  "type": "tinkers2:melting",
+  "ingredient": "tinkers2:tin_block",
+  "result": {
+    "id": "tinkers2:molten_tin",
+    "amount": 1296
+  },
+  "temperature": 350
+}

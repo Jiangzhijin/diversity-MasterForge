@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "tinkers2:forged_materials/ominiworld/occultism/iesnium_ingot",
+        "dyeable": {
+          "color_when_undyed": 10972565
+        }
+      },
+      {
+        "texture": "tinkers2:forged_materials/ominiworld/occultism/iesnium_ingot_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "tinkers2:forged_materials/ominiworld/occultism/iesnium_ingot",
+        "dyeable": {
+          "color_when_undyed": 10972565
+        }
+      },
+      {
+        "texture": "tinkers2:forged_materials/ominiworld/occultism/iesnium_ingot_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "tinkers2:forged_materials/ominiworld/occultism/iesnium_ingot",
+        "dyeable": {
+          "color_when_undyed": 10972565
+        }
+      },
+      {
+        "texture": "tinkers2:forged_materials/ominiworld/occultism/iesnium_ingot_hardware"
+      }
+    ]
+  }
+}

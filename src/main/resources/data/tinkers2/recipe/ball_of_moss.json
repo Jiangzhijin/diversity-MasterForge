@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "MMM",
+    "MMM",
+    "MMM"
+  ],
+  "key": {
+    "M": "#tinkers2:mossy_blocks"
+  },
+  "result": {
+    "id": "tinkers2:ball_of_moss"
+  }
+}

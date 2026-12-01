@@ -1,0 +1,29 @@
+{
+  "ingredient": "mekanism:alloy_infused",
+  "base": "copper",
+  "color": 11097155,
+  "head_durability": 310,
+  "speed": 6.2,
+  "attack": 3.8,
+  "handle_multiplier": 1.04,
+  "handle_durability": 47,
+  "extra_durability": 23,
+  "traits": [
+    {
+      "name": "灌注余热",
+      "description": "采掘矿石时，获得 6.5 秒急迫。",
+      "trigger": "mine",
+      "condition": "#c:ores",
+      "effect": "haste",
+      "strength": 130
+    },
+    {
+      "name": "灌盾热启动",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到火焰伤害时，获得 6.5 秒速度。",
+      "trigger": "guard",
+      "condition": "#minecraft:is_fire",
+      "effect": "speed",
+      "strength": 130
+    }
+  ]
+}

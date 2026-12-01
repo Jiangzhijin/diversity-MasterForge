@@ -1,0 +1,13 @@
+{
+  "type": "tinkers2:table_casting",
+  "fluid": {
+    "ingredient": "tinkers2:molten_mud",
+    "amount": 144
+  },
+  "result": {
+    "id": "tinkers2:mud_brick"
+  },
+  "time": 42,
+  "mold": "tinkers2:ingot_cast",
+  "consume_mold": false
+}

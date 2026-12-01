@@ -1,0 +1,11 @@
+{
+  "ingredient": "minecraft:sulfur",
+  "base": "netherrack",
+  "color": 14736676,
+  "head_durability": 330,
+  "speed": 6.2,
+  "attack": 4.1,
+  "handle_multiplier": 1.1,
+  "handle_durability": 45,
+  "extra_durability": 30
+}

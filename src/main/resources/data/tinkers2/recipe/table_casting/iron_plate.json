@@ -1,0 +1,13 @@
+{
+  "type": "tinkers2:table_casting",
+  "mold": "tinkers2:plate_cast",
+  "fluid": {
+    "ingredient": "tinkers2:molten_iron",
+    "amount": 144
+  },
+  "result": {
+    "id": "tinkers2:iron_plate"
+  },
+  "time": 66,
+  "consume_mold": false
+}

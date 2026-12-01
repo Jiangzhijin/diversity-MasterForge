@@ -1,0 +1,13 @@
+{
+  "type": "tinkers2:table_casting",
+  "fluid": {
+    "ingredient": "tinkers2:molten_obsidian",
+    "amount": 432
+  },
+  "result": {
+    "id": "tinkers2:obsidian_tough_binding"
+  },
+  "time": 213,
+  "mold": "tinkers2:tough_binding_cast",
+  "consume_mold": false
+}

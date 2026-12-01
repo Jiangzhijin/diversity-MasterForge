@@ -1,0 +1,14 @@
+gradle.beforeProject { p ->
+    p.pluginManager.withPlugin('net.neoforged.moddev') {
+        p.sourceSets.main.java.srcDir(p.file('tests/client'))
+    }
+    p.afterEvaluate {
+        p.neoForge.runs.named('client').configure {
+            systemProperty('tinkers2.ranged.check', System.getProperty('tinkers2.ranged.check', 'false'))
+            systemProperty('tinkers2.foundry.check', System.getProperty('tinkers2.foundry.check', 'false'))
+            gameDirectory.set(p.file(System.getProperty("forge.check.directory")))
+            programArgument '--quickPlaySingleplayer'
+            programArgument 'forge-020'
+        }
+    }
+}

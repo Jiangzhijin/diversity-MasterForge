@@ -1,0 +1,9 @@
+{
+  "type": "tinkers2:melting",
+  "ingredient": "tinkers2:iron_gear",
+  "result": {
+    "id": "tinkers2:molten_iron",
+    "amount": 576
+  },
+  "temperature": 663
+}

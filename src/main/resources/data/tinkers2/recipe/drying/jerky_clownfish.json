@@ -1,0 +1,8 @@
+{
+  "type": "tinkers2:drying",
+  "ingredient": "minecraft:tropical_fish",
+  "result": {
+    "id": "tinkers2:jerky_clownfish"
+  },
+  "time": 6000
+}

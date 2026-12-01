@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "tinkers2:smooth_seared_bricks"
+  ],
+  "result": {
+    "id": "tinkers2:chiseled_seared_bricks"
+  }
+}

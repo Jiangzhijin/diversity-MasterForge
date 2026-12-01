@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "C",
+    "S"
+  ],
+  "key": {
+    "C": [
+      "minecraft:coal",
+      "minecraft:charcoal"
+    ],
+    "S": "tinkers2:stone_stick"
+  },
+  "result": {
+    "id": "tinkers2:stone_torch",
+    "count": 4
+  }
+}

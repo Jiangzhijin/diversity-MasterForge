@@ -1,0 +1,8 @@
+{
+  "type": "tinkers2:drying",
+  "ingredient": "tinkers2:blood_slimeball",
+  "result": {
+    "id": "tinkers2:slimedrop_blood"
+  },
+  "time": 6000
+}

@@ -1,0 +1,37 @@
+{
+  "ingredient": "evilcraft:dark_power_gem",
+  "base": "obsidian",
+  "color": 7743071,
+  "head_durability": 640,
+  "speed": 7.4,
+  "attack": 5.0,
+  "handle_multiplier": 1.1,
+  "handle_durability": 67,
+  "extra_durability": 33,
+  "traits": [
+    {
+      "name": "噬暗疗伤",
+      "description": "在黑暗中近战击杀时，恢复 4 点生命值。",
+      "trigger": "kill",
+      "condition": "dark",
+      "effect": "heal",
+      "strength": 4
+    },
+    {
+      "name": "浓暗回噬",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到魔法伤害时，获得 5.75 秒抗性提升。",
+      "trigger": "guard",
+      "condition": "magic",
+      "effect": "resist",
+      "strength": 115
+    },
+    {
+      "name": "噬暗回流",
+      "trigger": "hit",
+      "condition": "dark",
+      "effect": "siphon",
+      "strength": 5,
+      "description": "在黑暗中近战命中仍存活的目标时，回复 2.5 点生命。"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:book",
+    "tinkers2:grout"
+  ],
+  "result": {
+    "id": "tinkers2:workshop_guide"
+  }
+}

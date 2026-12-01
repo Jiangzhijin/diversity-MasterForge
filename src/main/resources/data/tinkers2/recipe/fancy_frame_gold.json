@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AAA",
+    "ABA",
+    "AAA"
+  ],
+  "key": {
+    "A": "minecraft:gold_nugget",
+    "B": "minecraft:obsidian"
+  },
+  "result": {
+    "id": "tinkers2:fancy_frame_gold"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "tinkers2:melting",
+  "ingredient": "tinkers2:copper_plate",
+  "result": {
+    "id": "tinkers2:molten_copper",
+    "amount": 144
+  },
+  "temperature": 421
+}

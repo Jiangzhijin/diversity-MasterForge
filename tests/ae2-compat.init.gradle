@@ -1,0 +1,6 @@
+gradle.beforeProject { p ->
+    p.pluginManager.withPlugin('net.neoforged.moddev') {
+        p.sourceSets.main.java.srcDir(p.file('tests/ae2'))
+        p.dependencies.add('compileOnly', 'maven.modrinth:ae2:PDPQ4WfW')
+    }
+}

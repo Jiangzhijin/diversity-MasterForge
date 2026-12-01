@@ -1,0 +1,7 @@
+{
+  "parent": "tinkers2:block/slime_channel_base_down_west",
+  "textures": {
+    "slime": "tinkers2:block/congealed_green_slime",
+    "arrow": "minecraft:block/deepslate_tiles"
+  }
+}

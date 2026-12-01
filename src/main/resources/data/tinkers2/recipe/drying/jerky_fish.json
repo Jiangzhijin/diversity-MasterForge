@@ -1,0 +1,8 @@
+{
+  "type": "tinkers2:drying",
+  "ingredient": "minecraft:cod",
+  "result": {
+    "id": "tinkers2:jerky_fish"
+  },
+  "time": 6000
+}

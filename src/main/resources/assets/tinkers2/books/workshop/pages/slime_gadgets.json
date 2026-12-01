@@ -1,0 +1,9 @@
+{
+  "title": "book.tinkers2.slime_gadgets.title",
+  "text": "book.tinkers2.slime_gadgets.body",
+  "items": [
+    "tinkers2:slime_sling_green",
+    "tinkers2:slime_boots_blue",
+    "tinkers2:congealed_blood_slime"
+  ]
+}

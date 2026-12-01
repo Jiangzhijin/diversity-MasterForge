@@ -1,0 +1,9 @@
+{
+  "type": "tinkers2:melting",
+  "ingredient": "#tinkers2:recycling/cobalt_1",
+  "result": {
+    "id": "tinkers2:molten_cobalt",
+    "amount": 144
+  },
+  "temperature": 625
+}

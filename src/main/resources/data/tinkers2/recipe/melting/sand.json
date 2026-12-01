@@ -1,0 +1,9 @@
+{
+  "type": "tinkers2:melting",
+  "ingredient": "#minecraft:sand",
+  "result": {
+    "id": "tinkers2:molten_glass",
+    "amount": 1000
+  },
+  "temperature": 599
+}

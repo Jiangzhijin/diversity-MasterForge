@@ -1,0 +1,12 @@
+{
+  "feature": "tinkers2:slime_island",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 730
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

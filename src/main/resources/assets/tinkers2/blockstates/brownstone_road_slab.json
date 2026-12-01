@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "tinkers2:block/brownstone_road_slab"
+    },
+    "type=double": {
+      "model": "tinkers2:block/brownstone_road"
+    },
+    "type=top": {
+      "model": "tinkers2:block/brownstone_road_slab_top"
+    }
+  }
+}

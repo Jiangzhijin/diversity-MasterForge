@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "tinkers2:block/seared_tiles",
+    "top": "tinkers2:block/seared_tiles",
+    "side": "tinkers2:block/seared_tiles"
+  }
+}

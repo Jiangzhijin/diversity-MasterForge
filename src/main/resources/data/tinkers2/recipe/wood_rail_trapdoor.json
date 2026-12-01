@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "W W",
+    "WTW",
+    "W W"
+  ],
+  "key": {
+    "W": "#minecraft:planks",
+    "T": "#minecraft:wooden_trapdoors"
+  },
+  "result": {
+    "id": "tinkers2:wood_rail_trapdoor",
+    "count": 4
+  }
+}

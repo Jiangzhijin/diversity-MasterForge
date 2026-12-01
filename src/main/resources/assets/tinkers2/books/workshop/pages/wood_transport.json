@@ -1,0 +1,9 @@
+{
+  "title": "book.tinkers2.wood_transport.title",
+  "text": "book.tinkers2.wood_transport.body",
+  "items": [
+    "tinkers2:wooden_hopper",
+    "tinkers2:wood_rail",
+    "tinkers2:wood_rail_trapdoor"
+  ]
+}

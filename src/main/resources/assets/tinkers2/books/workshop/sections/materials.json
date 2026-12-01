@@ -1,0 +1,122 @@
+[
+  {
+    "name": "material_catalog",
+    "type": "material_catalog",
+    "data": "pages/material_catalog.json"
+  },
+  {
+    "name": "material_wood",
+    "type": "material",
+    "data": "pages/material_wood.json"
+  },
+  {
+    "name": "material_stone",
+    "type": "material",
+    "data": "pages/material_stone.json"
+  },
+  {
+    "name": "material_flint",
+    "type": "material",
+    "data": "pages/material_flint.json"
+  },
+  {
+    "name": "material_bone",
+    "type": "material",
+    "data": "pages/material_bone.json"
+  },
+  {
+    "name": "material_cactus",
+    "type": "material",
+    "data": "pages/material_cactus.json"
+  },
+  {
+    "name": "material_paper",
+    "type": "material",
+    "data": "pages/material_paper.json"
+  },
+  {
+    "name": "material_sponge",
+    "type": "material",
+    "data": "pages/material_sponge.json"
+  },
+  {
+    "name": "material_iron",
+    "type": "material",
+    "data": "pages/material_iron.json"
+  },
+  {
+    "name": "material_copper",
+    "type": "material",
+    "data": "pages/material_copper.json"
+  },
+  {
+    "name": "material_bronze",
+    "type": "material",
+    "data": "pages/material_bronze.json"
+  },
+  {
+    "name": "material_obsidian",
+    "type": "material",
+    "data": "pages/material_obsidian.json"
+  },
+  {
+    "name": "material_prismarine",
+    "type": "material",
+    "data": "pages/material_prismarine.json"
+  },
+  {
+    "name": "material_netherrack",
+    "type": "material",
+    "data": "pages/material_netherrack.json"
+  },
+  {
+    "name": "material_endstone",
+    "type": "material",
+    "data": "pages/material_endstone.json"
+  },
+  {
+    "name": "material_firewood",
+    "type": "material",
+    "data": "pages/material_firewood.json"
+  },
+  {
+    "name": "material_slime",
+    "type": "material",
+    "data": "pages/material_slime.json"
+  },
+  {
+    "name": "material_blueslime",
+    "type": "material",
+    "data": "pages/material_blueslime.json"
+  },
+  {
+    "name": "material_magmaslime",
+    "type": "material",
+    "data": "pages/material_magmaslime.json"
+  },
+  {
+    "name": "material_pigiron",
+    "type": "material",
+    "data": "pages/material_pigiron.json"
+  },
+  {
+    "name": "material_knightslime",
+    "type": "material",
+    "data": "pages/material_knightslime.json"
+  },
+  {
+    "name": "material_cobalt",
+    "type": "material",
+    "data": "pages/material_cobalt.json"
+  },
+  {
+    "name": "material_ardite",
+    "type": "material",
+    "data": "pages/material_ardite.json"
+  },
+  {
+    "name": "material_manyullyn",
+    "type": "material",
+    "data": "pages/material_manyullyn.json"
+  }
+]

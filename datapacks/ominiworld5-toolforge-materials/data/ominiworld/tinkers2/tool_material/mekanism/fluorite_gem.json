@@ -1,0 +1,29 @@
+{
+  "ingredient": "mekanism:fluorite_gem",
+  "base": "prismarine",
+  "color": 14010854,
+  "head_durability": 270,
+  "speed": 5.7,
+  "attack": 3.1,
+  "handle_multiplier": 1.04,
+  "handle_durability": 40,
+  "extra_durability": 20,
+  "traits": [
+    {
+      "name": "萤石选料",
+      "description": "采掘氟石矿石时，掉落物直接进入背包，装不下的照常掉落。",
+      "trigger": "mine",
+      "condition": "#c:ores/fluorite",
+      "effect": "collect",
+      "strength": 1
+    },
+    {
+      "name": "萤石受击照明",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到魔法伤害时，获得 18 秒夜视。",
+      "trigger": "guard",
+      "condition": "magic",
+      "effect": "vision",
+      "strength": 360
+    }
+  ]
+}

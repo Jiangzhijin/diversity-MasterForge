@@ -1,0 +1,17 @@
+{
+  "type": "tinkers2:alloy",
+  "ingredients": [
+    {
+      "ingredient": "tinkers2:molten_aluminum",
+      "amount": 3
+    },
+    {
+      "ingredient": "tinkers2:molten_copper",
+      "amount": 1
+    }
+  ],
+  "result": {
+    "id": "tinkers2:molten_alubrass",
+    "amount": 4
+  }
+}

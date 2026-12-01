@@ -1,0 +1,13 @@
+{
+  "type": "tinkers2:table_casting",
+  "fluid": {
+    "ingredient": "tinkers2:molten_blood",
+    "amount": 10
+  },
+  "result": {
+    "id": "minecraft:red_sand"
+  },
+  "time": 120,
+  "mold": "minecraft:sand",
+  "basin": true
+}

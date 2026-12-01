@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "tinkers2:forged_materials/ominiworld/powah/crystal_blazing",
+        "dyeable": {
+          "color_when_undyed": 15895343
+        }
+      },
+      {
+        "texture": "tinkers2:forged_materials/ominiworld/powah/crystal_blazing_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "tinkers2:forged_materials/ominiworld/powah/crystal_blazing",
+        "dyeable": {
+          "color_when_undyed": 15895343
+        }
+      },
+      {
+        "texture": "tinkers2:forged_materials/ominiworld/powah/crystal_blazing_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "tinkers2:forged_materials/ominiworld/powah/crystal_blazing",
+        "dyeable": {
+          "color_when_undyed": 15895343
+        }
+      },
+      {
+        "texture": "tinkers2:forged_materials/ominiworld/powah/crystal_blazing_hardware"
+      }
+    ]
+  }
+}

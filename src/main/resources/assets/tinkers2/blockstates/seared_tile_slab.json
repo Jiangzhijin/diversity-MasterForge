@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "tinkers2:block/seared_tile_slab"
+    },
+    "type=double": {
+      "model": "tinkers2:block/seared_tiles"
+    },
+    "type=top": {
+      "model": "tinkers2:block/seared_tile_slab_top"
+    }
+  }
+}

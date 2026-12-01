@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "tinkers2:item/copper_bolt_core",
+    "tints": [
+      {
+        "type": "tinkers2:tool_material",
+        "layer": 0
+      },
+      {
+        "type": "minecraft:constant",
+        "value": 16777215
+      }
+    ]
+  }
+}

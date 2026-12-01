@@ -1,0 +1,29 @@
+{
+  "ingredient": "ae2:certus_quartz_crystal",
+  "base": "prismarine",
+  "color": 8371967,
+  "head_durability": 360,
+  "speed": 6.5,
+  "attack": 3.5,
+  "handle_multiplier": 1.05,
+  "handle_durability": 20,
+  "extra_durability": 10,
+  "traits": [
+    {
+      "name": "赛特斯定位",
+      "description": "采掘赛特斯石英块及两种装饰变体时，用粒子标记紧邻的同种方块所在方向。",
+      "trigger": "mine",
+      "condition": "ae2:quartz_block,ae2:chiseled_quartz_block,ae2:cut_quartz_block",
+      "effect": "probe",
+      "strength": 1
+    },
+    {
+      "name": "赛特斯引弹",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到弹射物伤害减少 24%。同时满足多条时取最高值。",
+      "trigger": "guard",
+      "condition": "#minecraft:is_projectile",
+      "effect": "guard",
+      "strength": 24
+    }
+  ]
+}

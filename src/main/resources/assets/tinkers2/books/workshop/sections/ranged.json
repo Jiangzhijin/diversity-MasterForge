@@ -1,0 +1,107 @@
+[
+  {
+    "name": "tool_shortbow",
+    "type": "tool",
+    "data": "pages/tool_shortbow.json"
+  },
+  {
+    "name": "tool_longbow",
+    "type": "tool",
+    "data": "pages/tool_longbow.json"
+  },
+  {
+    "name": "tool_crossbow",
+    "type": "tool",
+    "data": "pages/tool_crossbow.json"
+  },
+  {
+    "name": "tool_arrow",
+    "type": "tool",
+    "data": "pages/tool_arrow.json"
+  },
+  {
+    "name": "tool_bolt",
+    "type": "tool",
+    "data": "pages/tool_bolt.json"
+  },
+  {
+    "name": "tool_shuriken",
+    "type": "tool",
+    "data": "pages/tool_shuriken.json"
+  },
+  {
+    "name": "ranged_bowstring_string",
+    "type": "ranged_part",
+    "data": "pages/ranged_bowstring_string.json"
+  },
+  {
+    "name": "ranged_bowstring_vine",
+    "type": "ranged_part",
+    "data": "pages/ranged_bowstring_vine.json"
+  },
+  {
+    "name": "ranged_bowstring_slimevine_blue",
+    "type": "ranged_part",
+    "data": "pages/ranged_bowstring_slimevine_blue.json"
+  },
+  {
+    "name": "ranged_bowstring_slimevine_purple",
+    "type": "ranged_part",
+    "data": "pages/ranged_bowstring_slimevine_purple.json"
+  },
+  {
+    "name": "ranged_arrow_shaft_wood",
+    "type": "ranged_part",
+    "data": "pages/ranged_arrow_shaft_wood.json"
+  },
+  {
+    "name": "ranged_arrow_shaft_bone",
+    "type": "ranged_part",
+    "data": "pages/ranged_arrow_shaft_bone.json"
+  },
+  {
+    "name": "ranged_arrow_shaft_blaze",
+    "type": "ranged_part",
+    "data": "pages/ranged_arrow_shaft_blaze.json"
+  },
+  {
+    "name": "ranged_arrow_shaft_reed",
+    "type": "ranged_part",
+    "data": "pages/ranged_arrow_shaft_reed.json"
+  },
+  {
+    "name": "ranged_arrow_shaft_ice",
+    "type": "ranged_part",
+    "data": "pages/ranged_arrow_shaft_ice.json"
+  },
+  {
+    "name": "ranged_arrow_shaft_end_rod",
+    "type": "ranged_part",
+    "data": "pages/ranged_arrow_shaft_end_rod.json"
+  },
+  {
+    "name": "ranged_fletching_feather",
+    "type": "ranged_part",
+    "data": "pages/ranged_fletching_feather.json"
+  },
+  {
+    "name": "ranged_fletching_leaf",
+    "type": "ranged_part",
+    "data": "pages/ranged_fletching_leaf.json"
+  },
+  {
+    "name": "ranged_fletching_slimeleaf_blue",
+    "type": "ranged_part",
+    "data": "pages/ranged_fletching_slimeleaf_blue.json"
+  },
+  {
+    "name": "ranged_fletching_slimeleaf_purple",
+    "type": "ranged_part",
+    "data": "pages/ranged_fletching_slimeleaf_purple.json"
+  },
+  {
+    "name": "ranged_fletching_slimeleaf_orange",
+    "type": "ranged_part",
+    "data": "pages/ranged_fletching_slimeleaf_orange.json"
+  }
+]

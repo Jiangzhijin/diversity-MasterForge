@@ -1,0 +1,9 @@
+{
+  "type": "tinkers2:melting",
+  "ingredient": "tinkers2:knightslime_shard",
+  "result": {
+    "id": "tinkers2:molten_knightslime",
+    "amount": 72
+  },
+  "temperature": 388
+}

@@ -1,0 +1,29 @@
+{
+  "ingredient": "minecraft:nautilus_shell",
+  "base": "prismarine",
+  "color": 13541249,
+  "head_durability": 390,
+  "speed": 5.0,
+  "attack": 3.4,
+  "handle_multiplier": 1.09,
+  "handle_durability": 64,
+  "extra_durability": 32,
+  "traits": [
+    {
+      "name": "涡纹借流",
+      "description": "在水中正确采掘时，获得 5.5 秒海豚的恩惠。",
+      "trigger": "mine",
+      "condition": "water",
+      "effect": "dolphin",
+      "strength": 110
+    },
+    {
+      "name": "螺旋离岸",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到溺水伤害时，获得 6 秒海豚的恩惠。",
+      "trigger": "guard",
+      "condition": "#minecraft:is_drowning",
+      "effect": "dolphin",
+      "strength": 120
+    }
+  ]
+}

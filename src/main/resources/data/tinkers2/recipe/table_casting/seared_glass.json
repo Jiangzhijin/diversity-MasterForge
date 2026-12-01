@@ -1,0 +1,13 @@
+{
+  "type": "tinkers2:table_casting",
+  "fluid": {
+    "ingredient": "tinkers2:molten_seared_stone",
+    "amount": 288
+  },
+  "result": {
+    "id": "tinkers2:seared_glass"
+  },
+  "time": 114,
+  "mold": "#c:glass_blocks",
+  "basin": true
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "tinkers2:seared_stone"
+  ],
+  "result": {
+    "id": "tinkers2:seared_paver"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BB",
+    "BB"
+  ],
+  "key": {
+    "B": "tinkers2:blood_slimeball"
+  },
+  "result": {
+    "id": "tinkers2:congealed_blood_slime"
+  }
+}

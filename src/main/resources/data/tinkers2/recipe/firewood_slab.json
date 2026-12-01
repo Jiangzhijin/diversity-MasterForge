@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "AAA"
+  ],
+  "key": {
+    "A": "tinkers2:firewood"
+  },
+  "result": {
+    "id": "tinkers2:firewood_slab",
+    "count": 6
+  }
+}

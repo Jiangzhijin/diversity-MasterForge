@@ -1,0 +1,12 @@
+{
+  "type": "tinkers2:table_casting",
+  "fluid": {
+    "ingredient": "tinkers2:molten_obsidian",
+    "amount": 288
+  },
+  "result": {
+    "id": "minecraft:obsidian"
+  },
+  "time": 150,
+  "basin": true
+}

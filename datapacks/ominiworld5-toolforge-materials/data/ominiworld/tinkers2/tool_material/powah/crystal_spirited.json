@@ -1,0 +1,29 @@
+{
+  "ingredient": "powah:crystal_spirited",
+  "base": "prismarine",
+  "color": 8047990,
+  "head_durability": 750,
+  "speed": 8.1,
+  "attack": 5.0,
+  "handle_multiplier": 1.11,
+  "handle_durability": 71,
+  "extra_durability": 35,
+  "traits": [
+    {
+      "name": "跃晶登阶",
+      "description": "在空中正确采掘时，获得 8 秒跳跃提升。",
+      "trigger": "mine",
+      "condition": "airborne",
+      "effect": "jump",
+      "strength": 160
+    },
+    {
+      "name": "跃晶缓坠",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到摔落伤害时，获得 6.25 秒缓降。",
+      "trigger": "guard",
+      "condition": "#minecraft:is_fall",
+      "effect": "slowfall",
+      "strength": 125
+    }
+  ]
+}

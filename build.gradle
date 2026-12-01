@@ -1,0 +1,71 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+version = '0.36.7'
+group = 'community.tinkers2'
+base { archivesName = 'diversity-toolforge' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
+neoForge {
+    version = '26.3.0.103'
+    runs {
+        client {
+            client()
+            gameDirectory.set(project.file('run/26.3-client'))
+        }
+        server {
+            server()
+            gameDirectory.set(project.file(providers.systemProperty('tinkers2.smoke.dir').getOrElse('run/26.3-server')))
+            programArgument '--nogui'
+        }
+    }
+    mods {
+        tinkers2 { sourceSet(sourceSets.main) }
+    }
+}
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+repositories {
+    maven { url = 'https://maven.blamejared.com' }
+    maven {
+        url = 'https://www.cursemaven.com'
+        content { includeModule 'curse.maven', 'neomantle-1809664' }
+    }
+    maven {
+        url = 'https://api.modrinth.com/maven'
+        content { includeGroup 'maven.modrinth' }
+    }
+}
+dependencies {
+    def neoMantle = 'curse.maven:neomantle-1809664:9645607'
+    compileOnly neoMantle
+    compileOnly 'maven.modrinth:ae2:PDPQ4WfW'
+    def testNeoMantle = providers.gradleProperty('testNeoMantle').isPresent()
+    implementation "mezz.jei:jei-26.3-neoforge:${testNeoMantle ? '31.17.0.95' : '31.13.0.67'}"
+    if (testNeoMantle) {
+        runtimeOnly neoMantle
+    }
+    if (providers.gradleProperty('testAe2').isPresent()) {
+        runtimeOnly 'maven.modrinth:ae2:PDPQ4WfW'
+        runtimeOnly 'maven.modrinth:guideme:fDhc3PEw'
+    }
+}
+
+def ominiworldMaterials = tasks.register('ominiworldMaterials', Zip) {
+    from 'datapacks/ominiworld5-toolforge-materials'
+    archiveFileName = 'ominiworld5-toolforge-materials.zip'
+    destinationDirectory = layout.buildDirectory.dir('distributions')
+}
+tasks.named('assemble') { dependsOn ominiworldMaterials }
+
+tasks.register('ominiworldToolForge', Jar) {
+    archiveClassifier = 'ominiworld5'
+    from sourceSets.main.output
+    from('datapacks/ominiworld5-toolforge-materials') { include 'data/**' }
+}
+
+tasks.withType(Jar).configureEach {
+    from('LICENSE') { into 'META-INF' }
+}

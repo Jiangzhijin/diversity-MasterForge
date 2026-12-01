@@ -1,0 +1,29 @@
+{
+  "ingredient": "minecraft:granite",
+  "base": "stone",
+  "color": 11171686,
+  "head_durability": 166,
+  "speed": 4.5,
+  "attack": 3.0,
+  "handle_multiplier": 0.96,
+  "handle_durability": 25,
+  "extra_durability": 12,
+  "traits": [
+    {
+      "name": "赤岩凿",
+      "description": "采掘花岗岩及磨制花岗岩时，使用合适的工具可额外提高 85% 挖掘速度。",
+      "trigger": "speed",
+      "condition": "minecraft:granite,minecraft:polished_granite",
+      "effect": "speedup",
+      "strength": 85
+    },
+    {
+      "name": "赤岩抗震",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到爆炸伤害减少 19%。同时满足多条时取最高值。",
+      "trigger": "guard",
+      "condition": "#minecraft:is_explosion",
+      "effect": "guard",
+      "strength": 19
+    }
+  ]
+}

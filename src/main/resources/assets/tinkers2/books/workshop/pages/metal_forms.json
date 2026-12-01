@@ -1,0 +1,11 @@
+{
+  "title": "book.tinkers2.metal_forms.title",
+  "text": "book.tinkers2.metal_forms.body",
+  "items": [
+    "tinkers2:nugget_cast",
+    "tinkers2:plate_cast",
+    "tinkers2:gear_cast",
+    "tinkers2:iron_plate",
+    "tinkers2:iron_gear"
+  ]
+}

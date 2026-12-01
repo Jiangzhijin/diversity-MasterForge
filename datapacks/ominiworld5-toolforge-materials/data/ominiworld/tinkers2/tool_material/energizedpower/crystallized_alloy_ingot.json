@@ -1,0 +1,37 @@
+{
+  "ingredient": "energizedpower:crystallized_alloy_ingot",
+  "base": "prismarine",
+  "color": 11691226,
+  "head_durability": 870,
+  "speed": 8.1,
+  "attack": 5.3,
+  "handle_multiplier": 1.14,
+  "handle_durability": 86,
+  "extra_durability": 43,
+  "traits": [
+    {
+      "name": "结晶危机照明",
+      "description": "半血及以下近战命中时，获得 16 秒夜视。",
+      "trigger": "hit",
+      "condition": "hurt",
+      "effect": "vision",
+      "strength": 320
+    },
+    {
+      "name": "结晶护窗",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到魔法伤害减少 35%。同时满足多条时取最高值。",
+      "trigger": "guard",
+      "condition": "magic",
+      "effect": "guard",
+      "strength": 35
+    },
+    {
+      "name": "聚晶放电",
+      "trigger": "kill",
+      "condition": "always",
+      "effect": "shockwave",
+      "strength": 14,
+      "description": "近战击杀时，对目标周围 3 格内的敌对生物造成 14 点伤害。"
+    }
+  ]
+}

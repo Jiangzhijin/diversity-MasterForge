@@ -1,0 +1,9 @@
+{
+  "type": "tinkers2:melting",
+  "ingredient": "tinkers2:manyullyn_shard",
+  "result": {
+    "id": "tinkers2:molten_manyullyn",
+    "amount": 72
+  },
+  "temperature": 581
+}

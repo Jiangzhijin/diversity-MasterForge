@@ -1,0 +1,12 @@
+{
+  "type": "tinkers2:table_casting",
+  "mold": "minecraft:bucket",
+  "fluid": {
+    "ingredient": "minecraft:milk",
+    "amount": 1000
+  },
+  "result": {
+    "id": "minecraft:milk_bucket"
+  },
+  "time": 20
+}

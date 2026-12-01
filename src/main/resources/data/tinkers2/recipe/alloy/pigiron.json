@@ -1,0 +1,21 @@
+{
+  "type": "tinkers2:alloy",
+  "ingredients": [
+    {
+      "ingredient": "tinkers2:molten_iron",
+      "amount": 144
+    },
+    {
+      "ingredient": "tinkers2:molten_blood",
+      "amount": 40
+    },
+    {
+      "ingredient": "tinkers2:molten_clay",
+      "amount": 72
+    }
+  ],
+  "result": {
+    "id": "tinkers2:molten_pigiron",
+    "amount": 144
+  }
+}

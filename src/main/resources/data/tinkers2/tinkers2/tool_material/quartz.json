@@ -1,0 +1,29 @@
+{
+  "ingredient": "minecraft:quartz",
+  "base": "prismarine",
+  "color": 14865867,
+  "head_durability": 270,
+  "speed": 5.7,
+  "attack": 3.1,
+  "handle_multiplier": 1.02,
+  "handle_durability": 34,
+  "extra_durability": 17,
+  "traits": [
+    {
+      "name": "白晶引火",
+      "description": "采掘下界石英矿石时，获得 8 秒急迫。",
+      "trigger": "mine",
+      "condition": "minecraft:nether_quartz_ore",
+      "effect": "haste",
+      "strength": 160
+    },
+    {
+      "name": "白晶遮目",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到魔法伤害减少 20%。同时满足多条时取最高值。",
+      "trigger": "guard",
+      "condition": "magic",
+      "effect": "guard",
+      "strength": 20
+    }
+  ]
+}

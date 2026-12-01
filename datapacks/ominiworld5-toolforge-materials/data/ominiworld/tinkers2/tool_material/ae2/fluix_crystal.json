@@ -1,0 +1,37 @@
+{
+  "ingredient": "ae2:fluix_crystal",
+  "base": "prismarine",
+  "color": 10120682,
+  "head_durability": 540,
+  "speed": 8.1,
+  "attack": 4.2,
+  "handle_multiplier": 1.08,
+  "handle_durability": 48,
+  "extra_durability": 24,
+  "traits": [
+    {
+      "name": "福鲁伊克斯导振",
+      "description": "采掘福鲁伊克斯块或赛特斯石英块时，获得 9 秒急迫。",
+      "trigger": "mine",
+      "condition": "ae2:fluix_block,ae2:quartz_block,ae2:chiseled_quartz_block",
+      "effect": "haste",
+      "strength": 180
+    },
+    {
+      "name": "相位重排",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到爆炸伤害时，获得 6.25 秒速度。",
+      "trigger": "guard",
+      "condition": "#minecraft:is_explosion",
+      "effect": "speed",
+      "strength": 125
+    },
+    {
+      "name": "相位共振",
+      "trigger": "mine",
+      "condition": "#c:ores",
+      "effect": "vein",
+      "strength": 320,
+      "description": "潜行采掘矿石时，最多额外连采 320 块相邻的同种矿石。"
+    }
+  ]
+}

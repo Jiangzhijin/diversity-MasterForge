@@ -1,0 +1,40 @@
+{
+  "variants": {
+    "shape=ascending_east": {
+      "model": "tinkers2:block/wood_rail_trapdoor_raised_ne",
+      "y": 90
+    },
+    "shape=ascending_north": {
+      "model": "tinkers2:block/wood_rail_trapdoor_raised_ne"
+    },
+    "shape=ascending_south": {
+      "model": "tinkers2:block/wood_rail_trapdoor_raised_sw"
+    },
+    "shape=ascending_west": {
+      "model": "tinkers2:block/wood_rail_trapdoor_raised_sw",
+      "y": 90
+    },
+    "shape=east_west": {
+      "model": "tinkers2:block/wood_rail_trapdoor",
+      "y": 90
+    },
+    "shape=north_east": {
+      "model": "tinkers2:block/wood_rail_trapdoor_corner",
+      "y": 270
+    },
+    "shape=north_south": {
+      "model": "tinkers2:block/wood_rail_trapdoor"
+    },
+    "shape=north_west": {
+      "model": "tinkers2:block/wood_rail_trapdoor_corner",
+      "y": 180
+    },
+    "shape=south_east": {
+      "model": "tinkers2:block/wood_rail_trapdoor_corner"
+    },
+    "shape=south_west": {
+      "model": "tinkers2:block/wood_rail_trapdoor_corner",
+      "y": 90
+    }
+  }
+}

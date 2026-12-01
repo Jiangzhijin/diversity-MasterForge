@@ -1,0 +1,66 @@
+package community.tinkers2.tool;
+
+import community.tinkers2.Tinkers2;
+import java.util.List;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.projectile.arrow.AbstractArrow;
+import net.minecraft.world.item.ItemStack;
+import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.neoforge.event.entity.living.LivingDamageEvent;
+import net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent;
+
+@EventBusSubscriber(modid = Tinkers2.MOD_ID)
+final class RangedCombat {
+    private RangedCombat() {}
+
+    private static List<ItemStack> parts(AbstractArrow arrow) {
+        var launcher = arrow.getWeaponItem();
+        var ammo = arrow.getPickupItemStackOrigin();
+        if(launcher != null && launcher.getItem() instanceof ModularBow) {
+            return ammo.getItem() instanceof ModularAmmo ? List.of(ammo, launcher) : List.of(launcher);
+        }
+        return ammo.getItem() instanceof ModularAmmo ? List.of(ammo) : List.of();
+    }
+
+    @SubscribeEvent
+    public static void incoming(LivingIncomingDamageEvent event) {
+        if(!(event.getSource().getDirectEntity() instanceof AbstractArrow arrow)) return;
+        float initial = event.getAmount();
+        float bonus = 0F;
+        for(var tool : parts(arrow)) {
+            var composition = tool.get(Tinkers2.COMPOSITION.get());
+            if(composition != null && MaterialTraits.has(tool, composition, Material.SPONGE)) {
+                event.setCanceled(true);
+                return;
+            }
+            bonus += ModifierCombat.damageBonus(tool, event.getEntity());
+            if(composition != null && tool.getItem() instanceof ModularAmmo) {
+                var source = event.getSource().getEntity();
+                bonus += MaterialTraits.damageBonus(tool, MaterialTraits.sources(tool, composition),
+                    source instanceof LivingEntity shooter ? shooter : null, event.getEntity(), initial);
+            }
+        }
+        if(bonus != 0F) event.setAmount(Math.max(0, initial + bonus));
+    }
+
+    @SubscribeEvent
+    public static void hit(LivingDamageEvent.Post event) {
+        if(event.getHealthDamage() <= 0 || !(event.getSource().getDirectEntity() instanceof AbstractArrow arrow)
+            || !(event.getSource().getEntity() instanceof LivingEntity owner)) return;
+        var target = event.getEntity();
+        for(var tool : parts(arrow)) {
+            ModifierCombat.applyHitEffects(ToolModifiers.of(tool), owner, target, event.getHealthDamage());
+        }
+        if(!target.isAlive()) return;
+        var ammo = arrow.getPickupItemStackOrigin();
+        var composition = ammo.get(Tinkers2.COMPOSITION.get());
+        if(ammo.getItem() instanceof ModularAmmo tool && tool.type != ToolType.SHURIKEN
+            && ProjectileMaterials.hasShaftTrait(ammo, composition, Material.ICE)) {
+            var old = target.getEffect(MobEffects.SLOWNESS);
+            target.addEffect(new MobEffectInstance(MobEffects.SLOWNESS, 30, old == null ? 0 : Math.min(4, old.getAmplifier() + 1)), owner);
+        }
+    }
+}

@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "tinkers2:forged_materials/tinkers2/gold_ingot",
+        "dyeable": {
+          "color_when_undyed": 16370517
+        }
+      },
+      {
+        "texture": "tinkers2:forged_materials/tinkers2/gold_ingot_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "tinkers2:forged_materials/tinkers2/gold_ingot",
+        "dyeable": {
+          "color_when_undyed": 16370517
+        }
+      },
+      {
+        "texture": "tinkers2:forged_materials/tinkers2/gold_ingot_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "tinkers2:forged_materials/tinkers2/gold_ingot",
+        "dyeable": {
+          "color_when_undyed": 16370517
+        }
+      },
+      {
+        "texture": "tinkers2:forged_materials/tinkers2/gold_ingot_hardware"
+      }
+    ]
+  }
+}

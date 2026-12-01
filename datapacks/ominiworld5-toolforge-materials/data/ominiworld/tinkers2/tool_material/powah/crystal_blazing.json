@@ -1,0 +1,29 @@
+{
+  "ingredient": "powah:crystal_blazing",
+  "base": "firewood",
+  "color": 15895343,
+  "head_durability": 420,
+  "speed": 7.0,
+  "attack": 4.2,
+  "handle_multiplier": 1.06,
+  "handle_durability": 47,
+  "extra_durability": 23,
+  "traits": [
+    {
+      "name": "烈焰隔热",
+      "description": "在下界正确采掘时，获得 9 秒抗火。",
+      "trigger": "mine",
+      "condition": "nether",
+      "effect": "fireproof",
+      "strength": 180
+    },
+    {
+      "name": "灼晶热壳",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到火焰伤害减少 31%。同时满足多条时取最高值。",
+      "trigger": "guard",
+      "condition": "#minecraft:is_fire",
+      "effect": "guard",
+      "strength": 31
+    }
+  ]
+}

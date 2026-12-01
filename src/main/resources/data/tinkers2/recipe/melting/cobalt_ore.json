@@ -1,0 +1,9 @@
+{
+  "type": "tinkers2:melting",
+  "ingredient": "tinkers2:cobalt_ore",
+  "result": {
+    "id": "tinkers2:molten_cobalt",
+    "amount": 288
+  },
+  "temperature": 704
+}

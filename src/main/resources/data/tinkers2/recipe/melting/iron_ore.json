@@ -1,0 +1,12 @@
+{
+  "type": "tinkers2:melting",
+  "ingredient": [
+    "minecraft:iron_ore",
+    "minecraft:deepslate_iron_ore"
+  ],
+  "result": {
+    "id": "tinkers2:molten_iron",
+    "amount": 288
+  },
+  "temperature": 591
+}

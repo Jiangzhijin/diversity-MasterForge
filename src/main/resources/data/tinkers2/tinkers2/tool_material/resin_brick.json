@@ -1,0 +1,29 @@
+{
+  "ingredient": "minecraft:resin_brick",
+  "base": "wood",
+  "color": 14580266,
+  "head_durability": 180,
+  "speed": 4.2,
+  "attack": 2.8,
+  "handle_multiplier": 1.08,
+  "handle_durability": 33,
+  "extra_durability": 16,
+  "traits": [
+    {
+      "name": "树脂护刃",
+      "description": "采掘苍白橡木原木或树脂块时，有 20% 概率为手中的工具恢复 5 点耐久。",
+      "trigger": "mine",
+      "condition": "minecraft:pale_oak_log,minecraft:stripped_pale_oak_log,minecraft:resin_block",
+      "effect": "repair",
+      "strength": 5
+    },
+    {
+      "name": "树脂缝隙缓冲",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到爆炸伤害减少 17%。同时满足多条时取最高值。",
+      "trigger": "guard",
+      "condition": "#minecraft:is_explosion",
+      "effect": "guard",
+      "strength": 17
+    }
+  ]
+}

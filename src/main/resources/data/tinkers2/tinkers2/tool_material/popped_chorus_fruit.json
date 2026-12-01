@@ -1,0 +1,29 @@
+{
+  "ingredient": "minecraft:popped_chorus_fruit",
+  "base": "endstone",
+  "color": 11042733,
+  "head_durability": 205,
+  "speed": 4.6,
+  "attack": 2.7,
+  "handle_multiplier": 1.06,
+  "handle_durability": 32,
+  "extra_durability": 16,
+  "traits": [
+    {
+      "name": "紫颂足音",
+      "description": "采掘紫颂植株或花时，获得 7 秒速度。",
+      "trigger": "mine",
+      "condition": "minecraft:chorus_plant,minecraft:chorus_flower",
+      "effect": "speed",
+      "strength": 140
+    },
+    {
+      "name": "紫颂避祸",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到弹射物伤害时，获得 4 秒速度。",
+      "trigger": "guard",
+      "condition": "#minecraft:is_projectile",
+      "effect": "speed",
+      "strength": 80
+    }
+  ]
+}

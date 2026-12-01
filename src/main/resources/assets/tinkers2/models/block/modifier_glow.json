@@ -1,0 +1,41 @@
+{
+  "textures": {
+    "glow": "tinkers2:block/modifier_glow",
+    "particle": "tinkers2:block/modifier_glow"
+  },
+  "elements": [
+    {
+      "from": [
+        6,
+        0,
+        6
+      ],
+      "to": [
+        10,
+        1,
+        10
+      ],
+      "faces": {
+        "up": {
+          "texture": "#glow"
+        },
+        "down": {
+          "texture": "#glow"
+        },
+        "north": {
+          "texture": "#glow"
+        },
+        "east": {
+          "texture": "#glow"
+        },
+        "south": {
+          "texture": "#glow"
+        },
+        "west": {
+          "texture": "#glow"
+        }
+      }
+    }
+  ],
+  "render_type": "minecraft:cutout"
+}

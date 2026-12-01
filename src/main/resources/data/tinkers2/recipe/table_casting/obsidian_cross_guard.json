@@ -1,0 +1,13 @@
+{
+  "type": "tinkers2:table_casting",
+  "fluid": {
+    "ingredient": "tinkers2:molten_obsidian",
+    "amount": 144
+  },
+  "result": {
+    "id": "tinkers2:obsidian_cross_guard"
+  },
+  "time": 87,
+  "mold": "tinkers2:cross_guard_cast",
+  "consume_mold": false
+}

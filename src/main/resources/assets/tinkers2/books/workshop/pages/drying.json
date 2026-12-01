@@ -1,0 +1,10 @@
+{
+  "title": "book.tinkers2.drying.title",
+  "text": "book.tinkers2.drying.body",
+  "items": [
+    "tinkers2:drying_rack",
+    "tinkers2:item_rack",
+    "tinkers2:jerky_beef",
+    "tinkers2:slimedrop_blue"
+  ]
+}

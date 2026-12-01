@@ -1,0 +1,9 @@
+{
+  "type": "tinkers2:melting",
+  "ingredient": "tinkers2:knightslime_gear",
+  "result": {
+    "id": "tinkers2:molten_knightslime",
+    "amount": 576
+  },
+  "temperature": 470
+}

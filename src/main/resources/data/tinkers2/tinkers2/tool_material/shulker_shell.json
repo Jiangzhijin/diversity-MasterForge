@@ -1,0 +1,29 @@
+{
+  "ingredient": "minecraft:shulker_shell",
+  "base": "obsidian",
+  "color": 9592474,
+  "head_durability": 720,
+  "speed": 5.7,
+  "attack": 4.7,
+  "handle_multiplier": 1.17,
+  "handle_durability": 100,
+  "extra_durability": 50,
+  "traits": [
+    {
+      "name": "潜影收纳",
+      "description": "潜行时正确采掘时，掉落物直接进入背包，装不下的照常掉落。",
+      "trigger": "mine",
+      "condition": "crouching",
+      "effect": "collect",
+      "strength": 1
+    },
+    {
+      "name": "贝壳偏折",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到弹射物伤害减少 28%。同时满足多条时取最高值。",
+      "trigger": "guard",
+      "condition": "#minecraft:is_projectile",
+      "effect": "guard",
+      "strength": 28
+    }
+  ]
+}

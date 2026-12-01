@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "P",
+    "B"
+  ],
+  "key": {
+    "P": "tinkers2:blank_pattern",
+    "B": "#minecraft:logs"
+  },
+  "result": {
+    "id": "tinkers2:part_builder"
+  }
+}

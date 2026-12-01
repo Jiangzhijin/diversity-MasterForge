@@ -1,0 +1,29 @@
+{
+  "ingredient": "occultism:silver_ingot",
+  "base": "iron",
+  "color": 13357787,
+  "head_durability": 390,
+  "speed": 6.0,
+  "attack": 4.0,
+  "handle_multiplier": 1.08,
+  "handle_durability": 53,
+  "extra_durability": 26,
+  "traits": [
+    {
+      "name": "月银追猎",
+      "description": "近战击杀亡灵时，获得 9 秒速度。",
+      "trigger": "kill",
+      "condition": "undead",
+      "effect": "speed",
+      "strength": 180
+    },
+    {
+      "name": "银光映凶",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到弹射物伤害时，使攻击者获得 8 秒发光。",
+      "trigger": "guard",
+      "condition": "#minecraft:is_projectile",
+      "effect": "glow",
+      "strength": 160
+    }
+  ]
+}

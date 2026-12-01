@@ -1,0 +1,29 @@
+{
+  "ingredient": "minecraft:dried_kelp",
+  "base": "prismarine",
+  "color": 5466172,
+  "head_durability": 85,
+  "speed": 3.0,
+  "attack": 1.9,
+  "handle_multiplier": 0.96,
+  "handle_durability": 12,
+  "extra_durability": 6,
+  "traits": [
+    {
+      "name": "海带口粮",
+      "description": "采掘海带时，恢复 1 点饥饿值。",
+      "trigger": "mine",
+      "condition": "minecraft:kelp,minecraft:kelp_plant",
+      "effect": "food",
+      "strength": 1
+    },
+    {
+      "name": "盐衣适水",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到溺水伤害时，获得 3.25 秒水下呼吸。",
+      "trigger": "guard",
+      "condition": "#minecraft:is_drowning",
+      "effect": "breath",
+      "strength": 65
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "ingredient": "minecraft:charcoal",
+  "base": "wood",
+  "color": 4995634,
+  "head_durability": 85,
+  "speed": 3.6,
+  "attack": 2.3,
+  "handle_multiplier": 0.9,
+  "handle_durability": 10,
+  "extra_durability": 5,
+  "traits": [
+    {
+      "name": "炭火余温",
+      "description": "采掘原木时，有 20% 概率为手中的工具恢复 2 点耐久。",
+      "trigger": "mine",
+      "condition": "#minecraft:logs",
+      "effect": "repair",
+      "strength": 2
+    },
+    {
+      "name": "余炭熏衣",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到火焰伤害时，获得 3.75 秒速度。",
+      "trigger": "guard",
+      "condition": "#minecraft:is_fire",
+      "effect": "speed",
+      "strength": 75
+    }
+  ]
+}

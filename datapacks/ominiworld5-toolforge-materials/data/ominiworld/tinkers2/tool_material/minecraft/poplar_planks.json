@@ -1,0 +1,11 @@
+{
+  "ingredient": "minecraft:poplar_planks",
+  "base": "wood",
+  "color": 14532634,
+  "head_durability": 210,
+  "speed": 4.8,
+  "attack": 2.9,
+  "handle_multiplier": 1.1,
+  "handle_durability": 45,
+  "extra_durability": 30
+}

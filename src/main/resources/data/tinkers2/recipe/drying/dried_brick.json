@@ -1,0 +1,8 @@
+{
+  "type": "tinkers2:drying",
+  "ingredient": "minecraft:clay_ball",
+  "result": {
+    "id": "tinkers2:dried_brick"
+  },
+  "time": 2400
+}

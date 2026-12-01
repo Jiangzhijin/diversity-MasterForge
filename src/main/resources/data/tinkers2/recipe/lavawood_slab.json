@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "AAA"
+  ],
+  "key": {
+    "A": "tinkers2:lavawood"
+  },
+  "result": {
+    "id": "tinkers2:lavawood_slab",
+    "count": 6
+  }
+}

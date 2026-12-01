@@ -1,0 +1,29 @@
+Tinkers' Construct artwork
+
+Some PNG textures under assets/tinkers2/textures come from
+SlimeKnights/TinkersConstruct, tag 2.13.0, commit
+b0637856200a1f63c6bed40c98e89bdf142908ad.
+Source: https://github.com/SlimeKnights/TinkersConstruct/tree/2.13.0
+The upstream README licenses code, textures and binaries under the MIT License.
+Artwork attribution: SlimeKnights and the Tinkers' Construct contributors.
+Material coloring is applied by Minecraft item model tint definitions.
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+of the Software, and to permit persons to whom the Software is furnished to do
+so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

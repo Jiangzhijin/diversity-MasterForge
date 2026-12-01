@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " A ",
+    "ABA",
+    " A "
+  ],
+  "key": {
+    "A": "tinkers2:silky_cloth",
+    "B": "minecraft:emerald"
+  },
+  "result": {
+    "id": "tinkers2:silky_jewel"
+  }
+}

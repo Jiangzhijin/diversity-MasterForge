@@ -1,0 +1,13 @@
+{
+  "type": "tinkers2:table_casting",
+  "fluid": {
+    "ingredient": "minecraft:lava",
+    "amount": 250
+  },
+  "result": {
+    "id": "tinkers2:lavawood"
+  },
+  "time": 100,
+  "mold": "#minecraft:planks",
+  "basin": true
+}

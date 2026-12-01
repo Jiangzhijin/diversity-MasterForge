@@ -1,0 +1,9 @@
+{
+  "type": "tinkers2:melting",
+  "ingredient": "tinkers2:pigiron_nugget",
+  "result": {
+    "id": "tinkers2:molten_pigiron",
+    "amount": 16
+  },
+  "temperature": 375
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "MM",
+    "MM"
+  ],
+  "key": {
+    "M": "tinkers2:mud_brick"
+  },
+  "result": {
+    "id": "tinkers2:mud_bricks"
+  }
+}

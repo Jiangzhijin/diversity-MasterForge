@@ -1,0 +1,48 @@
+{
+  "title": "book.tinkers2.structure.furnace",
+  "text": "book.tinkers2.structure.scroll",
+  "layers": [
+    {
+      "title": "book.tinkers2.structure.floor",
+      "rows": [
+        "BBB",
+        "BBB",
+        "BBB"
+      ],
+      "palette": {
+        "B": "tinkers2:seared_bricks",
+        "C": "tinkers2:seared_furnace_controller",
+        "X": "tinkers2:seared_tank",
+        "G": "tinkers2:seared_glass"
+      }
+    },
+    {
+      "title": "book.tinkers2.structure.chamber",
+      "rows": [
+        "XCB",
+        "B.B",
+        "BBB"
+      ],
+      "palette": {
+        "B": "tinkers2:seared_bricks",
+        "C": "tinkers2:seared_furnace_controller",
+        "X": "tinkers2:seared_tank",
+        "G": "tinkers2:seared_glass"
+      }
+    },
+    {
+      "title": "book.tinkers2.structure.roof",
+      "rows": [
+        "BBB",
+        "BBB",
+        "BBB"
+      ],
+      "palette": {
+        "B": "tinkers2:seared_bricks",
+        "C": "tinkers2:seared_furnace_controller",
+        "X": "tinkers2:seared_tank",
+        "G": "tinkers2:seared_glass"
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "tinkers2:melting",
+  "ingredient": [
+    "minecraft:copper_ore",
+    "minecraft:deepslate_copper_ore"
+  ],
+  "result": {
+    "id": "tinkers2:molten_copper",
+    "amount": 288
+  },
+  "temperature": 450
+}

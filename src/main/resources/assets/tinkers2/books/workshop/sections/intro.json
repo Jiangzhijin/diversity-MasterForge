@@ -1,0 +1,17 @@
+[
+  {
+    "name": "start",
+    "type": "text",
+    "data": "pages/start.json"
+  },
+  {
+    "name": "patterns",
+    "type": "text",
+    "data": "pages/patterns.json"
+  },
+  {
+    "name": "storage",
+    "type": "text",
+    "data": "pages/storage.json"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "title": "book.tinkers2.workshop.patterns.title",
+  "text": "book.tinkers2.workshop.patterns.body",
+  "items": [
+    "tinkers2:blank_pattern",
+    "tinkers2:stencil_table",
+    "tinkers2:pattern_chest",
+    "tinkers2:part_builder"
+  ]
+}

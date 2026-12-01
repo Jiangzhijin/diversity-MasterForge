@@ -1,0 +1,9 @@
+{
+  "type": "tinkers2:melting",
+  "ingredient": "minecraft:cobblestone",
+  "result": {
+    "id": "tinkers2:molten_seared_stone",
+    "amount": 72
+  },
+  "temperature": 611
+}

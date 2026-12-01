@@ -1,0 +1,9 @@
+{
+  "type": "tinkers2:melting",
+  "ingredient": "tinkers2:aluminum_gear",
+  "result": {
+    "id": "tinkers2:molten_aluminum",
+    "amount": 576
+  },
+  "temperature": 323
+}

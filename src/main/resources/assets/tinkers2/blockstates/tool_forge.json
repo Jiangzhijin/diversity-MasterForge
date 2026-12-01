@@ -1,0 +1,40 @@
+{
+  "variants": {
+    "base=iron": {
+      "model": "tinkers2:block/tool_forge"
+    },
+    "base=gold": {
+      "model": "tinkers2:block/tool_forge_gold"
+    },
+    "base=copper": {
+      "model": "tinkers2:block/tool_forge_copper"
+    },
+    "base=tin": {
+      "model": "tinkers2:block/tool_forge_tin"
+    },
+    "base=bronze": {
+      "model": "tinkers2:block/tool_forge_bronze"
+    },
+    "base=cobalt": {
+      "model": "tinkers2:block/tool_forge_cobalt"
+    },
+    "base=ardite": {
+      "model": "tinkers2:block/tool_forge_ardite"
+    },
+    "base=manyullyn": {
+      "model": "tinkers2:block/tool_forge_manyullyn"
+    },
+    "base=pigiron": {
+      "model": "tinkers2:block/tool_forge_pigiron"
+    },
+    "base=knightslime": {
+      "model": "tinkers2:block/tool_forge_knightslime"
+    },
+    "base=aluminum": {
+      "model": "tinkers2:block/tool_forge_aluminum"
+    },
+    "base=alubrass": {
+      "model": "tinkers2:block/tool_forge_alubrass"
+    }
+  }
+}

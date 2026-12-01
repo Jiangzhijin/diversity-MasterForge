@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:chest",
+    "tinkers2:wood_handle"
+  ],
+  "result": {
+    "id": "tinkers2:part_chest"
+  }
+}

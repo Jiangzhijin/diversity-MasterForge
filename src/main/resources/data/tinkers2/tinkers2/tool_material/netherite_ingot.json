@@ -1,0 +1,37 @@
+{
+  "ingredient": "minecraft:netherite_ingot",
+  "base": "manyullyn",
+  "color": 5522253,
+  "head_durability": 1850,
+  "speed": 9.0,
+  "attack": 7.1,
+  "handle_multiplier": 1.24,
+  "handle_durability": 150,
+  "extra_durability": 75,
+  "traits": [
+    {
+      "name": "余烬外甲",
+      "description": "着火时正确采掘时，获得 6 秒抗火。",
+      "trigger": "mine",
+      "condition": "burning",
+      "effect": "fireproof",
+      "strength": 120
+    },
+    {
+      "name": "炽层隔绝",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到火焰伤害减少 35%。同时满足多条时取最高值。",
+      "trigger": "guard",
+      "condition": "#minecraft:is_fire",
+      "effect": "guard",
+      "strength": 35
+    },
+    {
+      "name": "狱脉断层",
+      "trigger": "mine",
+      "condition": "#c:ores",
+      "effect": "vein",
+      "strength": 320,
+      "description": "潜行采掘矿石时，最多额外连采 320 块相邻的同种矿石。"
+    }
+  ]
+}

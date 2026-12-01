@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "A  ",
+    "AA ",
+    "AAA"
+  ],
+  "key": {
+    "A": "tinkers2:cracked_brownstone_bricks"
+  },
+  "result": {
+    "id": "tinkers2:cracked_brownstone_bricks_stairs",
+    "count": 4
+  }
+}

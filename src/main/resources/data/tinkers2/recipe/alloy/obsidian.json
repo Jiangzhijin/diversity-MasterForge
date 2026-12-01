@@ -1,0 +1,17 @@
+{
+  "type": "tinkers2:alloy",
+  "ingredients": [
+    {
+      "ingredient": "minecraft:water",
+      "amount": 125
+    },
+    {
+      "ingredient": "minecraft:lava",
+      "amount": 125
+    }
+  ],
+  "result": {
+    "id": "tinkers2:molten_obsidian",
+    "amount": 36
+  }
+}

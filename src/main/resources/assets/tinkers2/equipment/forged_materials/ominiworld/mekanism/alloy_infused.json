@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "tinkers2:forged_materials/ominiworld/mekanism/alloy_infused",
+        "dyeable": {
+          "color_when_undyed": 11097155
+        }
+      },
+      {
+        "texture": "tinkers2:forged_materials/ominiworld/mekanism/alloy_infused_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "tinkers2:forged_materials/ominiworld/mekanism/alloy_infused",
+        "dyeable": {
+          "color_when_undyed": 11097155
+        }
+      },
+      {
+        "texture": "tinkers2:forged_materials/ominiworld/mekanism/alloy_infused_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "tinkers2:forged_materials/ominiworld/mekanism/alloy_infused",
+        "dyeable": {
+          "color_when_undyed": 11097155
+        }
+      },
+      {
+        "texture": "tinkers2:forged_materials/ominiworld/mekanism/alloy_infused_hardware"
+      }
+    ]
+  }
+}

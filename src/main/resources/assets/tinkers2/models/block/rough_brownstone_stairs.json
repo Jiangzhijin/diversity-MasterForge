@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "tinkers2:block/rough_brownstone",
+    "top": "tinkers2:block/rough_brownstone",
+    "side": "tinkers2:block/rough_brownstone"
+  }
+}

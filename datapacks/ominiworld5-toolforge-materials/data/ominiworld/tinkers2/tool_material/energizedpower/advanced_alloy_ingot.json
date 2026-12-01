@@ -1,0 +1,29 @@
+{
+  "ingredient": "energizedpower:advanced_alloy_ingot",
+  "base": "iron",
+  "color": 5619163,
+  "head_durability": 650,
+  "speed": 7.4,
+  "attack": 4.8,
+  "handle_multiplier": 1.12,
+  "handle_durability": 71,
+  "extra_durability": 35,
+  "traits": [
+    {
+      "name": "先进合金反冲",
+      "description": "半血及以下近战击杀时，获得 7 秒抗性提升。",
+      "trigger": "kill",
+      "condition": "hurt",
+      "effect": "resist",
+      "strength": 140
+    },
+    {
+      "name": "先进合金阻燃",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到火焰伤害减少 29%。同时满足多条时取最高值。",
+      "trigger": "guard",
+      "condition": "#minecraft:is_fire",
+      "effect": "guard",
+      "strength": 29
+    }
+  ]
+}

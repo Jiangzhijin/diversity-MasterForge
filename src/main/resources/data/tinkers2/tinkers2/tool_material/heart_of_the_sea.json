@@ -1,0 +1,29 @@
+{
+  "ingredient": "minecraft:heart_of_the_sea",
+  "base": "prismarine",
+  "color": 4431329,
+  "head_durability": 920,
+  "speed": 7.7,
+  "attack": 5.0,
+  "handle_multiplier": 1.16,
+  "handle_durability": 95,
+  "extra_durability": 47,
+  "traits": [
+    {
+      "name": "潮汐灯塔",
+      "description": "在水中正确采掘时，获得 18 秒夜视。",
+      "trigger": "mine",
+      "condition": "water",
+      "effect": "vision",
+      "strength": 360
+    },
+    {
+      "name": "海心应急供氧",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到溺水伤害时，获得 10 秒水下呼吸。",
+      "trigger": "guard",
+      "condition": "#minecraft:is_drowning",
+      "effect": "breath",
+      "strength": 200
+    }
+  ]
+}

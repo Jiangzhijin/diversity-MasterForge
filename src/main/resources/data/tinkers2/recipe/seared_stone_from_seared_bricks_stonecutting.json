@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "tinkers2:seared_bricks",
+  "result": {
+    "id": "tinkers2:seared_stone",
+    "count": 1
+  }
+}

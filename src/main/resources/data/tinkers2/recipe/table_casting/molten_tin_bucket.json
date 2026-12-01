@@ -1,0 +1,12 @@
+{
+  "type": "tinkers2:table_casting",
+  "mold": "minecraft:bucket",
+  "fluid": {
+    "ingredient": "tinkers2:molten_tin",
+    "amount": 1000
+  },
+  "result": {
+    "id": "tinkers2:molten_tin_bucket"
+  },
+  "time": 20
+}

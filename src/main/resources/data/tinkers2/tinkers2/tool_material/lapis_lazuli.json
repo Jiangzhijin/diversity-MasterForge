@@ -1,0 +1,37 @@
+{
+  "ingredient": "minecraft:lapis_lazuli",
+  "base": "prismarine",
+  "color": 4288211,
+  "head_durability": 270,
+  "speed": 5.4,
+  "attack": 3.0,
+  "handle_multiplier": 1.06,
+  "handle_durability": 55,
+  "extra_durability": 27,
+  "traits": [
+    {
+      "name": "群青识脉",
+      "description": "采掘青金石矿石时，用粒子标记紧邻的同种方块所在方向。",
+      "trigger": "mine",
+      "condition": "minecraft:lapis_ore,minecraft:deepslate_lapis_ore",
+      "effect": "probe",
+      "strength": 1
+    },
+    {
+      "name": "群青辨咒",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到魔法伤害时，获得 13 秒夜视。",
+      "trigger": "guard",
+      "condition": "magic",
+      "effect": "vision",
+      "strength": 260
+    },
+    {
+      "name": "青金铭修",
+      "trigger": "mine",
+      "condition": "always",
+      "effect": "xp_mend",
+      "strength": 8,
+      "description": "采掘所得经验优先修复手持工具，每点经验修复 8 点耐久。"
+    }
+  ]
+}

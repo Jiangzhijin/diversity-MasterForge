@@ -1,0 +1,90 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:block_state",
+    "block_state_property": "base",
+    "cases": [
+      {
+        "when": "gold",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/tool_forge_gold"
+        }
+      },
+      {
+        "when": "copper",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/tool_forge_copper"
+        }
+      },
+      {
+        "when": "tin",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/tool_forge_tin"
+        }
+      },
+      {
+        "when": "bronze",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/tool_forge_bronze"
+        }
+      },
+      {
+        "when": "cobalt",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/tool_forge_cobalt"
+        }
+      },
+      {
+        "when": "ardite",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/tool_forge_ardite"
+        }
+      },
+      {
+        "when": "manyullyn",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/tool_forge_manyullyn"
+        }
+      },
+      {
+        "when": "pigiron",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/tool_forge_pigiron"
+        }
+      },
+      {
+        "when": "knightslime",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/tool_forge_knightslime"
+        }
+      },
+      {
+        "when": "aluminum",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/tool_forge_aluminum"
+        }
+      },
+      {
+        "when": "alubrass",
+        "model": {
+          "type": "minecraft:model",
+          "model": "tinkers2:item/tool_forge_alubrass"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "tinkers2:item/tool_forge"
+    }
+  }
+}

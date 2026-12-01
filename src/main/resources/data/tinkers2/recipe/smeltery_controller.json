@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BBB",
+    "B B",
+    "BBB"
+  ],
+  "key": {
+    "B": "tinkers2:seared_brick"
+  },
+  "result": {
+    "id": "tinkers2:smeltery_controller"
+  }
+}

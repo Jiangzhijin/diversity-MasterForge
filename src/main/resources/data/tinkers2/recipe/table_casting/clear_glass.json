@@ -1,0 +1,12 @@
+{
+  "type": "tinkers2:table_casting",
+  "fluid": {
+    "ingredient": "tinkers2:molten_glass",
+    "amount": 1000
+  },
+  "result": {
+    "id": "tinkers2:clear_glass"
+  },
+  "time": 120,
+  "basin": true
+}

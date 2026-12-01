@@ -1,0 +1,9 @@
+{
+  "type": "tinkers2:melting",
+  "ingredient": "#tinkers2:recycling/ardite_8",
+  "result": {
+    "id": "tinkers2:molten_ardite",
+    "amount": 1152
+  },
+  "temperature": 839
+}

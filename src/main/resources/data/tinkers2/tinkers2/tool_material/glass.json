@@ -1,0 +1,29 @@
+{
+  "ingredient": "minecraft:glass",
+  "base": "prismarine",
+  "color": 12245983,
+  "head_durability": 80,
+  "speed": 5.8,
+  "attack": 3.7,
+  "handle_multiplier": 0.85,
+  "handle_durability": 16,
+  "extra_durability": 8,
+  "traits": [
+    {
+      "name": "玻匠快拆",
+      "description": "采掘玻璃和玻璃板时，使用合适的工具可额外提高 150% 挖掘速度。",
+      "trigger": "speed",
+      "condition": "#c:glass_blocks,#c:glass_panes",
+      "effect": "speedup",
+      "strength": 150
+    },
+    {
+      "name": "透玻寻袭",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到弹射物伤害时，使攻击者获得 5 秒发光。",
+      "trigger": "guard",
+      "condition": "#minecraft:is_projectile",
+      "effect": "glow",
+      "strength": 100
+    }
+  ]
+}

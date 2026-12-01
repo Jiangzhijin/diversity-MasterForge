@@ -1,0 +1,9 @@
+{
+  "type": "tinkers2:melting",
+  "ingredient": "tinkers2:blue_slime_block",
+  "result": {
+    "id": "tinkers2:molten_blue_slime",
+    "amount": 2250
+  },
+  "temperature": 311
+}

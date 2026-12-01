@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "tinkers2:block/purple_slime_fern"
+  },
+  "render_type": "minecraft:cutout"
+}

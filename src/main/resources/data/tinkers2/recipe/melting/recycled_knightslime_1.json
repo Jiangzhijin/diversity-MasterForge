@@ -1,0 +1,9 @@
+{
+  "type": "tinkers2:melting",
+  "ingredient": "#tinkers2:recycling/knightslime_1",
+  "result": {
+    "id": "tinkers2:molten_knightslime",
+    "amount": 144
+  },
+  "temperature": 410
+}

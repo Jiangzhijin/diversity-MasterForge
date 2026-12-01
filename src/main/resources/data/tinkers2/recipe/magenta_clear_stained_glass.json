@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "tinkers2:clear_stained_glass",
+  "pattern": [
+    "AAA",
+    "ABA",
+    "AAA"
+  ],
+  "key": {
+    "A": "tinkers2:clear_glass",
+    "B": "minecraft:magenta_dye"
+  },
+  "result": {
+    "id": "tinkers2:magenta_clear_stained_glass",
+    "count": 8
+  }
+}

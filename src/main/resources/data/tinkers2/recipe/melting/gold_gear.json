@@ -1,0 +1,9 @@
+{
+  "type": "tinkers2:melting",
+  "ingredient": "tinkers2:gold_gear",
+  "result": {
+    "id": "tinkers2:molten_gold",
+    "amount": 576
+  },
+  "temperature": 479
+}

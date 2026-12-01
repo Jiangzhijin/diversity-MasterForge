@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " P ",
+    "PLP",
+    " P "
+  ],
+  "key": {
+    "P": "#minecraft:planks",
+    "L": "minecraft:lava_bucket"
+  },
+  "result": {
+    "id": "tinkers2:lavawood"
+  }
+}

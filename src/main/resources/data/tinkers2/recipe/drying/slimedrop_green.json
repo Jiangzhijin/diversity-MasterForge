@@ -1,0 +1,8 @@
+{
+  "type": "tinkers2:drying",
+  "ingredient": "minecraft:slime_ball",
+  "result": {
+    "id": "tinkers2:slimedrop_green"
+  },
+  "time": 6000
+}

@@ -1,0 +1,29 @@
+{
+  "ingredient": "minecraft:ghast_tear",
+  "base": "prismarine",
+  "color": 15000028,
+  "head_durability": 175,
+  "speed": 4.8,
+  "attack": 3.2,
+  "handle_multiplier": 1.03,
+  "handle_durability": 34,
+  "extra_durability": 17,
+  "traits": [
+    {
+      "name": "悲泪止血",
+      "description": "在下界近战击杀时，恢复 3 点生命值。",
+      "trigger": "kill",
+      "condition": "nether",
+      "effect": "heal",
+      "strength": 3
+    },
+    {
+      "name": "悲泪祛咒",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到魔法伤害时，获得 3.25 秒抗性提升。",
+      "trigger": "guard",
+      "condition": "magic",
+      "effect": "resist",
+      "strength": 65
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "ingredient": "minecraft:red_sandstone",
+  "base": "stone",
+  "color": 12020536,
+  "head_durability": 115,
+  "speed": 4.0,
+  "attack": 2.5,
+  "handle_multiplier": 0.91,
+  "handle_durability": 18,
+  "extra_durability": 9,
+  "traits": [
+    {
+      "name": "夕砂整场",
+      "description": "采掘红沙及红砂岩时，使用合适的工具可额外提高 90% 挖掘速度。",
+      "trigger": "speed",
+      "condition": "minecraft:red_sand,minecraft:red_sandstone,minecraft:smooth_red_sandstone",
+      "effect": "speedup",
+      "strength": 90
+    },
+    {
+      "name": "赤砂脱身",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到爆炸伤害时，获得 4.75 秒速度。",
+      "trigger": "guard",
+      "condition": "#minecraft:is_explosion",
+      "effect": "speed",
+      "strength": 95
+    }
+  ]
+}

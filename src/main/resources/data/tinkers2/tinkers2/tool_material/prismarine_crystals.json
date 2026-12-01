@@ -1,0 +1,29 @@
+{
+  "ingredient": "minecraft:prismarine_crystals",
+  "base": "prismarine",
+  "color": 9164740,
+  "head_durability": 390,
+  "speed": 6.2,
+  "attack": 3.6,
+  "handle_multiplier": 1.07,
+  "handle_durability": 45,
+  "extra_durability": 22,
+  "traits": [
+    {
+      "name": "海晶护潮",
+      "description": "近战命中雨中或水中的目标时，使目标获得 5 秒虚弱。",
+      "trigger": "hit",
+      "condition": "wet_target",
+      "effect": "weak",
+      "strength": 100
+    },
+    {
+      "name": "海晶卸潮",
+      "description": "手持此材料工具或穿戴此材料锻造盔甲时，受到溺水伤害减少 38%。同时满足多条时取最高值。",
+      "trigger": "guard",
+      "condition": "#minecraft:is_drowning",
+      "effect": "guard",
+      "strength": 38
+    }
+  ]
+}

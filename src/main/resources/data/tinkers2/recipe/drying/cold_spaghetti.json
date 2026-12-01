@@ -1,0 +1,8 @@
+{
+  "type": "tinkers2:drying",
+  "ingredient": "tinkers2:wet_spaghetti",
+  "result": {
+    "id": "tinkers2:cold_spaghetti"
+  },
+  "time": 18000
+}

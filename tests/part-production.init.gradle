@@ -1,0 +1,11 @@
+gradle.beforeProject { p ->
+    p.afterEvaluate {
+        p.neoForge.runs.named('server').configure {
+            systemProperty('tinkers2.soak.rounds', System.getProperty('tinkers2.soak.rounds', '0'))
+            systemProperty('tinkers2.beta.check', System.getProperty('tinkers2.beta.check', 'false'))
+        }
+    }
+    p.pluginManager.withPlugin('net.neoforged.moddev') {
+        p.sourceSets.main.java.srcDir(p.file('tests/integration'))
+    }
+}

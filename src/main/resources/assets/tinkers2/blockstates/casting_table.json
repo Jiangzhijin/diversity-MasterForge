@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "tinkers2:block/casting_table"
+    },
+    "facing=east": {
+      "model": "tinkers2:block/casting_table",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "tinkers2:block/casting_table",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "tinkers2:block/casting_table",
+      "y": 270
+    }
+  }
+}
