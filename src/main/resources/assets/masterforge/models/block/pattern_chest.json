@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "masterforge:block/pattern_chest_front",
+    "side": "masterforge:block/pattern_chest_side",
+    "top": "masterforge:block/pattern_chest_top"
+  }
+}

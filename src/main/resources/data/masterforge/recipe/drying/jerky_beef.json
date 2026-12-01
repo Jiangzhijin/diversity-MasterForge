@@ -1,0 +1,8 @@
+{
+  "type": "masterforge:drying",
+  "ingredient": "minecraft:beef",
+  "result": {
+    "id": "masterforge:jerky_beef"
+  },
+  "time": 6000
+}

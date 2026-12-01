@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "masterforge:congealed_purple_slime",
+  "result": {
+    "id": "masterforge:molten_purple_slime",
+    "amount": 1000
+  },
+  "temperature": 364
+}

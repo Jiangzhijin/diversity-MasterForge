@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "minecraft:golden_horse_armor",
+  "result": {
+    "id": "masterforge:molten_gold",
+    "amount": 576
+  },
+  "temperature": 479
+}

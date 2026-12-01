@@ -1,0 +1,21 @@
+{
+  "type": "masterforge:alloy",
+  "ingredients": [
+    {
+      "ingredient": "minecraft:water",
+      "amount": 250
+    },
+    {
+      "ingredient": "masterforge:molten_seared_stone",
+      "amount": 72
+    },
+    {
+      "ingredient": "masterforge:molten_mud",
+      "amount": 144
+    }
+  ],
+  "result": {
+    "id": "masterforge:molten_clay",
+    "amount": 144
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AAA"
+  ],
+  "key": {
+    "A": "#minecraft:wooden_slabs"
+  },
+  "result": {
+    "id": "masterforge:drying_rack"
+  }
+}

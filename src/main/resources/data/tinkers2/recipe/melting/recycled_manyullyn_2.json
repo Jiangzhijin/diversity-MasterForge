@@ -1,9 +1,0 @@
-{
-  "type": "tinkers2:melting",
-  "ingredient": "#tinkers2:recycling/manyullyn_2",
-  "result": {
-    "id": "tinkers2:molten_manyullyn",
-    "amount": 288
-  },
-  "temperature": 735
-}

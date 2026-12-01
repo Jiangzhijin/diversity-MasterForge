@@ -1,0 +1,21 @@
+{
+  "type": "masterforge:alloy",
+  "ingredients": [
+    {
+      "ingredient": "masterforge:molten_iron",
+      "amount": 72
+    },
+    {
+      "ingredient": "masterforge:molten_purple_slime",
+      "amount": 125
+    },
+    {
+      "ingredient": "masterforge:molten_seared_stone",
+      "amount": 144
+    }
+  ],
+  "result": {
+    "id": "masterforge:molten_knightslime",
+    "amount": 72
+  }
+}

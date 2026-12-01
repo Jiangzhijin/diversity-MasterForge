@@ -1,8 +1,0 @@
-{
-  "parent": "tinkers2:block/tool_forge",
-  "textures": {
-    "bottom": "minecraft:block/gold_block",
-    "leg": "minecraft:block/gold_block",
-    "legBottom": "minecraft:block/gold_block"
-  }
-}

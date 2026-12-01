@@ -1,0 +1,10 @@
+{
+  "title": "book.masterforge.workshop.storage.title",
+  "text": "book.masterforge.workshop.storage.body",
+  "items": [
+    "masterforge:part_chest",
+    "masterforge:crafting_station",
+    "masterforge:tool_station",
+    "masterforge:tool_forge"
+  ]
+}

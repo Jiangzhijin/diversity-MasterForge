@@ -1,7 +1,0 @@
-{
-  "parent": "tinkers2:block/nether_ore",
-  "textures": {
-    "base": "minecraft:block/netherrack",
-    "ore": "tinkers2:block/ardite_ore"
-  }
-}

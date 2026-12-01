@@ -1,0 +1,8 @@
+{
+  "type": "masterforge:drying",
+  "ingredient": "minecraft:salmon",
+  "result": {
+    "id": "masterforge:jerky_salmon"
+  },
+  "time": 6000
+}

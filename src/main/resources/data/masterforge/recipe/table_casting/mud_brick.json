@@ -1,0 +1,13 @@
+{
+  "type": "masterforge:table_casting",
+  "fluid": {
+    "ingredient": "masterforge:molten_mud",
+    "amount": 144
+  },
+  "result": {
+    "id": "masterforge:mud_brick"
+  },
+  "time": 42,
+  "mold": "masterforge:ingot_cast",
+  "consume_mold": false
+}

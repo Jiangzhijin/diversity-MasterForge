@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/builtin/slimeleaf_orange",
+        "dyeable": {
+          "color_when_undyed": 16750093
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/builtin/slimeleaf_orange_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/builtin/slimeleaf_orange",
+        "dyeable": {
+          "color_when_undyed": 16750093
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/builtin/slimeleaf_orange_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/builtin/slimeleaf_orange",
+        "dyeable": {
+          "color_when_undyed": 16750093
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/builtin/slimeleaf_orange_hardware"
+      }
+    ]
+  }
+}

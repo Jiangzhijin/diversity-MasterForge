@@ -1,0 +1,8 @@
+{
+  "type": "masterforge:drying",
+  "ingredient": "minecraft:chicken",
+  "result": {
+    "id": "masterforge:jerky_chicken"
+  },
+  "time": 6000
+}

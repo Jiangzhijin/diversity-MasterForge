@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "masterforge:bronze_gear",
+  "result": {
+    "id": "masterforge:molten_bronze",
+    "amount": 576
+  },
+  "temperature": 435
+}

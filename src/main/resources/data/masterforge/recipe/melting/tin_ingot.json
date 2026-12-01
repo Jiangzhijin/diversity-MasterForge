@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "masterforge:tin_ingot",
+  "result": {
+    "id": "masterforge:molten_tin",
+    "amount": 144
+  },
+  "temperature": 325
+}

@@ -1,0 +1,12 @@
+{
+  "type": "masterforge:table_casting",
+  "fluid": {
+    "ingredient": "masterforge:molten_alubrass",
+    "amount": 144
+  },
+  "result": {
+    "id": "masterforge:gem_cast"
+  },
+  "time": 42,
+  "mold": "minecraft:emerald"
+}

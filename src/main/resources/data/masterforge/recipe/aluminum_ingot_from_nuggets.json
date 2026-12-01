@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "NNN",
+    "NNN",
+    "NNN"
+  ],
+  "key": {
+    "N": "masterforge:aluminum_nugget"
+  },
+  "result": {
+    "id": "masterforge:aluminum_ingot"
+  }
+}

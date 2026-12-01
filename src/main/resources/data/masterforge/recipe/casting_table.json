@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BBB",
+    "B B"
+  ],
+  "key": {
+    "B": "masterforge:seared_brick"
+  },
+  "result": {
+    "id": "masterforge:casting_table"
+  }
+}

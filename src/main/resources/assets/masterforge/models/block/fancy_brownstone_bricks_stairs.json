@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "masterforge:block/fancy_brownstone_bricks",
+    "top": "masterforge:block/fancy_brownstone_bricks",
+    "side": "masterforge:block/fancy_brownstone_bricks"
+  }
+}

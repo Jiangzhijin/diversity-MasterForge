@@ -1,0 +1,13 @@
+{
+  "type": "masterforge:table_casting",
+  "fluid": {
+    "ingredient": "masterforge:molten_obsidian",
+    "amount": 432
+  },
+  "result": {
+    "id": "masterforge:obsidian_tough_binding"
+  },
+  "time": 213,
+  "mold": "masterforge:tough_binding_cast",
+  "consume_mold": false
+}

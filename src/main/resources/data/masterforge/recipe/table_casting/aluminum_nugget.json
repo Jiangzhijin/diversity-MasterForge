@@ -1,0 +1,13 @@
+{
+  "type": "masterforge:table_casting",
+  "mold": "masterforge:nugget_cast",
+  "fluid": {
+    "ingredient": "masterforge:molten_aluminum",
+    "amount": 16
+  },
+  "result": {
+    "id": "masterforge:aluminum_nugget"
+  },
+  "time": 24,
+  "consume_mold": false
+}

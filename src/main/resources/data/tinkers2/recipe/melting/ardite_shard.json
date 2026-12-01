@@ -1,9 +1,0 @@
-{
-  "type": "tinkers2:melting",
-  "ingredient": "tinkers2:ardite_shard",
-  "result": {
-    "id": "tinkers2:molten_ardite",
-    "amount": 72
-  },
-  "temperature": 525
-}

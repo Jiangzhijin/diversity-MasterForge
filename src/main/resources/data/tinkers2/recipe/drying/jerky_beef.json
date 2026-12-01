@@ -1,8 +1,0 @@
-{
-  "type": "tinkers2:drying",
-  "ingredient": "minecraft:beef",
-  "result": {
-    "id": "tinkers2:jerky_beef"
-  },
-  "time": 6000
-}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BB",
+    "BB"
+  ],
+  "key": {
+    "B": "masterforge:blood_slimeball"
+  },
+  "result": {
+    "id": "masterforge:congealed_blood_slime"
+  }
+}

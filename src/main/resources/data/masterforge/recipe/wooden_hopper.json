@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "W W",
+    "WCW",
+    " W "
+  ],
+  "key": {
+    "W": "#minecraft:planks",
+    "C": "minecraft:chest"
+  },
+  "result": {
+    "id": "masterforge:wooden_hopper",
+    "count": 1
+  }
+}

@@ -1,0 +1,3053 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "masterforge:broken_tool",
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "masterforge:item/crossbow_broken",
+      "tints": [
+        {
+          "type": "masterforge:tool_material",
+          "layer": 0
+        },
+        {
+          "type": "masterforge:tool_material",
+          "layer": 2
+        },
+        {
+          "type": "masterforge:tool_material",
+          "layer": 1
+        },
+        {
+          "type": "masterforge:tool_material",
+          "layer": 3
+        }
+      ]
+    },
+    "on_false": {
+      "type": "minecraft:condition",
+      "property": "minecraft:has_component",
+      "component": "minecraft:charged_projectiles",
+      "on_true": {
+        "type": "minecraft:composite",
+        "models": [
+          {
+            "type": "minecraft:model",
+            "model": "masterforge:item/crossbow_draw_2",
+            "tints": [
+              {
+                "type": "masterforge:tool_material",
+                "layer": 0
+              },
+              {
+                "type": "masterforge:tool_material",
+                "layer": 2
+              },
+              {
+                "type": "masterforge:tool_material",
+                "layer": 1
+              },
+              {
+                "type": "masterforge:tool_material",
+                "layer": 3
+              }
+            ]
+          },
+          {
+            "type": "minecraft:condition",
+            "property": "masterforge:tool_modifier",
+            "modifier": "haste",
+            "on_true": {
+              "type": "minecraft:composite",
+              "transformation": {
+                "scale": [
+                  1,
+                  1,
+                  1.015
+                ],
+                "translation": [
+                  0,
+                  0,
+                  0
+                ],
+                "left_rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "right_rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              "models": [
+                {
+                  "type": "minecraft:model",
+                  "model": "masterforge:item/overlays/crossbow_draw_2/haste"
+                }
+              ]
+            },
+            "on_false": {
+              "type": "minecraft:empty"
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "property": "masterforge:tool_modifier",
+            "modifier": "sharpness",
+            "on_true": {
+              "type": "minecraft:composite",
+              "transformation": {
+                "scale": [
+                  1,
+                  1,
+                  1.02
+                ],
+                "translation": [
+                  0,
+                  0,
+                  0
+                ],
+                "left_rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "right_rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              "models": [
+                {
+                  "type": "minecraft:model",
+                  "model": "masterforge:item/overlays/crossbow_draw_2/sharpness"
+                }
+              ]
+            },
+            "on_false": {
+              "type": "minecraft:empty"
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "property": "masterforge:tool_modifier",
+            "modifier": "reinforced",
+            "on_true": {
+              "type": "minecraft:composite",
+              "transformation": {
+                "scale": [
+                  1,
+                  1,
+                  1.025
+                ],
+                "translation": [
+                  0,
+                  0,
+                  0
+                ],
+                "left_rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "right_rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              "models": [
+                {
+                  "type": "minecraft:model",
+                  "model": "masterforge:item/overlays/crossbow_draw_2/reinforced"
+                }
+              ]
+            },
+            "on_false": {
+              "type": "minecraft:empty"
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "property": "masterforge:tool_modifier",
+            "modifier": "diamond",
+            "on_true": {
+              "type": "minecraft:composite",
+              "transformation": {
+                "scale": [
+                  1,
+                  1,
+                  1.035
+                ],
+                "translation": [
+                  0,
+                  0,
+                  0
+                ],
+                "left_rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "right_rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              "models": [
+                {
+                  "type": "minecraft:model",
+                  "model": "masterforge:item/overlays/crossbow_draw_2/diamond"
+                }
+              ]
+            },
+            "on_false": {
+              "type": "minecraft:empty"
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "property": "masterforge:tool_modifier",
+            "modifier": "emerald",
+            "on_true": {
+              "type": "minecraft:composite",
+              "transformation": {
+                "scale": [
+                  1,
+                  1,
+                  1.04
+                ],
+                "translation": [
+                  0,
+                  0,
+                  0
+                ],
+                "left_rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "right_rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              "models": [
+                {
+                  "type": "minecraft:model",
+                  "model": "masterforge:item/overlays/crossbow_draw_2/emerald"
+                }
+              ]
+            },
+            "on_false": {
+              "type": "minecraft:empty"
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "property": "masterforge:tool_modifier",
+            "modifier": "fiery",
+            "on_true": {
+              "type": "minecraft:composite",
+              "transformation": {
+                "scale": [
+                  1,
+                  1,
+                  1.045
+                ],
+                "translation": [
+                  0,
+                  0,
+                  0
+                ],
+                "left_rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "right_rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              "models": [
+                {
+                  "type": "minecraft:model",
+                  "model": "masterforge:item/overlays/crossbow_draw_2/fiery"
+                }
+              ]
+            },
+            "on_false": {
+              "type": "minecraft:empty"
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "property": "masterforge:tool_modifier",
+            "modifier": "silktouch",
+            "on_true": {
+              "type": "minecraft:composite",
+              "transformation": {
+                "scale": [
+                  1,
+                  1,
+                  1.05
+                ],
+                "translation": [
+                  0,
+                  0,
+                  0
+                ],
+                "left_rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "right_rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              "models": [
+                {
+                  "type": "minecraft:model",
+                  "model": "masterforge:item/overlays/crossbow_draw_2/silktouch"
+                }
+              ]
+            },
+            "on_false": {
+              "type": "minecraft:empty"
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "property": "masterforge:tool_modifier",
+            "modifier": "necrotic",
+            "on_true": {
+              "type": "minecraft:composite",
+              "transformation": {
+                "scale": [
+                  1,
+                  1,
+                  1.055
+                ],
+                "translation": [
+                  0,
+                  0,
+                  0
+                ],
+                "left_rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "right_rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              "models": [
+                {
+                  "type": "minecraft:model",
+                  "model": "masterforge:item/overlays/crossbow_draw_2/necrotic"
+                }
+              ]
+            },
+            "on_false": {
+              "type": "minecraft:empty"
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "property": "masterforge:tool_modifier",
+            "modifier": "glowing",
+            "on_true": {
+              "type": "minecraft:composite",
+              "transformation": {
+                "scale": [
+                  1,
+                  1,
+                  1.06
+                ],
+                "translation": [
+                  0,
+                  0,
+                  0
+                ],
+                "left_rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "right_rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              "models": [
+                {
+                  "type": "minecraft:model",
+                  "model": "masterforge:item/overlays/crossbow_draw_2/glowing"
+                }
+              ]
+            },
+            "on_false": {
+              "type": "minecraft:empty"
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "property": "masterforge:tool_modifier",
+            "modifier": "mending_moss",
+            "on_true": {
+              "type": "minecraft:composite",
+              "transformation": {
+                "scale": [
+                  1,
+                  1,
+                  1.065
+                ],
+                "translation": [
+                  0,
+                  0,
+                  0
+                ],
+                "left_rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "right_rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              "models": [
+                {
+                  "type": "minecraft:model",
+                  "model": "masterforge:item/overlays/crossbow_draw_2/mending_moss"
+                }
+              ]
+            },
+            "on_false": {
+              "type": "minecraft:empty"
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "property": "masterforge:tool_modifier",
+            "modifier": "soulbound",
+            "on_true": {
+              "type": "minecraft:composite",
+              "transformation": {
+                "scale": [
+                  1,
+                  1,
+                  1.07
+                ],
+                "translation": [
+                  0,
+                  0,
+                  0
+                ],
+                "left_rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "right_rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              "models": [
+                {
+                  "type": "minecraft:model",
+                  "model": "masterforge:item/overlays/crossbow_draw_2/soulbound"
+                }
+              ]
+            },
+            "on_false": {
+              "type": "minecraft:empty"
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "property": "masterforge:tool_modifier",
+            "modifier": "smite",
+            "on_true": {
+              "type": "minecraft:composite",
+              "transformation": {
+                "scale": [
+                  1,
+                  1,
+                  1.08
+                ],
+                "translation": [
+                  0,
+                  0,
+                  0
+                ],
+                "left_rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "right_rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              "models": [
+                {
+                  "type": "minecraft:model",
+                  "model": "masterforge:item/overlays/crossbow_draw_2/smite"
+                }
+              ]
+            },
+            "on_false": {
+              "type": "minecraft:empty"
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "property": "masterforge:tool_modifier",
+            "modifier": "bane_of_arthopods",
+            "on_true": {
+              "type": "minecraft:composite",
+              "transformation": {
+                "scale": [
+                  1,
+                  1,
+                  1.085
+                ],
+                "translation": [
+                  0,
+                  0,
+                  0
+                ],
+                "left_rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "right_rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              "models": [
+                {
+                  "type": "minecraft:model",
+                  "model": "masterforge:item/overlays/crossbow_draw_2/bane_of_arthopods"
+                }
+              ]
+            },
+            "on_false": {
+              "type": "minecraft:empty"
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "property": "masterforge:tool_modifier",
+            "modifier": "beheading",
+            "on_true": {
+              "type": "minecraft:composite",
+              "transformation": {
+                "scale": [
+                  1,
+                  1,
+                  1.09
+                ],
+                "translation": [
+                  0,
+                  0,
+                  0
+                ],
+                "left_rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "right_rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              "models": [
+                {
+                  "type": "minecraft:model",
+                  "model": "masterforge:item/overlays/crossbow_draw_2/beheading"
+                }
+              ]
+            },
+            "on_false": {
+              "type": "minecraft:empty"
+            }
+          }
+        ]
+      },
+      "on_false": {
+        "type": "minecraft:range_dispatch",
+        "property": "masterforge:bow_draw",
+        "fallback": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "masterforge:item/crossbow",
+              "tints": [
+                {
+                  "type": "masterforge:tool_material",
+                  "layer": 0
+                },
+                {
+                  "type": "masterforge:tool_material",
+                  "layer": 2
+                },
+                {
+                  "type": "masterforge:tool_material",
+                  "layer": 1
+                },
+                {
+                  "type": "masterforge:tool_material",
+                  "layer": 3
+                }
+              ]
+            },
+            {
+              "type": "minecraft:condition",
+              "property": "masterforge:tool_modifier",
+              "modifier": "haste",
+              "on_true": {
+                "type": "minecraft:composite",
+                "transformation": {
+                  "scale": [
+                    1,
+                    1,
+                    1.015
+                  ],
+                  "translation": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "left_rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "right_rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                },
+                "models": [
+                  {
+                    "type": "minecraft:model",
+                    "model": "masterforge:item/overlays/crossbow/haste"
+                  }
+                ]
+              },
+              "on_false": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:condition",
+              "property": "masterforge:tool_modifier",
+              "modifier": "sharpness",
+              "on_true": {
+                "type": "minecraft:composite",
+                "transformation": {
+                  "scale": [
+                    1,
+                    1,
+                    1.02
+                  ],
+                  "translation": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "left_rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "right_rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                },
+                "models": [
+                  {
+                    "type": "minecraft:model",
+                    "model": "masterforge:item/overlays/crossbow/sharpness"
+                  }
+                ]
+              },
+              "on_false": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:condition",
+              "property": "masterforge:tool_modifier",
+              "modifier": "reinforced",
+              "on_true": {
+                "type": "minecraft:composite",
+                "transformation": {
+                  "scale": [
+                    1,
+                    1,
+                    1.025
+                  ],
+                  "translation": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "left_rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "right_rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                },
+                "models": [
+                  {
+                    "type": "minecraft:model",
+                    "model": "masterforge:item/overlays/crossbow/reinforced"
+                  }
+                ]
+              },
+              "on_false": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:condition",
+              "property": "masterforge:tool_modifier",
+              "modifier": "diamond",
+              "on_true": {
+                "type": "minecraft:composite",
+                "transformation": {
+                  "scale": [
+                    1,
+                    1,
+                    1.035
+                  ],
+                  "translation": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "left_rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "right_rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                },
+                "models": [
+                  {
+                    "type": "minecraft:model",
+                    "model": "masterforge:item/overlays/crossbow/diamond"
+                  }
+                ]
+              },
+              "on_false": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:condition",
+              "property": "masterforge:tool_modifier",
+              "modifier": "emerald",
+              "on_true": {
+                "type": "minecraft:composite",
+                "transformation": {
+                  "scale": [
+                    1,
+                    1,
+                    1.04
+                  ],
+                  "translation": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "left_rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "right_rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                },
+                "models": [
+                  {
+                    "type": "minecraft:model",
+                    "model": "masterforge:item/overlays/crossbow/emerald"
+                  }
+                ]
+              },
+              "on_false": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:condition",
+              "property": "masterforge:tool_modifier",
+              "modifier": "fiery",
+              "on_true": {
+                "type": "minecraft:composite",
+                "transformation": {
+                  "scale": [
+                    1,
+                    1,
+                    1.045
+                  ],
+                  "translation": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "left_rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "right_rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                },
+                "models": [
+                  {
+                    "type": "minecraft:model",
+                    "model": "masterforge:item/overlays/crossbow/fiery"
+                  }
+                ]
+              },
+              "on_false": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:condition",
+              "property": "masterforge:tool_modifier",
+              "modifier": "silktouch",
+              "on_true": {
+                "type": "minecraft:composite",
+                "transformation": {
+                  "scale": [
+                    1,
+                    1,
+                    1.05
+                  ],
+                  "translation": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "left_rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "right_rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                },
+                "models": [
+                  {
+                    "type": "minecraft:model",
+                    "model": "masterforge:item/overlays/crossbow/silktouch"
+                  }
+                ]
+              },
+              "on_false": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:condition",
+              "property": "masterforge:tool_modifier",
+              "modifier": "necrotic",
+              "on_true": {
+                "type": "minecraft:composite",
+                "transformation": {
+                  "scale": [
+                    1,
+                    1,
+                    1.055
+                  ],
+                  "translation": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "left_rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "right_rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                },
+                "models": [
+                  {
+                    "type": "minecraft:model",
+                    "model": "masterforge:item/overlays/crossbow/necrotic"
+                  }
+                ]
+              },
+              "on_false": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:condition",
+              "property": "masterforge:tool_modifier",
+              "modifier": "glowing",
+              "on_true": {
+                "type": "minecraft:composite",
+                "transformation": {
+                  "scale": [
+                    1,
+                    1,
+                    1.06
+                  ],
+                  "translation": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "left_rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "right_rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                },
+                "models": [
+                  {
+                    "type": "minecraft:model",
+                    "model": "masterforge:item/overlays/crossbow/glowing"
+                  }
+                ]
+              },
+              "on_false": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:condition",
+              "property": "masterforge:tool_modifier",
+              "modifier": "mending_moss",
+              "on_true": {
+                "type": "minecraft:composite",
+                "transformation": {
+                  "scale": [
+                    1,
+                    1,
+                    1.065
+                  ],
+                  "translation": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "left_rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "right_rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                },
+                "models": [
+                  {
+                    "type": "minecraft:model",
+                    "model": "masterforge:item/overlays/crossbow/mending_moss"
+                  }
+                ]
+              },
+              "on_false": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:condition",
+              "property": "masterforge:tool_modifier",
+              "modifier": "soulbound",
+              "on_true": {
+                "type": "minecraft:composite",
+                "transformation": {
+                  "scale": [
+                    1,
+                    1,
+                    1.07
+                  ],
+                  "translation": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "left_rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "right_rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                },
+                "models": [
+                  {
+                    "type": "minecraft:model",
+                    "model": "masterforge:item/overlays/crossbow/soulbound"
+                  }
+                ]
+              },
+              "on_false": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:condition",
+              "property": "masterforge:tool_modifier",
+              "modifier": "smite",
+              "on_true": {
+                "type": "minecraft:composite",
+                "transformation": {
+                  "scale": [
+                    1,
+                    1,
+                    1.08
+                  ],
+                  "translation": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "left_rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "right_rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                },
+                "models": [
+                  {
+                    "type": "minecraft:model",
+                    "model": "masterforge:item/overlays/crossbow/smite"
+                  }
+                ]
+              },
+              "on_false": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:condition",
+              "property": "masterforge:tool_modifier",
+              "modifier": "bane_of_arthopods",
+              "on_true": {
+                "type": "minecraft:composite",
+                "transformation": {
+                  "scale": [
+                    1,
+                    1,
+                    1.085
+                  ],
+                  "translation": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "left_rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "right_rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                },
+                "models": [
+                  {
+                    "type": "minecraft:model",
+                    "model": "masterforge:item/overlays/crossbow/bane_of_arthopods"
+                  }
+                ]
+              },
+              "on_false": {
+                "type": "minecraft:empty"
+              }
+            },
+            {
+              "type": "minecraft:condition",
+              "property": "masterforge:tool_modifier",
+              "modifier": "beheading",
+              "on_true": {
+                "type": "minecraft:composite",
+                "transformation": {
+                  "scale": [
+                    1,
+                    1,
+                    1.09
+                  ],
+                  "translation": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "left_rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "right_rotation": [
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                },
+                "models": [
+                  {
+                    "type": "minecraft:model",
+                    "model": "masterforge:item/overlays/crossbow/beheading"
+                  }
+                ]
+              },
+              "on_false": {
+                "type": "minecraft:empty"
+              }
+            }
+          ]
+        },
+        "entries": [
+          {
+            "threshold": 0.01,
+            "model": {
+              "type": "minecraft:composite",
+              "models": [
+                {
+                  "type": "minecraft:model",
+                  "model": "masterforge:item/crossbow_draw_0",
+                  "tints": [
+                    {
+                      "type": "masterforge:tool_material",
+                      "layer": 0
+                    },
+                    {
+                      "type": "masterforge:tool_material",
+                      "layer": 2
+                    },
+                    {
+                      "type": "masterforge:tool_material",
+                      "layer": 1
+                    },
+                    {
+                      "type": "masterforge:tool_material",
+                      "layer": 3
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "haste",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.015
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_0/haste"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "sharpness",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.02
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_0/sharpness"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "reinforced",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.025
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_0/reinforced"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "diamond",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.035
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_0/diamond"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "emerald",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.04
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_0/emerald"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "fiery",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.045
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_0/fiery"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "silktouch",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.05
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_0/silktouch"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "necrotic",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.055
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_0/necrotic"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "glowing",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.06
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_0/glowing"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "mending_moss",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.065
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_0/mending_moss"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "soulbound",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.07
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_0/soulbound"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "smite",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.08
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_0/smite"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "bane_of_arthopods",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.085
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_0/bane_of_arthopods"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "beheading",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.09
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_0/beheading"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "threshold": 0.65,
+            "model": {
+              "type": "minecraft:composite",
+              "models": [
+                {
+                  "type": "minecraft:model",
+                  "model": "masterforge:item/crossbow_draw_1",
+                  "tints": [
+                    {
+                      "type": "masterforge:tool_material",
+                      "layer": 0
+                    },
+                    {
+                      "type": "masterforge:tool_material",
+                      "layer": 2
+                    },
+                    {
+                      "type": "masterforge:tool_material",
+                      "layer": 1
+                    },
+                    {
+                      "type": "masterforge:tool_material",
+                      "layer": 3
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "haste",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.015
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_1/haste"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "sharpness",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.02
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_1/sharpness"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "reinforced",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.025
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_1/reinforced"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "diamond",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.035
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_1/diamond"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "emerald",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.04
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_1/emerald"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "fiery",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.045
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_1/fiery"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "silktouch",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.05
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_1/silktouch"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "necrotic",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.055
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_1/necrotic"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "glowing",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.06
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_1/glowing"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "mending_moss",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.065
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_1/mending_moss"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "soulbound",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.07
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_1/soulbound"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "smite",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.08
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_1/smite"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "bane_of_arthopods",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.085
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_1/bane_of_arthopods"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "beheading",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.09
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_1/beheading"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "threshold": 0.9,
+            "model": {
+              "type": "minecraft:composite",
+              "models": [
+                {
+                  "type": "minecraft:model",
+                  "model": "masterforge:item/crossbow_draw_2",
+                  "tints": [
+                    {
+                      "type": "masterforge:tool_material",
+                      "layer": 0
+                    },
+                    {
+                      "type": "masterforge:tool_material",
+                      "layer": 2
+                    },
+                    {
+                      "type": "masterforge:tool_material",
+                      "layer": 1
+                    },
+                    {
+                      "type": "masterforge:tool_material",
+                      "layer": 3
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "haste",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.015
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_2/haste"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "sharpness",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.02
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_2/sharpness"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "reinforced",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.025
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_2/reinforced"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "diamond",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.035
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_2/diamond"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "emerald",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.04
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_2/emerald"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "fiery",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.045
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_2/fiery"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "silktouch",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.05
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_2/silktouch"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "necrotic",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.055
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_2/necrotic"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "glowing",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.06
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_2/glowing"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "mending_moss",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.065
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_2/mending_moss"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "soulbound",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.07
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_2/soulbound"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "smite",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.08
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_2/smite"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "bane_of_arthopods",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.085
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_2/bane_of_arthopods"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "property": "masterforge:tool_modifier",
+                  "modifier": "beheading",
+                  "on_true": {
+                    "type": "minecraft:composite",
+                    "transformation": {
+                      "scale": [
+                        1,
+                        1,
+                        1.09
+                      ],
+                      "translation": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "left_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "right_rotation": [
+                        0,
+                        0,
+                        0,
+                        1
+                      ]
+                    },
+                    "models": [
+                      {
+                        "type": "minecraft:model",
+                        "model": "masterforge:item/overlays/crossbow_draw_2/beheading"
+                      }
+                    ]
+                  },
+                  "on_false": {
+                    "type": "minecraft:empty"
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

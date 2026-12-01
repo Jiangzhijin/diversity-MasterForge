@@ -1,9 +1,0 @@
-{
-  "type": "tinkers2:melting",
-  "ingredient": "tinkers2:manyullyn_ingot",
-  "result": {
-    "id": "tinkers2:molten_manyullyn",
-    "amount": 144
-  },
-  "temperature": 650
-}

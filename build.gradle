@@ -3,8 +3,8 @@ plugins {
     id 'net.neoforged.moddev' version '2.0.148'
 }
 version = '0.36.7'
-group = 'community.tinkers2'
-base { archivesName = 'diversity-toolforge' }
+group = 'community.masterforge'
+base { archivesName = mod_name }
 java.toolchain.languageVersion = JavaLanguageVersion.of(25)
 neoForge {
     version = '26.3.0.103'
@@ -15,12 +15,12 @@ neoForge {
         }
         server {
             server()
-            gameDirectory.set(project.file(providers.systemProperty('tinkers2.smoke.dir').getOrElse('run/26.3-server')))
+            gameDirectory.set(project.file(providers.systemProperty('masterforge.smoke.dir').getOrElse('run/26.3-server')))
             programArgument '--nogui'
         }
     }
     mods {
-        tinkers2 { sourceSet(sourceSets.main) }
+        register(mod_id) { sourceSet(sourceSets.main) }
     }
 }
 tasks.withType(JavaCompile).configureEach {
@@ -54,16 +54,16 @@ dependencies {
 }
 
 def ominiworldMaterials = tasks.register('ominiworldMaterials', Zip) {
-    from 'datapacks/ominiworld5-toolforge-materials'
-    archiveFileName = 'ominiworld5-toolforge-materials.zip'
+    from 'datapacks/ominiworld5-masterforge-materials'
+    archiveFileName = 'ominiworld5-masterforge-materials.zip'
     destinationDirectory = layout.buildDirectory.dir('distributions')
 }
 tasks.named('assemble') { dependsOn ominiworldMaterials }
 
-tasks.register('ominiworldToolForge', Jar) {
+tasks.register('ominiworldMasterForge', Jar) {
     archiveClassifier = 'ominiworld5'
     from sourceSets.main.output
-    from('datapacks/ominiworld5-toolforge-materials') { include 'data/**' }
+    from('datapacks/ominiworld5-masterforge-materials') { include 'data/**' }
 }
 
 tasks.withType(Jar).configureEach {

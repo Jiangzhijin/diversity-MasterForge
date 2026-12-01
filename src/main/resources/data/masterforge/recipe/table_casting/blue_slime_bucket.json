@@ -1,0 +1,12 @@
+{
+  "type": "masterforge:table_casting",
+  "mold": "minecraft:bucket",
+  "fluid": {
+    "ingredient": "masterforge:molten_blue_slime",
+    "amount": 1000
+  },
+  "result": {
+    "id": "masterforge:blue_slime_bucket"
+  },
+  "time": 20
+}

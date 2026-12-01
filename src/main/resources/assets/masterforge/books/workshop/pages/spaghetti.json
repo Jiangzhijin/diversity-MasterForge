@@ -1,0 +1,10 @@
+{
+  "title": "book.masterforge.spaghetti.title",
+  "text": "book.masterforge.spaghetti.body",
+  "items": [
+    "masterforge:hard_spaghetti",
+    "masterforge:wet_spaghetti",
+    "masterforge:cold_spaghetti",
+    "masterforge:moms_spaghetti"
+  ]
+}

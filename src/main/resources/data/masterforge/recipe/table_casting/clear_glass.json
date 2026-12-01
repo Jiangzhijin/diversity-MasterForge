@@ -1,0 +1,12 @@
+{
+  "type": "masterforge:table_casting",
+  "fluid": {
+    "ingredient": "masterforge:molten_glass",
+    "amount": 1000
+  },
+  "result": {
+    "id": "masterforge:clear_glass"
+  },
+  "time": 120,
+  "basin": true
+}

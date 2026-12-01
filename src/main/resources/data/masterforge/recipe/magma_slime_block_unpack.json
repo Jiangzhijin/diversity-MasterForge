@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "masterforge:magma_slime_block"
+  ],
+  "result": {
+    "id": "masterforge:magma_slimeball",
+    "count": 9
+  }
+}

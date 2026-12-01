@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "#masterforge:recycling/iron_2",
+  "result": {
+    "id": "masterforge:molten_iron",
+    "amount": 288
+  },
+  "temperature": 591
+}

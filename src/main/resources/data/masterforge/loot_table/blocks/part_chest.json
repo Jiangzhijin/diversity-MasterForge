@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "masterforge:part_chest",
+          "modifier": {
+            "source": "block_entity",
+            "include": [
+              "minecraft:container",
+              "minecraft:max_stack_size",
+              "minecraft:custom_name",
+              "minecraft:lock"
+            ],
+            "type": "minecraft:copy_components"
+          }
+        }
+      ],
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      }
+    }
+  ]
+}

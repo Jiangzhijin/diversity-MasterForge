@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "B  ",
+    "BB ",
+    "BBB"
+  ],
+  "key": {
+    "B": "masterforge:chiseled_seared_bricks"
+  },
+  "result": {
+    "id": "masterforge:chiseled_seared_brick_stairs",
+    "count": 4
+  }
+}

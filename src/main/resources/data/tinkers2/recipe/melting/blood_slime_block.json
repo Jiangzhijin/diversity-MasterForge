@@ -1,9 +1,0 @@
-{
-  "type": "tinkers2:melting",
-  "ingredient": "tinkers2:blood_slime_block",
-  "result": {
-    "id": "tinkers2:molten_blood",
-    "amount": 360
-  },
-  "temperature": 324
-}

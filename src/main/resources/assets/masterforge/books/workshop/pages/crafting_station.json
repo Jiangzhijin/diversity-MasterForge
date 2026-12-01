@@ -1,0 +1,8 @@
+{
+  "title": "book.masterforge.crafting_station.title",
+  "text": "book.masterforge.crafting_station.body",
+  "items": [
+    "masterforge:crafting_station",
+    "minecraft:chest"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "masterforge:block/fancy_brownstone_bricks_slab"
+    },
+    "type=double": {
+      "model": "masterforge:block/fancy_brownstone_bricks"
+    },
+    "type=top": {
+      "model": "masterforge:block/fancy_brownstone_bricks_slab_top"
+    }
+  }
+}

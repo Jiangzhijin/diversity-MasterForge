@@ -1,0 +1,13 @@
+{
+  "type": "masterforge:table_casting",
+  "fluid": {
+    "ingredient": "masterforge:molten_obsidian",
+    "amount": 144
+  },
+  "result": {
+    "id": "masterforge:obsidian_cross_guard"
+  },
+  "time": 87,
+  "mold": "masterforge:cross_guard_cast",
+  "consume_mold": false
+}

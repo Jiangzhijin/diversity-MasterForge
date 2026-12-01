@@ -1,0 +1,13 @@
+{
+  "type": "masterforge:table_casting",
+  "fluid": {
+    "ingredient": "masterforge:molten_seared_stone",
+    "amount": 576
+  },
+  "result": {
+    "id": "masterforge:seared_furnace_controller"
+  },
+  "time": 204,
+  "mold": "minecraft:furnace",
+  "basin": true
+}

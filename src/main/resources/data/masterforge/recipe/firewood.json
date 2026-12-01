@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:blaze_powder",
+    "masterforge:lavawood",
+    "minecraft:blaze_powder"
+  ],
+  "result": {
+    "id": "masterforge:firewood"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/builtin/end_rod",
+        "dyeable": {
+          "color_when_undyed": 15659228
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/builtin/end_rod_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/builtin/end_rod",
+        "dyeable": {
+          "color_when_undyed": 15659228
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/builtin/end_rod_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/builtin/end_rod",
+        "dyeable": {
+          "color_when_undyed": 15659228
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/builtin/end_rod_hardware"
+      }
+    ]
+  }
+}

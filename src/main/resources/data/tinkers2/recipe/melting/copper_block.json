@@ -1,9 +1,0 @@
-{
-  "type": "tinkers2:melting",
-  "ingredient": "minecraft:copper_block",
-  "result": {
-    "id": "tinkers2:molten_copper",
-    "amount": 1296
-  },
-  "temperature": 542
-}

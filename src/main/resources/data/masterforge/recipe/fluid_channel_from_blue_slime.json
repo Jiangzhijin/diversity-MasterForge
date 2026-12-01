@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "blocks",
+  "group": "masterforge:slime_channel",
+  "ingredient": "masterforge:congealed_blue_slime",
+  "result": {
+    "id": "masterforge:slime_channel_blue",
+    "count": 3
+  },
+  "experience": 0.15,
+  "cookingtime": 200
+}

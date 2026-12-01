@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "tinkers2:item/overlays/shuriken/mod_glowing"
-  }
-}

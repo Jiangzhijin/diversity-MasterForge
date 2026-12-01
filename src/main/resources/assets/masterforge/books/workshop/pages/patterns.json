@@ -1,0 +1,10 @@
+{
+  "title": "book.masterforge.workshop.patterns.title",
+  "text": "book.masterforge.workshop.patterns.body",
+  "items": [
+    "masterforge:blank_pattern",
+    "masterforge:stencil_table",
+    "masterforge:pattern_chest",
+    "masterforge:part_builder"
+  ]
+}

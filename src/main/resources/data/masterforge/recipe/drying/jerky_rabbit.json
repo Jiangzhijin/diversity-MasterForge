@@ -1,0 +1,8 @@
+{
+  "type": "masterforge:drying",
+  "ingredient": "minecraft:rabbit",
+  "result": {
+    "id": "masterforge:jerky_rabbit"
+  },
+  "time": 6000
+}

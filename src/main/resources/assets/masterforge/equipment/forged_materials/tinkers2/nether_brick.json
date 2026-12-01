@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/nether_brick",
+        "dyeable": {
+          "color_when_undyed": 5844801
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/nether_brick_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/nether_brick",
+        "dyeable": {
+          "color_when_undyed": 5844801
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/nether_brick_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/nether_brick",
+        "dyeable": {
+          "color_when_undyed": 5844801
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/nether_brick_hardware"
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "masterforge:brownstone",
+  "ingredients": [
+    "masterforge:brownstone_bricks"
+  ],
+  "result": {
+    "id": "masterforge:fancy_brownstone_bricks"
+  }
+}

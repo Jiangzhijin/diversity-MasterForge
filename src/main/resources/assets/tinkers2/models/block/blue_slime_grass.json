@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:block/cross",
-  "textures": {
-    "cross": "tinkers2:block/blue_slime_grass"
-  },
-  "render_type": "minecraft:cutout"
-}

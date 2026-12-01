@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "blocks",
+  "group": "masterforge:slime_channel",
+  "ingredient": "masterforge:congealed_purple_slime",
+  "result": {
+    "id": "masterforge:slime_channel_purple",
+    "count": 3
+  },
+  "experience": 0.15,
+  "cookingtime": 200
+}

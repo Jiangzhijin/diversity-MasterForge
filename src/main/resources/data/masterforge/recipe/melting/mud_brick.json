@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "masterforge:mud_brick",
+  "result": {
+    "id": "masterforge:molten_mud",
+    "amount": 144
+  },
+  "temperature": 400
+}

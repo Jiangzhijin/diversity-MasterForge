@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "masterforge:block/casting_basin"
+    },
+    "facing=east": {
+      "model": "masterforge:block/casting_basin",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "masterforge:block/casting_basin",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "masterforge:block/casting_basin",
+      "y": 270
+    }
+  }
+}

@@ -18,7 +18,7 @@ for library in manifest['libraries']:
     directory = gradle / 'caches/modules-2/files-2.1' / group / name / version
     libraries.extend(directory.rglob(Path(artifact['path']).name))
 javac = next((gradle / 'jdks').glob('eclipse_adoptium-25-*/**/bin/javac'))
-with tempfile.TemporaryDirectory(prefix='tinkers2-check-') as output:
+with tempfile.TemporaryDirectory(prefix='masterforge-check-') as output:
     classpath = os.pathsep.join(map(str, [output, project / 'build/classes/java/main', artifacts / 'minecraft_26.3_client.jar', *libraries]))
     for command in [
         [javac, '-cp', classpath, '-d', output, project / 'tests/MaterialCheck.java', project / 'tests/RecipeCodecCheck.java'],

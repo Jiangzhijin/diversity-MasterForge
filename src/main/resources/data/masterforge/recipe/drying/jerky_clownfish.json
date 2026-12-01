@@ -1,0 +1,8 @@
+{
+  "type": "masterforge:drying",
+  "ingredient": "minecraft:tropical_fish",
+  "result": {
+    "id": "masterforge:jerky_clownfish"
+  },
+  "time": 6000
+}

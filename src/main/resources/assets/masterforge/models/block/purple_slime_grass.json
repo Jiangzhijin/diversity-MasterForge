@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "masterforge:block/purple_slime_grass"
+  },
+  "render_type": "minecraft:cutout"
+}

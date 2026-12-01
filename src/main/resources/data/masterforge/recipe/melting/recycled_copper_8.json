@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "#masterforge:recycling/copper_8",
+  "result": {
+    "id": "masterforge:molten_copper",
+    "amount": 1152
+  },
+  "temperature": 533
+}

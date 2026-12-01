@@ -1,9 +1,0 @@
-{
-  "type": "tinkers2:melting",
-  "ingredient": "tinkers2:seared_bricks",
-  "result": {
-    "id": "tinkers2:molten_seared_stone",
-    "amount": 288
-  },
-  "temperature": 611
-}

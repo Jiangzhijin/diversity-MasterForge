@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "masterforge:block/seared_gauge"
+    },
+    "facing=east": {
+      "model": "masterforge:block/seared_gauge",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "masterforge:block/seared_gauge",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "masterforge:block/seared_gauge",
+      "y": 270
+    }
+  }
+}

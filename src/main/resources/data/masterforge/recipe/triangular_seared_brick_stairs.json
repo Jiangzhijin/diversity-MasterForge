@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "B  ",
+    "BB ",
+    "BBB"
+  ],
+  "key": {
+    "B": "masterforge:triangular_seared_bricks"
+  },
+  "result": {
+    "id": "masterforge:triangular_seared_brick_stairs",
+    "count": 4
+  }
+}

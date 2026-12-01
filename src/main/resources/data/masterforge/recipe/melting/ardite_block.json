@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "masterforge:ardite_block",
+  "result": {
+    "id": "masterforge:molten_ardite",
+    "amount": 1296
+  },
+  "temperature": 860
+}

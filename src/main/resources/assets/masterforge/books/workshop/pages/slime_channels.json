@@ -1,0 +1,9 @@
+{
+  "title": "book.masterforge.slime_channels.title",
+  "text": "book.masterforge.slime_channels.body",
+  "items": [
+    "masterforge:slime_channel_green",
+    "masterforge:slime_channel_blue",
+    "masterforge:slime_channel_magma"
+  ]
+}

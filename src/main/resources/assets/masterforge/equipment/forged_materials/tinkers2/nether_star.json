@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/nether_star",
+        "dyeable": {
+          "color_when_undyed": 15068371
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/nether_star_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/nether_star",
+        "dyeable": {
+          "color_when_undyed": 15068371
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/nether_star_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/nether_star",
+        "dyeable": {
+          "color_when_undyed": 15068371
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/nether_star_hardware"
+      }
+    ]
+  }
+}

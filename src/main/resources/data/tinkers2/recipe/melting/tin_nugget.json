@@ -1,9 +1,0 @@
-{
-  "type": "tinkers2:melting",
-  "ingredient": "tinkers2:tin_nugget",
-  "result": {
-    "id": "tinkers2:molten_tin",
-    "amount": 16
-  },
-  "temperature": 312
-}

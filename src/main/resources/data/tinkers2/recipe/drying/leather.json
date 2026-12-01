@@ -1,8 +1,0 @@
-{
-  "type": "tinkers2:drying",
-  "ingredient": "#tinkers2:cooked_meats",
-  "result": {
-    "id": "minecraft:leather"
-  },
-  "time": 10200
-}

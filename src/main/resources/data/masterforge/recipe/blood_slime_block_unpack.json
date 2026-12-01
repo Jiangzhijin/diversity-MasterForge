@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "masterforge:blood_slime_block"
+  ],
+  "result": {
+    "id": "masterforge:blood_slimeball",
+    "count": 9
+  }
+}

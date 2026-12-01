@@ -1,8 +1,8 @@
 gradle.beforeProject { p ->
     p.afterEvaluate {
         p.neoForge.runs.named('server').configure {
-            systemProperty('tinkers2.soak.rounds', System.getProperty('tinkers2.soak.rounds', '0'))
-            systemProperty('tinkers2.beta.check', System.getProperty('tinkers2.beta.check', 'false'))
+            systemProperty('masterforge.soak.rounds', System.getProperty('masterforge.soak.rounds', '0'))
+            systemProperty('masterforge.beta.check', System.getProperty('masterforge.beta.check', 'false'))
         }
     }
     p.pluginManager.withPlugin('net.neoforged.moddev') {

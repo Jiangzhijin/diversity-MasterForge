@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/popped_chorus_fruit",
+        "dyeable": {
+          "color_when_undyed": 11042733
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/popped_chorus_fruit_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/popped_chorus_fruit",
+        "dyeable": {
+          "color_when_undyed": 11042733
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/popped_chorus_fruit_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/popped_chorus_fruit",
+        "dyeable": {
+          "color_when_undyed": 11042733
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/popped_chorus_fruit_hardware"
+      }
+    ]
+  }
+}

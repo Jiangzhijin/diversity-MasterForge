@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "masterforge:knightslime_nugget",
+  "result": {
+    "id": "masterforge:molten_knightslime",
+    "amount": 16
+  },
+  "temperature": 355
+}

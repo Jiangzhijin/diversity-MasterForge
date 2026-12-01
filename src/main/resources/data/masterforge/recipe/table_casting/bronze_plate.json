@@ -1,0 +1,13 @@
+{
+  "type": "masterforge:table_casting",
+  "mold": "masterforge:plate_cast",
+  "fluid": {
+    "ingredient": "masterforge:molten_bronze",
+    "amount": 144
+  },
+  "result": {
+    "id": "masterforge:bronze_plate"
+  },
+  "time": 39,
+  "consume_mold": false
+}

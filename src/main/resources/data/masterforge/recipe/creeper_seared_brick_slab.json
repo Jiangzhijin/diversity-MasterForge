@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "BBB"
+  ],
+  "key": {
+    "B": "masterforge:creeper_seared_bricks"
+  },
+  "result": {
+    "id": "masterforge:creeper_seared_brick_slab",
+    "count": 6
+  }
+}

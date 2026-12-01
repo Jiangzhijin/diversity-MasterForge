@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "masterforge:copper_gear",
+  "result": {
+    "id": "masterforge:molten_copper",
+    "amount": 576
+  },
+  "temperature": 487
+}

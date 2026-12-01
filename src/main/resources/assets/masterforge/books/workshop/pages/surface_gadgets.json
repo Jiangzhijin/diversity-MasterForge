@@ -1,0 +1,8 @@
+{
+  "title": "book.masterforge.surface_gadgets.title",
+  "text": "book.masterforge.surface_gadgets.body",
+  "items": [
+    "masterforge:glowball",
+    "masterforge:punji_sticks"
+  ]
+}

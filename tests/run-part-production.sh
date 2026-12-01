@@ -1,7 +1,7 @@
 #!/bin/sh
 set -eu
 cd "$(dirname "$0")/.."
-scratch="$(mktemp -d "${TMPDIR:-/tmp}/tinkers2-part-production.XXXXXX")"
+scratch="$(mktemp -d "${TMPDIR:-/tmp}/masterforge-part-production.XXXXXX")"
 log="$scratch/run.log"
 printf '%s\n' 'eula=true' > "$scratch/eula.txt"
 printf '%s\n' 'server-ip=127.0.0.1' 'server-port=0' 'online-mode=false' \
@@ -10,7 +10,7 @@ printf '%s\n' 'server-ip=127.0.0.1' 'server-port=0' 'online-mode=false' \
   > "$scratch/server.properties"
 printf 'Test log: %s\n' "$log"
 ./gradlew runServer --offline --no-daemon -I tests/part-production.init.gradle \
-  -Dtinkers2.smoke.dir="$scratch" > "$log" 2>&1 || { tail -75 "$log"; exit 1; }
+  -Dmasterforge.smoke.dir="$scratch" > "$log" 2>&1 || { tail -75 "$log"; exit 1; }
 rg 'RANGED_CHECK_PASSED' "$log"
 rg 'GADGET_CHECK_PASSED' "$log"
 rg 'RACK_CHECK_PASSED' "$log"

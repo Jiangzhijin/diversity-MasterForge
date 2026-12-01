@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/ender_pearl",
+        "dyeable": {
+          "color_when_undyed": 2391408
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/ender_pearl_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/ender_pearl",
+        "dyeable": {
+          "color_when_undyed": 2391408
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/ender_pearl_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/ender_pearl",
+        "dyeable": {
+          "color_when_undyed": 2391408
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/ender_pearl_hardware"
+      }
+    ]
+  }
+}

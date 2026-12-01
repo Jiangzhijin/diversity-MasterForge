@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "masterforge:block/wall_stone_torch"
+    },
+    "facing=south": {
+      "model": "masterforge:block/wall_stone_torch",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "masterforge:block/wall_stone_torch",
+      "y": 180
+    },
+    "facing=north": {
+      "model": "masterforge:block/wall_stone_torch",
+      "y": 270
+    }
+  }
+}

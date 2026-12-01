@@ -1,0 +1,48 @@
+{
+  "title": "book.masterforge.structure.tank",
+  "text": "book.masterforge.structure.scroll",
+  "layers": [
+    {
+      "title": "book.masterforge.structure.floor",
+      "rows": [
+        "BBB",
+        "BBB",
+        "BBB"
+      ],
+      "palette": {
+        "B": "masterforge:seared_bricks",
+        "C": "masterforge:tinker_tank_controller",
+        "X": "masterforge:seared_bricks",
+        "G": "masterforge:seared_glass"
+      }
+    },
+    {
+      "title": "book.masterforge.structure.chamber",
+      "rows": [
+        "XCB",
+        "B.B",
+        "BGB"
+      ],
+      "palette": {
+        "B": "masterforge:seared_bricks",
+        "C": "masterforge:tinker_tank_controller",
+        "X": "masterforge:seared_bricks",
+        "G": "masterforge:seared_glass"
+      }
+    },
+    {
+      "title": "book.masterforge.structure.roof",
+      "rows": [
+        "BBB",
+        "BBB",
+        "BBB"
+      ],
+      "palette": {
+        "B": "masterforge:seared_bricks",
+        "C": "masterforge:tinker_tank_controller",
+        "X": "masterforge:seared_bricks",
+        "G": "masterforge:seared_glass"
+      }
+    }
+  ]
+}

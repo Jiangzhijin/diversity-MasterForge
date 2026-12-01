@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/sandstone",
+        "dyeable": {
+          "color_when_undyed": 14140300
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/sandstone_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/sandstone",
+        "dyeable": {
+          "color_when_undyed": 14140300
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/sandstone_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/sandstone",
+        "dyeable": {
+          "color_when_undyed": 14140300
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/sandstone_hardware"
+      }
+    ]
+  }
+}

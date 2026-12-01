@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "masterforge:block/firewood_slab"
+    },
+    "type=double": {
+      "model": "masterforge:block/firewood"
+    },
+    "type=top": {
+      "model": "masterforge:block/firewood_slab_top"
+    }
+  }
+}

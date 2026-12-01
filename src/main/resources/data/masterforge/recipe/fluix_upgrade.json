@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " F ",
+    "FUF",
+    " E "
+  ],
+  "key": {
+    "F": "ae2:fluix_crystal",
+    "U": "masterforge:certus_upgrade",
+    "E": "minecraft:ender_pearl"
+  },
+  "result": {
+    "id": "masterforge:fluix_upgrade"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ae2"
+    }
+  ]
+}

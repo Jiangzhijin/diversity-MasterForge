@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " A ",
+    "ABA",
+    " A "
+  ],
+  "key": {
+    "A": "masterforge:ardite_nugget",
+    "B": "minecraft:obsidian"
+  },
+  "result": {
+    "id": "masterforge:fancy_frame_ardite"
+  }
+}

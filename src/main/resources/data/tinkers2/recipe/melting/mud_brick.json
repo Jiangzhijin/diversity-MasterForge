@@ -1,9 +1,0 @@
-{
-  "type": "tinkers2:melting",
-  "ingredient": "tinkers2:mud_brick",
-  "result": {
-    "id": "tinkers2:molten_mud",
-    "amount": 144
-  },
-  "temperature": 400
-}

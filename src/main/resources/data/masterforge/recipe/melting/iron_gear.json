@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "masterforge:iron_gear",
+  "result": {
+    "id": "masterforge:molten_iron",
+    "amount": 576
+  },
+  "temperature": 663
+}

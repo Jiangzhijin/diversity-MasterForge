@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/ominiworld/powah/crystal_spirited",
+        "dyeable": {
+          "color_when_undyed": 8047990
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/ominiworld/powah/crystal_spirited_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/ominiworld/powah/crystal_spirited",
+        "dyeable": {
+          "color_when_undyed": 8047990
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/ominiworld/powah/crystal_spirited_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/ominiworld/powah/crystal_spirited",
+        "dyeable": {
+          "color_when_undyed": 8047990
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/ominiworld/powah/crystal_spirited_hardware"
+      }
+    ]
+  }
+}

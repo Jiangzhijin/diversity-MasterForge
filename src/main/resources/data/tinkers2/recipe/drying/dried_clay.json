@@ -1,8 +1,0 @@
-{
-  "type": "tinkers2:drying",
-  "ingredient": "minecraft:clay",
-  "result": {
-    "id": "tinkers2:dried_clay"
-  },
-  "time": 7200
-}

@@ -1,8 +1,0 @@
-{
-  "type": "tinkers2:drying",
-  "ingredient": "tinkers2:magma_slimeball",
-  "result": {
-    "id": "tinkers2:slimedrop_magma"
-  },
-  "time": 6000
-}

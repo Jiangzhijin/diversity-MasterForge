@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/echo_shard",
+        "dyeable": {
+          "color_when_undyed": 2324344
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/echo_shard_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/echo_shard",
+        "dyeable": {
+          "color_when_undyed": 2324344
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/echo_shard_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/echo_shard",
+        "dyeable": {
+          "color_when_undyed": 2324344
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/echo_shard_hardware"
+      }
+    ]
+  }
+}

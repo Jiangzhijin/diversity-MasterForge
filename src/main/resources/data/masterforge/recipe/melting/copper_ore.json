@@ -1,0 +1,12 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": [
+    "minecraft:copper_ore",
+    "minecraft:deepslate_copper_ore"
+  ],
+  "result": {
+    "id": "masterforge:molten_copper",
+    "amount": 288
+  },
+  "temperature": 450
+}

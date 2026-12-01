@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/builtin/firewood",
+        "dyeable": {
+          "color_when_undyed": 13390592
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/builtin/firewood_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/builtin/firewood",
+        "dyeable": {
+          "color_when_undyed": 13390592
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/builtin/firewood_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/builtin/firewood",
+        "dyeable": {
+          "color_when_undyed": 13390592
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/builtin/firewood_hardware"
+      }
+    ]
+  }
+}

@@ -1,9 +1,9 @@
 {
   "replace": false,
   "values": [
-    "tinkers2:grout",
-    "tinkers2:green_slimy_mud",
-    "tinkers2:blue_slimy_mud",
-    "tinkers2:magma_slimy_mud"
+    "masterforge:grout",
+    "masterforge:green_slimy_mud",
+    "masterforge:blue_slimy_mud",
+    "masterforge:magma_slimy_mud"
   ]
 }

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MMM",
+    "MMM",
+    "MMM"
+  ],
+  "key": {
+    "M": "masterforge:knightslime_ingot"
+  },
+  "result": {
+    "id": "masterforge:knightslime_block"
+  }
+}

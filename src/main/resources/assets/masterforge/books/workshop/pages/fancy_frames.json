@@ -1,0 +1,9 @@
+{
+  "title": "book.masterforge.fancy_frames.title",
+  "text": "book.masterforge.fancy_frames.body",
+  "items": [
+    "masterforge:fancy_frame_jewel",
+    "masterforge:fancy_frame_cobalt",
+    "masterforge:fancy_frame_clear"
+  ]
+}

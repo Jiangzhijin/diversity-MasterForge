@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/dried_kelp",
+        "dyeable": {
+          "color_when_undyed": 5466172
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/dried_kelp_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/dried_kelp",
+        "dyeable": {
+          "color_when_undyed": 5466172
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/dried_kelp_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/dried_kelp",
+        "dyeable": {
+          "color_when_undyed": 5466172
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/dried_kelp_hardware"
+      }
+    ]
+  }
+}

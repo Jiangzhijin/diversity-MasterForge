@@ -1,0 +1,31 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "masterforge:block/modifier_glow"
+    },
+    "facing=up": {
+      "model": "masterforge:block/modifier_glow",
+      "x": 180
+    },
+    "facing=north": {
+      "model": "masterforge:block/modifier_glow",
+      "x": 90,
+      "y": 0
+    },
+    "facing=east": {
+      "model": "masterforge:block/modifier_glow",
+      "x": 90,
+      "y": 90
+    },
+    "facing=south": {
+      "model": "masterforge:block/modifier_glow",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west": {
+      "model": "masterforge:block/modifier_glow",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

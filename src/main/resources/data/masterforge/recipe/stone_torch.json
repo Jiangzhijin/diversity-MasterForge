@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "C",
+    "S"
+  ],
+  "key": {
+    "C": [
+      "minecraft:coal",
+      "minecraft:charcoal"
+    ],
+    "S": "masterforge:stone_stick"
+  },
+  "result": {
+    "id": "masterforge:stone_torch",
+    "count": 4
+  }
+}

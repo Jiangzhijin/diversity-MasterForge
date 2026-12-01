@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "masterforge:blue_slime_block",
+  "result": {
+    "id": "masterforge:molten_blue_slime",
+    "amount": 2250
+  },
+  "temperature": 311
+}

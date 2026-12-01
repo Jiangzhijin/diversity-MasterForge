@@ -1,0 +1,8 @@
+{
+  "parent": "masterforge:block/tool_forge",
+  "textures": {
+    "bottom": "masterforge:block/cobalt_block",
+    "leg": "masterforge:block/cobalt_block",
+    "legBottom": "masterforge:block/cobalt_block"
+  }
+}

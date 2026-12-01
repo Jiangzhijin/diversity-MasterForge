@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "masterforge:item/forged_helmet_core",
+    "layer1": "masterforge:item/forged_helmet_plate",
+    "layer2": "masterforge:item/forged_helmet_trim",
+    "layer3": "masterforge:item/forged_helmet_fracture"
+  }
+}

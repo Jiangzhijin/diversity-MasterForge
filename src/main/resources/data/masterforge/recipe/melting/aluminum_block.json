@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "masterforge:aluminum_block",
+  "result": {
+    "id": "masterforge:molten_aluminum",
+    "amount": 1296
+  },
+  "temperature": 330
+}

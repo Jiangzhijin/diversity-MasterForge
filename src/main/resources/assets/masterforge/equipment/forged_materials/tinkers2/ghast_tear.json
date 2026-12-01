@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/ghast_tear",
+        "dyeable": {
+          "color_when_undyed": 15000028
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/ghast_tear_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/ghast_tear",
+        "dyeable": {
+          "color_when_undyed": 15000028
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/ghast_tear_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/ghast_tear",
+        "dyeable": {
+          "color_when_undyed": 15000028
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/ghast_tear_hardware"
+      }
+    ]
+  }
+}

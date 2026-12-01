@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_nether",
+  "features": [
+    "masterforge:ardite_ore",
+    "masterforge:ardite_ore_middle"
+  ],
+  "step": "underground_ores"
+}

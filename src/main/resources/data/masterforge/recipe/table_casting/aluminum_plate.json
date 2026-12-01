@@ -1,0 +1,13 @@
+{
+  "type": "masterforge:table_casting",
+  "mold": "masterforge:plate_cast",
+  "fluid": {
+    "ingredient": "masterforge:molten_aluminum",
+    "amount": 144
+  },
+  "result": {
+    "id": "masterforge:aluminum_plate"
+  },
+  "time": 26,
+  "consume_mold": false
+}

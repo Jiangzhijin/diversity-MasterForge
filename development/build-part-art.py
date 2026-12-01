@@ -2,7 +2,7 @@ from pathlib import Path
 import json, math, re, struct, zlib, hashlib
 
 project=Path(__file__).resolve().parents[1]
-root=project/"src/main/resources/assets/tinkers2"
+root=project/"src/main/resources/assets/masterforge"
 def save(path,data):
     path.write_text(json.dumps(data,indent=2)+'\n')
 def setup(color=None):
@@ -148,17 +148,17 @@ def style_for(key):
     if re.search('bamboo|leather|wood|planks|kelp|hide|membrane|stick|cloth|rod|resin|vine|leaf|feather|string|paper|reed',key):return 'fiber'
     return 'stone'
 materials={}
-for root_data in (project/'src/main/resources/data',project/'datapacks/ominiworld5-toolforge-materials/data'):
-    for file in sorted(root_data.glob('*/tinkers2/tool_material/**/*.json')):
+for root_data in (project/'src/main/resources/data',project/'datapacks/ominiworld5-masterforge-materials/data'):
+    for file in sorted(root_data.glob('*/masterforge/tool_material/**/*.json')):
         ns,_,_,*path=file.relative_to(root_data).parts
         key=ns+':'+Path(*path).with_suffix('').as_posix()
         materials[key]=json.loads(file.read_text())['color']
 assert len(materials)==85
 
 def flat(model):
-    return {'type':'minecraft:model','model':'tinkers2:item/'+model}
+    return {'type':'minecraft:model','model':'masterforge:item/'+model}
 def generated(model):
-    return {'parent':'minecraft:item/generated','textures':{'layer0':'tinkers2:item/'+model}}
+    return {'parent':'minecraft:item/generated','textures':{'layer0':'masterforge:item/'+model}}
 def write_asset(folder,name,data):
     dest=root/folder/(name+'.json');dest.parent.mkdir(parents=True,exist_ok=True);save(dest,data)
 for kind in sorted(parts):
@@ -174,7 +174,7 @@ for kind in sorted(parts):
     fallback_path.write_bytes(paint(kind,0xbababa,'stone',0))
     write_asset('models/item',neutral,generated(neutral))
     backup=flat(neutral)
-    backup['tints']=[{'type':'tinkers2:tool_material','layer':2}]
+    backup['tints']=[{'type':'masterforge:tool_material','layer':2}]
     if kind in unsupported:
         write_asset('items',target,{'model':backup})
         continue
@@ -187,10 +187,10 @@ for kind in sorted(parts):
         dest.write_bytes(paint(kind,color,style_for(key),signature))
         write_asset('models/item',skin,generated(skin))
         cases.append({'when':key,'model':flat(skin)})
-    write_asset('items',target,{'model':{'type':'minecraft:select','property':'tinkers2:part_skin','cases':cases,'fallback':backup}})
+    write_asset('items',target,{'model':{'type':'minecraft:select','property':'masterforge:part_skin','cases':cases,'fallback':backup}})
 print(f'{len(materials)} materials × {len(parts-unsupported)} supported component kinds')
 
-material_source=(project/'src/main/java/community/tinkers2/tool/Material.java').read_text()
+material_source=(project/'src/main/java/community/masterforge/tool/Material.java').read_text()
 builtin = dict(re.findall(r'new Material\("([^"]+)"[^\n]+?0x([0-9A-Fa-f]{6}),', material_source))
 assert len(builtin) == 36
 builtin_sprites = 0
@@ -199,7 +199,7 @@ for name,color in builtin.items():
         filename=f'{name}_{kind}'
         if not (root/'items'/(filename+'.json')).is_file():
             continue
-        skin='material_parts/tinkers2/builtin/'+filename
+        skin='material_parts/masterforge/builtin/'+filename
         dest=root/'textures/item'/(skin+'.png')
         dest.parent.mkdir(parents=True,exist_ok=True)
         signature=hashlib.sha256(name.encode()).digest()[0]
@@ -208,9 +208,9 @@ for name,color in builtin.items():
             (root/'textures/item'/(shaft+'.png')).write_bytes(paint(kind,0xc0c0c0,'fiber',0,'shaft'))
             dest.write_bytes(paint(kind,int(color,16),style_for(name),signature,'tip'))
             write_asset('models/item',filename,{'parent':'minecraft:item/generated','textures':{
-                'layer0':'tinkers2:item/'+shaft,'layer1':'tinkers2:item/'+skin}})
+                'layer0':'masterforge:item/'+shaft,'layer1':'masterforge:item/'+skin}})
             model=flat(filename)
-            model['tints']=[{'type':'tinkers2:tool_material','layer':0},{'type':'minecraft:constant','value':0xffffff}]
+            model['tints']=[{'type':'masterforge:tool_material','layer':0},{'type':'minecraft:constant','value':0xffffff}]
         else:
             dest.write_bytes(paint(kind,int(color,16),style_for(name),signature))
             write_asset('models/item',filename,generated(skin))

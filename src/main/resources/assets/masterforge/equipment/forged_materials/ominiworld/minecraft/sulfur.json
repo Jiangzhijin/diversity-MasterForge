@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/ominiworld/minecraft/sulfur",
+        "dyeable": {
+          "color_when_undyed": 14736676
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/ominiworld/minecraft/sulfur_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/ominiworld/minecraft/sulfur",
+        "dyeable": {
+          "color_when_undyed": 14736676
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/ominiworld/minecraft/sulfur_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/ominiworld/minecraft/sulfur",
+        "dyeable": {
+          "color_when_undyed": 14736676
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/ominiworld/minecraft/sulfur_hardware"
+      }
+    ]
+  }
+}

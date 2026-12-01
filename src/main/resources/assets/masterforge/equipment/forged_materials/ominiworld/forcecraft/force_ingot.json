@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/ominiworld/forcecraft/force_ingot",
+        "dyeable": {
+          "color_when_undyed": 16043609
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/ominiworld/forcecraft/force_ingot_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/ominiworld/forcecraft/force_ingot",
+        "dyeable": {
+          "color_when_undyed": 16043609
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/ominiworld/forcecraft/force_ingot_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/ominiworld/forcecraft/force_ingot",
+        "dyeable": {
+          "color_when_undyed": 16043609
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/ominiworld/forcecraft/force_ingot_hardware"
+      }
+    ]
+  }
+}

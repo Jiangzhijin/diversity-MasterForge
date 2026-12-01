@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/crying_obsidian",
+        "dyeable": {
+          "color_when_undyed": 5514307
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/crying_obsidian_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/crying_obsidian",
+        "dyeable": {
+          "color_when_undyed": 5514307
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/crying_obsidian_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/crying_obsidian",
+        "dyeable": {
+          "color_when_undyed": 5514307
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/crying_obsidian_hardware"
+      }
+    ]
+  }
+}

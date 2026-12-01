@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "masterforge:obsidian_large_plate",
+  "result": {
+    "id": "masterforge:molten_obsidian",
+    "amount": 1152
+  },
+  "temperature": 974
+}

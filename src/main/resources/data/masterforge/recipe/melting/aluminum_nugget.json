@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "masterforge:aluminum_nugget",
+  "result": {
+    "id": "masterforge:molten_aluminum",
+    "amount": 16
+  },
+  "temperature": 307
+}

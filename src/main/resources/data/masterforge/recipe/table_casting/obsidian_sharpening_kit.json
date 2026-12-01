@@ -1,0 +1,13 @@
+{
+  "type": "masterforge:table_casting",
+  "fluid": {
+    "ingredient": "masterforge:molten_obsidian",
+    "amount": 288
+  },
+  "result": {
+    "id": "masterforge:obsidian_sharpening_kit"
+  },
+  "time": 150,
+  "mold": "masterforge:sharpening_kit_cast",
+  "consume_mold": false
+}

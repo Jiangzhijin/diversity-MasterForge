@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "masterforge:obsidian_shard",
+  "result": {
+    "id": "masterforge:molten_obsidian",
+    "amount": 72
+  },
+  "temperature": 581
+}

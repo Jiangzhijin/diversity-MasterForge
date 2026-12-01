@@ -1,0 +1,12 @@
+{
+  "type": "masterforge:table_casting",
+  "fluid": {
+    "ingredient": "masterforge:molten_gold",
+    "amount": 288
+  },
+  "result": {
+    "id": "masterforge:gem_cast"
+  },
+  "time": 65,
+  "mold": "minecraft:emerald"
+}

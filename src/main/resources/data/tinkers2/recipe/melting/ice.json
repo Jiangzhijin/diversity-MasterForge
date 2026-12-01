@@ -1,9 +1,0 @@
-{
-  "type": "tinkers2:melting",
-  "ingredient": "minecraft:ice",
-  "result": {
-    "id": "minecraft:water",
-    "amount": 1000
-  },
-  "temperature": 305
-}

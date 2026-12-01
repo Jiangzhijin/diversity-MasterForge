@@ -1,9 +1,0 @@
-{
-  "type": "tinkers2:melting",
-  "ingredient": "tinkers2:aluminum_ingot",
-  "result": {
-    "id": "tinkers2:molten_aluminum",
-    "amount": 144
-  },
-  "temperature": 315
-}

@@ -1,0 +1,13 @@
+{
+  "type": "masterforge:table_casting",
+  "mold": "masterforge:plate_cast",
+  "fluid": {
+    "ingredient": "masterforge:molten_cobalt",
+    "amount": 144
+  },
+  "result": {
+    "id": "masterforge:cobalt_plate"
+  },
+  "time": 82,
+  "consume_mold": false
+}

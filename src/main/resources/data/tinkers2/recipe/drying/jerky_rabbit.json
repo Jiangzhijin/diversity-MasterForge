@@ -1,8 +1,0 @@
-{
-  "type": "tinkers2:drying",
-  "ingredient": "minecraft:rabbit",
-  "result": {
-    "id": "tinkers2:jerky_rabbit"
-  },
-  "time": 6000
-}

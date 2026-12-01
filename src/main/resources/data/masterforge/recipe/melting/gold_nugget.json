@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "minecraft:gold_nugget",
+  "result": {
+    "id": "masterforge:molten_gold",
+    "amount": 16
+  },
+  "temperature": 358
+}

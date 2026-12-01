@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "masterforge:item/copper_bolt_core",
+    "tints": [
+      {
+        "type": "masterforge:tool_material",
+        "layer": 0
+      },
+      {
+        "type": "minecraft:constant",
+        "value": 16777215
+      }
+    ]
+  }
+}

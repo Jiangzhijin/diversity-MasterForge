@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/prismarine_crystals",
+        "dyeable": {
+          "color_when_undyed": 9164740
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/prismarine_crystals_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/prismarine_crystals",
+        "dyeable": {
+          "color_when_undyed": 9164740
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/prismarine_crystals_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/prismarine_crystals",
+        "dyeable": {
+          "color_when_undyed": 9164740
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/prismarine_crystals_hardware"
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "masterforge:blue_slime_block"
+  ],
+  "result": {
+    "id": "masterforge:blue_slimeball",
+    "count": 9
+  }
+}

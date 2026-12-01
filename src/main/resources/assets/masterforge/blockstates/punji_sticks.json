@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "masterforge:block/punji_sticks"
+    },
+    "facing=up": {
+      "model": "masterforge:block/punji_sticks",
+      "x": 180
+    },
+    "facing=north": {
+      "model": "masterforge:block/punji_sticks",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "masterforge:block/punji_sticks",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west": {
+      "model": "masterforge:block/punji_sticks",
+      "x": 90,
+      "y": 270
+    },
+    "facing=east": {
+      "model": "masterforge:block/punji_sticks",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

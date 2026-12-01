@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/builtin/ardite",
+        "dyeable": {
+          "color_when_undyed": 14446629
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/builtin/ardite_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/builtin/ardite",
+        "dyeable": {
+          "color_when_undyed": 14446629
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/builtin/ardite_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/builtin/ardite",
+        "dyeable": {
+          "color_when_undyed": 14446629
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/builtin/ardite_hardware"
+      }
+    ]
+  }
+}

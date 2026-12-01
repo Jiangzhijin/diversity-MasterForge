@@ -1,0 +1,12 @@
+{
+  "type": "masterforge:table_casting",
+  "mold": "minecraft:bucket",
+  "fluid": {
+    "ingredient": "masterforge:molten_blood",
+    "amount": 1000
+  },
+  "result": {
+    "id": "masterforge:molten_blood_bucket"
+  },
+  "time": 20
+}

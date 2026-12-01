@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "A  ",
+    "AA ",
+    "AAA"
+  ],
+  "key": {
+    "A": "masterforge:lavawood"
+  },
+  "result": {
+    "id": "masterforge:lavawood_stairs",
+    "count": 4
+  }
+}

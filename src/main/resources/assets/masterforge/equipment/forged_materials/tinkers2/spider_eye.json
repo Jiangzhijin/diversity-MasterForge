@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/spider_eye",
+        "dyeable": {
+          "color_when_undyed": 11352129
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/spider_eye_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/spider_eye",
+        "dyeable": {
+          "color_when_undyed": 11352129
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/spider_eye_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/spider_eye",
+        "dyeable": {
+          "color_when_undyed": 11352129
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/spider_eye_hardware"
+      }
+    ]
+  }
+}

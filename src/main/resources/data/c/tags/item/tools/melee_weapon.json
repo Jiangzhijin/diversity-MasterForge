@@ -1,11 +1,11 @@
 {
   "values": [
-    "tinkers2:broadsword",
-    "tinkers2:cleaver",
-    "tinkers2:katana",
-    "tinkers2:longsword",
-    "tinkers2:rapier",
-    "tinkers2:battle_sign",
-    "tinkers2:fry_pan"
+    "masterforge:broadsword",
+    "masterforge:cleaver",
+    "masterforge:katana",
+    "masterforge:longsword",
+    "masterforge:rapier",
+    "masterforge:battle_sign",
+    "masterforge:fry_pan"
   ]
 }

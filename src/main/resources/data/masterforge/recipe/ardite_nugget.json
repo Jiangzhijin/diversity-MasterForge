@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "masterforge:ardite_ingot"
+  ],
+  "result": {
+    "id": "masterforge:ardite_nugget",
+    "count": 9
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "masterforge:bronze_shard",
+  "result": {
+    "id": "masterforge:molten_bronze",
+    "amount": 72
+  },
+  "temperature": 370
+}

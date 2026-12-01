@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "masterforge:item/forged_chestplate_core",
+    "layer1": "masterforge:item/forged_chestplate_plate",
+    "layer2": "masterforge:item/forged_chestplate_trim",
+    "layer3": "masterforge:item/forged_chestplate_fracture"
+  }
+}

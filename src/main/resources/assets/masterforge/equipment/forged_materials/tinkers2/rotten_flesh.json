@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/rotten_flesh",
+        "dyeable": {
+          "color_when_undyed": 9132348
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/rotten_flesh_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/rotten_flesh",
+        "dyeable": {
+          "color_when_undyed": 9132348
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/rotten_flesh_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/rotten_flesh",
+        "dyeable": {
+          "color_when_undyed": 9132348
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/rotten_flesh_hardware"
+      }
+    ]
+  }
+}

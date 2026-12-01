@@ -1,0 +1,9 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:piggyback_pack"
+      }
+    ]
+  }
+}

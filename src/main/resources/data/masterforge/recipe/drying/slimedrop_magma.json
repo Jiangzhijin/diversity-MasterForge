@@ -1,0 +1,8 @@
+{
+  "type": "masterforge:drying",
+  "ingredient": "masterforge:magma_slimeball",
+  "result": {
+    "id": "masterforge:slimedrop_magma"
+  },
+  "time": 6000
+}

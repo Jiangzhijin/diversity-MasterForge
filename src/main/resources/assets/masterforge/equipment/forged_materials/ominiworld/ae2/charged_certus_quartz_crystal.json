@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/ominiworld/ae2/charged_certus_quartz_crystal",
+        "dyeable": {
+          "color_when_undyed": 10349311
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/ominiworld/ae2/charged_certus_quartz_crystal_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/ominiworld/ae2/charged_certus_quartz_crystal",
+        "dyeable": {
+          "color_when_undyed": 10349311
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/ominiworld/ae2/charged_certus_quartz_crystal_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/ominiworld/ae2/charged_certus_quartz_crystal",
+        "dyeable": {
+          "color_when_undyed": 10349311
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/ominiworld/ae2/charged_certus_quartz_crystal_hardware"
+      }
+    ]
+  }
+}

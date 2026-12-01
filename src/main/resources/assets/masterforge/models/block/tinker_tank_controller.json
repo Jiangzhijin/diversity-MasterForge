@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "masterforge:block/seared_bricks",
+    "side": "masterforge:block/seared_bricks",
+    "front": "masterforge:block/tinker_tank_controller"
+  }
+}

@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/inner_stairs",
-  "textures": {
-    "bottom": "tinkers2:block/creeper_brownstone_bricks",
-    "top": "tinkers2:block/creeper_brownstone_bricks",
-    "side": "tinkers2:block/creeper_brownstone_bricks"
-  }
-}

@@ -1,0 +1,13 @@
+{
+  "type": "masterforge:table_casting",
+  "mold": "masterforge:nugget_cast",
+  "fluid": {
+    "ingredient": "masterforge:molten_alubrass",
+    "amount": 16
+  },
+  "result": {
+    "id": "masterforge:alubrass_nugget"
+  },
+  "time": 26,
+  "consume_mold": false
+}

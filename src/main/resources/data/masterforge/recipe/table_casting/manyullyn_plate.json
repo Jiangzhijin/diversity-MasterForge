@@ -1,0 +1,13 @@
+{
+  "type": "masterforge:table_casting",
+  "mold": "masterforge:plate_cast",
+  "fluid": {
+    "ingredient": "masterforge:molten_manyullyn",
+    "amount": 144
+  },
+  "result": {
+    "id": "masterforge:manyullyn_plate"
+  },
+  "time": 87,
+  "consume_mold": false
+}

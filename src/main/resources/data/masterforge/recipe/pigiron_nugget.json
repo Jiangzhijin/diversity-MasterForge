@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "masterforge:pigiron_ingot"
+  ],
+  "result": {
+    "id": "masterforge:pigiron_nugget",
+    "count": 9
+  }
+}

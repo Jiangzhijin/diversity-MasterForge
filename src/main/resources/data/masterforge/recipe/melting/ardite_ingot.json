@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "masterforge:ardite_ingot",
+  "result": {
+    "id": "masterforge:molten_ardite",
+    "amount": 144
+  },
+  "temperature": 580
+}

@@ -1,0 +1,12 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": [
+    "minecraft:gold_ore",
+    "minecraft:deepslate_gold_ore"
+  ],
+  "result": {
+    "id": "masterforge:molten_gold",
+    "amount": 288
+  },
+  "temperature": 444
+}

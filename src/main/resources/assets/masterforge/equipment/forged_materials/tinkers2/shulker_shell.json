@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/shulker_shell",
+        "dyeable": {
+          "color_when_undyed": 9592474
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/shulker_shell_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/shulker_shell",
+        "dyeable": {
+          "color_when_undyed": 9592474
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/shulker_shell_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/shulker_shell",
+        "dyeable": {
+          "color_when_undyed": 9592474
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/shulker_shell_hardware"
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "masterforge:block/cracked_seared_bricks",
+    "top": "masterforge:block/cracked_seared_bricks",
+    "side": "masterforge:block/cracked_seared_bricks"
+  }
+}

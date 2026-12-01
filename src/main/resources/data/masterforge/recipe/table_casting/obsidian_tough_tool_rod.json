@@ -1,0 +1,13 @@
+{
+  "type": "masterforge:table_casting",
+  "fluid": {
+    "ingredient": "masterforge:molten_obsidian",
+    "amount": 432
+  },
+  "result": {
+    "id": "masterforge:obsidian_tough_tool_rod"
+  },
+  "time": 213,
+  "mold": "masterforge:tough_tool_rod_cast",
+  "consume_mold": false
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "masterforge:block/seared_tank"
+    },
+    "facing=east": {
+      "model": "masterforge:block/seared_tank",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "masterforge:block/seared_tank",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "masterforge:block/seared_tank",
+      "y": 270
+    }
+  }
+}

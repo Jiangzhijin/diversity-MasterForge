@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "masterforge:raw_aluminum",
+  "result": {
+    "id": "masterforge:molten_aluminum",
+    "amount": 144
+  },
+  "temperature": 315
+}

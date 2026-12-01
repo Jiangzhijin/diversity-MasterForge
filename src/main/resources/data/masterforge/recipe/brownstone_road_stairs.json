@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "A  ",
+    "AA ",
+    "AAA"
+  ],
+  "key": {
+    "A": "masterforge:brownstone_road"
+  },
+  "result": {
+    "id": "masterforge:brownstone_road_stairs",
+    "count": 4
+  }
+}

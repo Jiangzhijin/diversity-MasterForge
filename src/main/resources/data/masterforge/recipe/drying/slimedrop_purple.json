@@ -1,0 +1,8 @@
+{
+  "type": "masterforge:drying",
+  "ingredient": "masterforge:purple_slimeball",
+  "result": {
+    "id": "masterforge:slimedrop_purple"
+  },
+  "time": 6000
+}

@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/ominiworld/occultism/silver_ingot",
+        "dyeable": {
+          "color_when_undyed": 13357787
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/ominiworld/occultism/silver_ingot_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/ominiworld/occultism/silver_ingot",
+        "dyeable": {
+          "color_when_undyed": 13357787
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/ominiworld/occultism/silver_ingot_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/ominiworld/occultism/silver_ingot",
+        "dyeable": {
+          "color_when_undyed": 13357787
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/ominiworld/occultism/silver_ingot_hardware"
+      }
+    ]
+  }
+}

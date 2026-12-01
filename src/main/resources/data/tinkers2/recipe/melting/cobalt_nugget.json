@@ -1,9 +1,0 @@
-{
-  "type": "tinkers2:melting",
-  "ingredient": "tinkers2:cobalt_nugget",
-  "result": {
-    "id": "tinkers2:molten_cobalt",
-    "amount": 16
-  },
-  "temperature": 462
-}

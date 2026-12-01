@@ -1,0 +1,7 @@
+{
+  "parent": "masterforge:block/slime_channel_base_south_west",
+  "textures": {
+    "slime": "masterforge:block/congealed_green_slime",
+    "arrow": "minecraft:block/deepslate_tiles"
+  }
+}

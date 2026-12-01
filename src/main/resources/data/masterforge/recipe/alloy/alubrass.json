@@ -1,0 +1,17 @@
+{
+  "type": "masterforge:alloy",
+  "ingredients": [
+    {
+      "ingredient": "masterforge:molten_aluminum",
+      "amount": 3
+    },
+    {
+      "ingredient": "masterforge:molten_copper",
+      "amount": 1
+    }
+  ],
+  "result": {
+    "id": "masterforge:molten_alubrass",
+    "amount": 4
+  }
+}

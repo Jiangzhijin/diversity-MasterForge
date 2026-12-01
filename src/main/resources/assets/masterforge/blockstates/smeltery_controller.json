@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "masterforge:block/smeltery_controller"
+    },
+    "facing=east": {
+      "model": "masterforge:block/smeltery_controller",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "masterforge:block/smeltery_controller",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "masterforge:block/smeltery_controller",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "masterforge:block/creeper_brownstone_bricks_slab"
+    },
+    "type=double": {
+      "model": "masterforge:block/creeper_brownstone_bricks"
+    },
+    "type=top": {
+      "model": "masterforge:block/creeper_brownstone_bricks_slab_top"
+    }
+  }
+}

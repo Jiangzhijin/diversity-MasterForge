@@ -1,0 +1,38 @@
+{
+  "title": "book.masterforge.structure.smeltery",
+  "text": "book.masterforge.structure.scroll",
+  "layers": [
+    {
+      "title": "book.masterforge.structure.floor",
+      "rows": [
+        ".....",
+        ".BBB.",
+        ".BBB.",
+        ".BBB.",
+        "....."
+      ],
+      "palette": {
+        "B": "masterforge:seared_bricks",
+        "C": "masterforge:smeltery_controller",
+        "T": "masterforge:seared_tank",
+        "D": "masterforge:smeltery_drain"
+      }
+    },
+    {
+      "title": "book.masterforge.structure.open_wall",
+      "rows": [
+        ".CTD.",
+        "B...B",
+        "B...B",
+        "B...B",
+        ".BBB."
+      ],
+      "palette": {
+        "B": "masterforge:seared_bricks",
+        "C": "masterforge:smeltery_controller",
+        "T": "masterforge:seared_tank",
+        "D": "masterforge:smeltery_drain"
+      }
+    }
+  ]
+}

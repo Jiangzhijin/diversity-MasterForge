@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "minecraft:iron_block",
+  "result": {
+    "id": "masterforge:molten_iron",
+    "amount": 1296
+  },
+  "temperature": 769
+}

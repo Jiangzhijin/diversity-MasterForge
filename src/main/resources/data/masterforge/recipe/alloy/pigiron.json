@@ -1,0 +1,21 @@
+{
+  "type": "masterforge:alloy",
+  "ingredients": [
+    {
+      "ingredient": "masterforge:molten_iron",
+      "amount": 144
+    },
+    {
+      "ingredient": "masterforge:molten_blood",
+      "amount": 40
+    },
+    {
+      "ingredient": "masterforge:molten_clay",
+      "amount": 72
+    }
+  ],
+  "result": {
+    "id": "masterforge:molten_pigiron",
+    "amount": 144
+  }
+}

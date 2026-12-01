@@ -1,9 +1,0 @@
-{
-  "type": "tinkers2:melting",
-  "ingredient": "tinkers2:pigiron_plate",
-  "result": {
-    "id": "tinkers2:molten_pigiron",
-    "amount": 144
-  },
-  "temperature": 450
-}

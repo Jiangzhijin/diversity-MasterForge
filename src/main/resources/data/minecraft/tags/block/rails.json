@@ -1,7 +1,7 @@
 {
   "replace": false,
   "values": [
-    "tinkers2:wood_rail",
-    "tinkers2:wood_rail_trapdoor"
+    "masterforge:wood_rail",
+    "masterforge:wood_rail_trapdoor"
   ]
 }

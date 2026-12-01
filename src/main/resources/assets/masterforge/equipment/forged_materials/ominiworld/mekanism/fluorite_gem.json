@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/ominiworld/mekanism/fluorite_gem",
+        "dyeable": {
+          "color_when_undyed": 14010854
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/ominiworld/mekanism/fluorite_gem_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/ominiworld/mekanism/fluorite_gem",
+        "dyeable": {
+          "color_when_undyed": 14010854
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/ominiworld/mekanism/fluorite_gem_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/ominiworld/mekanism/fluorite_gem",
+        "dyeable": {
+          "color_when_undyed": 14010854
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/ominiworld/mekanism/fluorite_gem_hardware"
+      }
+    ]
+  }
+}

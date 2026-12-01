@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/ominiworld/mekanism/alloy_atomic",
+        "dyeable": {
+          "color_when_undyed": 7384773
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/ominiworld/mekanism/alloy_atomic_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/ominiworld/mekanism/alloy_atomic",
+        "dyeable": {
+          "color_when_undyed": 7384773
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/ominiworld/mekanism/alloy_atomic_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/ominiworld/mekanism/alloy_atomic",
+        "dyeable": {
+          "color_when_undyed": 7384773
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/ominiworld/mekanism/alloy_atomic_hardware"
+      }
+    ]
+  }
+}

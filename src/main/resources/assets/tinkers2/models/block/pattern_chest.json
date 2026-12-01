@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/orientable",
-  "textures": {
-    "front": "tinkers2:block/pattern_chest_front",
-    "side": "tinkers2:block/pattern_chest_side",
-    "top": "tinkers2:block/pattern_chest_top"
-  }
-}

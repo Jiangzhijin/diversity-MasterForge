@@ -1,9 +1,0 @@
-{
-  "type": "tinkers2:melting",
-  "ingredient": "minecraft:iron_nugget",
-  "result": {
-    "id": "tinkers2:molten_iron",
-    "amount": 16
-  },
-  "temperature": 417
-}

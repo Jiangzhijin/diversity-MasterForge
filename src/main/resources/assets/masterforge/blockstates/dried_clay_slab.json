@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "masterforge:block/dried_clay_slab"
+    },
+    "type=double": {
+      "model": "masterforge:block/dried_clay"
+    },
+    "type=top": {
+      "model": "masterforge:block/dried_clay_slab_top"
+    }
+  }
+}

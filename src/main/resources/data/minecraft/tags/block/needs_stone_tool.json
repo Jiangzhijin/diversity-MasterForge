@@ -1,11 +1,11 @@
 {
   "replace": false,
   "values": [
-    "tinkers2:tin_ore",
-    "tinkers2:tin_block",
-    "tinkers2:bronze_block",
-    "tinkers2:aluminum_ore",
-    "tinkers2:aluminum_block",
-    "tinkers2:alubrass_block"
+    "masterforge:tin_ore",
+    "masterforge:tin_block",
+    "masterforge:bronze_block",
+    "masterforge:aluminum_ore",
+    "masterforge:aluminum_block",
+    "masterforge:alubrass_block"
   ]
 }

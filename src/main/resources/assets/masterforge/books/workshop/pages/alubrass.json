@@ -1,0 +1,9 @@
+{
+  "title": "book.masterforge.alubrass.title",
+  "text": "book.masterforge.alubrass.body",
+  "items": [
+    "masterforge:aluminum_ore",
+    "masterforge:alubrass_ingot",
+    "masterforge:fancy_frame_alubrass"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "title": "book.masterforge.workshop.tank.title",
+  "text": "book.masterforge.workshop.tank.body",
+  "items": [
+    "masterforge:tinker_tank_controller",
+    "masterforge:seared_glass"
+  ]
+}

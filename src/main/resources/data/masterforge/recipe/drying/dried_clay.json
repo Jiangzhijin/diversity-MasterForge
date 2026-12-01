@@ -1,0 +1,8 @@
+{
+  "type": "masterforge:drying",
+  "ingredient": "minecraft:clay",
+  "result": {
+    "id": "masterforge:dried_clay"
+  },
+  "time": 7200
+}

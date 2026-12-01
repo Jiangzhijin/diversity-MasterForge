@@ -1,0 +1,13 @@
+{
+  "type": "masterforge:table_casting",
+  "fluid": {
+    "ingredient": "masterforge:molten_emerald",
+    "amount": 666
+  },
+  "result": {
+    "id": "minecraft:emerald"
+  },
+  "time": 314,
+  "mold": "masterforge:gem_cast",
+  "consume_mold": false
+}

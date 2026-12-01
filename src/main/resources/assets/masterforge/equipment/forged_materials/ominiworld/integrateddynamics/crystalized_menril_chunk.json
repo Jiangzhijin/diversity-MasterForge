@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/ominiworld/integrateddynamics/crystalized_menril_chunk",
+        "dyeable": {
+          "color_when_undyed": 3915729
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/ominiworld/integrateddynamics/crystalized_menril_chunk_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/ominiworld/integrateddynamics/crystalized_menril_chunk",
+        "dyeable": {
+          "color_when_undyed": 3915729
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/ominiworld/integrateddynamics/crystalized_menril_chunk_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/ominiworld/integrateddynamics/crystalized_menril_chunk",
+        "dyeable": {
+          "color_when_undyed": 3915729
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/ominiworld/integrateddynamics/crystalized_menril_chunk_hardware"
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "#masterforge:recycling/cobalt_3",
+  "result": {
+    "id": "masterforge:molten_cobalt",
+    "amount": 432
+  },
+  "temperature": 759
+}

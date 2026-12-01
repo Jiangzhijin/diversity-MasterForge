@@ -1,0 +1,8 @@
+{
+  "type": "masterforge:drying",
+  "ingredient": "minecraft:pufferfish",
+  "result": {
+    "id": "masterforge:jerky_pufferfish"
+  },
+  "time": 6000
+}

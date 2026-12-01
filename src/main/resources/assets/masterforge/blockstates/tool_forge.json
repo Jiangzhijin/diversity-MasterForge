@@ -1,0 +1,40 @@
+{
+  "variants": {
+    "base=iron": {
+      "model": "masterforge:block/tool_forge"
+    },
+    "base=gold": {
+      "model": "masterforge:block/tool_forge_gold"
+    },
+    "base=copper": {
+      "model": "masterforge:block/tool_forge_copper"
+    },
+    "base=tin": {
+      "model": "masterforge:block/tool_forge_tin"
+    },
+    "base=bronze": {
+      "model": "masterforge:block/tool_forge_bronze"
+    },
+    "base=cobalt": {
+      "model": "masterforge:block/tool_forge_cobalt"
+    },
+    "base=ardite": {
+      "model": "masterforge:block/tool_forge_ardite"
+    },
+    "base=manyullyn": {
+      "model": "masterforge:block/tool_forge_manyullyn"
+    },
+    "base=pigiron": {
+      "model": "masterforge:block/tool_forge_pigiron"
+    },
+    "base=knightslime": {
+      "model": "masterforge:block/tool_forge_knightslime"
+    },
+    "base=aluminum": {
+      "model": "masterforge:block/tool_forge_aluminum"
+    },
+    "base=alubrass": {
+      "model": "masterforge:block/tool_forge_alubrass"
+    }
+  }
+}

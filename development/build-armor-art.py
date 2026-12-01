@@ -5,7 +5,7 @@ import re
 import struct
 import zlib
 
-assets = Path(__file__).resolve().parents[1] / 'src/main/resources/assets/tinkers2'
+assets = Path(__file__).resolve().parents[1] / 'src/main/resources/assets/masterforge'
 
 def png(path, width, height, pixels):
     def chunk(kind, data):
@@ -72,7 +72,7 @@ for layer in ('humanoid', 'humanoid_baby', 'humanoid_leggings'):
         png(root/f'forged_{name}.png',64,32,pixels)
 
 layers = {layer: [
-    {'texture': f'tinkers2:forged_{name}', 'dyeable': {'color_when_undyed': color}}
+    {'texture': f'masterforge:forged_{name}', 'dyeable': {'color_when_undyed': color}}
     for name, color in (('core', 0xb8a392), ('plate', 0xc8ced8), ('trim', 0x77869e))
 ] for layer in atlases}
 (assets/'equipment/forged_armor.json').write_text(json.dumps({'layers':layers},indent=2)+'\n')
@@ -100,28 +100,28 @@ for name, regions in rows.items():
     textures = {}
     for index, (part, pixels) in enumerate(zip(('core', 'plate', 'trim'), masks)):
         png(assets/'textures/item'/f'{key}_{part}.png',16,16,pixels)
-        textures[f'layer{index}'] = f'tinkers2:item/{key}_{part}'
+        textures[f'layer{index}'] = f'masterforge:item/{key}_{part}'
     png(assets/'textures/item'/f'{key}_fracture.png',16,16,fracture)
     for broken in (False, True):
         model = key + ('_broken' if broken else '')
         model_textures = dict(textures)
         if broken:
-            model_textures['layer3'] = f'tinkers2:item/{key}_fracture'
+            model_textures['layer3'] = f'masterforge:item/{key}_fracture'
         (assets/'models/item'/f'{model}.json').write_text(json.dumps({
             'parent':'minecraft:item/generated', 'textures':model_textures},indent=2)+'\n')
     def model(path):
-        return {'type':'minecraft:model', 'model':f'tinkers2:item/{path}',
-                'tints':[{'type':'tinkers2:tool_material','layer':layer} for layer in (2,1,0)]}
+        return {'type':'minecraft:model', 'model':f'masterforge:item/{path}',
+                'tints':[{'type':'masterforge:tool_material','layer':layer} for layer in (2,1,0)]}
     (assets/'items'/f'{key}.json').write_text(json.dumps({'model':{
-        'type':'minecraft:condition','property':'tinkers2:broken_tool',
+        'type':'minecraft:condition','property':'masterforge:broken_tool',
         'on_true':model(key+'_broken'),'on_false':model(key)}},indent=2)+'\n')
 
 
 project = assets.parents[4]
-source = (project/'src/main/java/community/tinkers2/tool/Material.java').read_text()
+source = (project/'src/main/java/community/masterforge/tool/Material.java').read_text()
 materials = dict(re.findall(r'new Material\("([^"]+)"[^\n]+?0x([0-9A-Fa-f]{6}),',source))
-for folder in (project/'src/main/resources/data', project/'datapacks/ominiworld5-toolforge-materials/data'):
-    for entry in folder.glob('*/tinkers2/tool_material/**/*.json'):
+for folder in (project/'src/main/resources/data', project/'datapacks/ominiworld5-masterforge-materials/data'):
+    for entry in folder.glob('*/masterforge/tool_material/**/*.json'):
         ns,_,_,*path=entry.relative_to(folder).parts
         key=ns+':'+Path(*path).with_suffix('').as_posix()
         materials[key]=f'{json.loads(entry.read_text())["color"]:06x}'
@@ -155,13 +155,13 @@ for material,color in sorted(materials.items()):
         png(root/(rel+'.png'),64,32,painted)
         png(root/(rel+'_hardware.png'),64,32,fasteners)
         variant[layer]=[
-            {'texture':'tinkers2:'+rel,'dyeable':{'color_when_undyed':int(color,16)}},
-            {'texture':'tinkers2:'+rel+'_hardware'},
+            {'texture':'masterforge:'+rel,'dyeable':{'color_when_undyed':int(color,16)}},
+            {'texture':'masterforge:'+rel+'_hardware'},
         ]
     out=assets/'equipment'/(rel+'.json')
     out.parent.mkdir(parents=True,exist_ok=True)
     out.write_text(json.dumps({'layers':variant},indent=2)+'\n')
 
-ids=project/'src/main/resources/toolforge-armor-materials.txt'
+ids=project/'src/main/resources/masterforge-armor-materials.txt'
 ids.write_text('\n'.join(sorted(materials))+'\n')
 print(f'{len(materials)} forged equipment material variants')

@@ -1,0 +1,28 @@
+{
+  "values": [
+    "masterforge:seared_stone_slab",
+    "masterforge:seared_cobblestone_slab",
+    "masterforge:seared_paver_slab",
+    "masterforge:seared_brick_slab",
+    "masterforge:cracked_seared_brick_slab",
+    "masterforge:smooth_seared_brick_slab",
+    "masterforge:chiseled_seared_brick_slab",
+    "masterforge:seared_road_slab",
+    "masterforge:creeper_seared_brick_slab",
+    "masterforge:triangular_seared_brick_slab",
+    "masterforge:small_seared_brick_slab",
+    "masterforge:seared_tile_slab",
+    "masterforge:seared_stone_stairs",
+    "masterforge:seared_cobblestone_stairs",
+    "masterforge:seared_paver_stairs",
+    "masterforge:seared_brick_stairs",
+    "masterforge:cracked_seared_brick_stairs",
+    "masterforge:smooth_seared_brick_stairs",
+    "masterforge:chiseled_seared_brick_stairs",
+    "masterforge:seared_road_stairs",
+    "masterforge:creeper_seared_brick_stairs",
+    "masterforge:triangular_seared_brick_stairs",
+    "masterforge:small_seared_brick_stairs",
+    "masterforge:seared_tile_stairs"
+  ]
+}

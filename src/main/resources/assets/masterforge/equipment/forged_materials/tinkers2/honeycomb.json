@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/honeycomb",
+        "dyeable": {
+          "color_when_undyed": 15444542
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/honeycomb_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/honeycomb",
+        "dyeable": {
+          "color_when_undyed": 15444542
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/honeycomb_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/honeycomb",
+        "dyeable": {
+          "color_when_undyed": 15444542
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/honeycomb_hardware"
+      }
+    ]
+  }
+}

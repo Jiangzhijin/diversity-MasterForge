@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "masterforge:pigiron_block",
+  "result": {
+    "id": "masterforge:molten_pigiron",
+    "amount": 1296
+  },
+  "temperature": 600
+}

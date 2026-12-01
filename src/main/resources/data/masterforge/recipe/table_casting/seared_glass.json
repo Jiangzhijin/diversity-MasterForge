@@ -1,0 +1,13 @@
+{
+  "type": "masterforge:table_casting",
+  "fluid": {
+    "ingredient": "masterforge:molten_seared_stone",
+    "amount": 288
+  },
+  "result": {
+    "id": "masterforge:seared_glass"
+  },
+  "time": 114,
+  "mold": "#c:glass_blocks",
+  "basin": true
+}

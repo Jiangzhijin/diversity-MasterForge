@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "tinkers2:item/material_parts/tinkers2/nether_brick/pan_head"
-  }
-}

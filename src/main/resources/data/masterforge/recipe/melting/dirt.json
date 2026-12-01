@@ -1,0 +1,13 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": [
+    "minecraft:dirt",
+    "minecraft:coarse_dirt",
+    "minecraft:podzol"
+  ],
+  "result": {
+    "id": "masterforge:molten_mud",
+    "amount": 144
+  },
+  "temperature": 454
+}

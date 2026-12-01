@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "masterforge:alubrass_ingot"
+  ],
+  "result": {
+    "id": "masterforge:alubrass_nugget",
+    "count": 9
+  }
+}

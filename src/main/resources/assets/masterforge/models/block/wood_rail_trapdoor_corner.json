@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/rail_curved",
+  "textures": {
+    "rail": "masterforge:block/wood_rail_trapdoor_corner"
+  }
+}

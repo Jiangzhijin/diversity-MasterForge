@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:dirt",
+    "minecraft:rotten_flesh",
+    "minecraft:bone_meal"
+  ],
+  "result": {
+    "id": "masterforge:graveyard_soil"
+  }
+}

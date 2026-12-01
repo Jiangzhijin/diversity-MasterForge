@@ -1,0 +1,613 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "masterforge:part_skin",
+    "cases": [
+      {
+        "when": "ominiworld:ae2/certus_quartz_crystal",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/ae2/certus_quartz_crystal/cross_guard"
+        }
+      },
+      {
+        "when": "ominiworld:ae2/charged_certus_quartz_crystal",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/ae2/charged_certus_quartz_crystal/cross_guard"
+        }
+      },
+      {
+        "when": "ominiworld:ae2/fluix_crystal",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/ae2/fluix_crystal/cross_guard"
+        }
+      },
+      {
+        "when": "ominiworld:aquaculture/neptunium_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/aquaculture/neptunium_ingot/cross_guard"
+        }
+      },
+      {
+        "when": "ominiworld:energizedpower/advanced_alloy_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/energizedpower/advanced_alloy_ingot/cross_guard"
+        }
+      },
+      {
+        "when": "ominiworld:energizedpower/crystallized_alloy_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/energizedpower/crystallized_alloy_ingot/cross_guard"
+        }
+      },
+      {
+        "when": "ominiworld:energizedpower/energized_alloy_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/energizedpower/energized_alloy_ingot/cross_guard"
+        }
+      },
+      {
+        "when": "ominiworld:evilcraft/dark_gem",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/evilcraft/dark_gem/cross_guard"
+        }
+      },
+      {
+        "when": "ominiworld:evilcraft/dark_power_gem",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/evilcraft/dark_power_gem/cross_guard"
+        }
+      },
+      {
+        "when": "ominiworld:forcecraft/force_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/forcecraft/force_ingot/cross_guard"
+        }
+      },
+      {
+        "when": "ominiworld:integrateddynamics/crystalized_chorus_chunk",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/integrateddynamics/crystalized_chorus_chunk/cross_guard"
+        }
+      },
+      {
+        "when": "ominiworld:integrateddynamics/crystalized_menril_chunk",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/integrateddynamics/crystalized_menril_chunk/cross_guard"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/alloy_atomic",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/mekanism/alloy_atomic/cross_guard"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/alloy_infused",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/mekanism/alloy_infused/cross_guard"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/alloy_reinforced",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/mekanism/alloy_reinforced/cross_guard"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/fluorite_gem",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/mekanism/fluorite_gem/cross_guard"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/ingot_lead",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/mekanism/ingot_lead/cross_guard"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/ingot_osmium",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/mekanism/ingot_osmium/cross_guard"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/ingot_refined_glowstone",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/mekanism/ingot_refined_glowstone/cross_guard"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/ingot_refined_obsidian",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/mekanism/ingot_refined_obsidian/cross_guard"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/ingot_steel",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/mekanism/ingot_steel/cross_guard"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/ingot_tin",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/mekanism/ingot_tin/cross_guard"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/ingot_uranium",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/mekanism/ingot_uranium/cross_guard"
+        }
+      },
+      {
+        "when": "ominiworld:minecraft/poplar_planks",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/minecraft/poplar_planks/cross_guard"
+        }
+      },
+      {
+        "when": "ominiworld:minecraft/sulfur",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/minecraft/sulfur/cross_guard"
+        }
+      },
+      {
+        "when": "ominiworld:minecraft/sulfur_bricks",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/minecraft/sulfur_bricks/cross_guard"
+        }
+      },
+      {
+        "when": "ominiworld:occultism/iesnium_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/occultism/iesnium_ingot/cross_guard"
+        }
+      },
+      {
+        "when": "ominiworld:occultism/silver_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/occultism/silver_ingot/cross_guard"
+        }
+      },
+      {
+        "when": "ominiworld:powah/crystal_blazing",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/powah/crystal_blazing/cross_guard"
+        }
+      },
+      {
+        "when": "ominiworld:powah/crystal_niotic",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/powah/crystal_niotic/cross_guard"
+        }
+      },
+      {
+        "when": "ominiworld:powah/crystal_nitro",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/powah/crystal_nitro/cross_guard"
+        }
+      },
+      {
+        "when": "ominiworld:powah/crystal_spirited",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/powah/crystal_spirited/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:amethyst_shard",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/amethyst_shard/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:andesite",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/andesite/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:armadillo_scute",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/armadillo_scute/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:bamboo",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/bamboo/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:basalt",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/basalt/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:blackstone",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/blackstone/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:breeze_rod",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/breeze_rod/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:brick",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/brick/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:calcite",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/calcite/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:charcoal",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/charcoal/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:clay_ball",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/clay_ball/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:coal",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/coal/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:crying_obsidian",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/crying_obsidian/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:deepslate",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/deepslate/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:diamond",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/diamond/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:diorite",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/diorite/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:dried_kelp",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/dried_kelp/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:echo_shard",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/echo_shard/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:emerald",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/emerald/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:ender_pearl",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/ender_pearl/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:ghast_tear",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/ghast_tear/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:glass",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/glass/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:glowstone_dust",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/glowstone_dust/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:gold_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/gold_ingot/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:granite",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/granite/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:gunpowder",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/gunpowder/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:heart_of_the_sea",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/heart_of_the_sea/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:heavy_core",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/heavy_core/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:honeycomb",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/honeycomb/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:lapis_lazuli",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/lapis_lazuli/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:leather",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/leather/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:nautilus_shell",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/nautilus_shell/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:nether_brick",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/nether_brick/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:nether_star",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/nether_star/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:netherite_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/netherite_ingot/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:phantom_membrane",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/phantom_membrane/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:popped_chorus_fruit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/popped_chorus_fruit/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:prismarine_crystals",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/prismarine_crystals/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:purpur_block",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/purpur_block/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:quartz",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/quartz/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:rabbit_hide",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/rabbit_hide/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:red_sandstone",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/red_sandstone/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:redstone",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/redstone/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:resin_brick",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/resin_brick/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:resin_clump",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/resin_clump/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:rotten_flesh",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/rotten_flesh/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:sandstone",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/sandstone/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:shulker_shell",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/shulker_shell/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:spider_eye",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/spider_eye/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:stick",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/stick/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:terracotta",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/terracotta/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:tuff",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/tuff/cross_guard"
+        }
+      },
+      {
+        "when": "masterforge:turtle_scute",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/turtle_scute/cross_guard"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "masterforge:item/material_parts/fallback/cross_guard",
+      "tints": [
+        {
+          "type": "masterforge:tool_material",
+          "layer": 2
+        }
+      ]
+    }
+  }
+}

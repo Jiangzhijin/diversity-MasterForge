@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/coal",
+        "dyeable": {
+          "color_when_undyed": 3617850
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/coal_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/coal",
+        "dyeable": {
+          "color_when_undyed": 3617850
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/coal_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/coal",
+        "dyeable": {
+          "color_when_undyed": 3617850
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/coal_hardware"
+      }
+    ]
+  }
+}

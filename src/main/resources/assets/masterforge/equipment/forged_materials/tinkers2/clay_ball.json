@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/clay_ball",
+        "dyeable": {
+          "color_when_undyed": 10264239
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/clay_ball_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/clay_ball",
+        "dyeable": {
+          "color_when_undyed": 10264239
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/clay_ball_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/clay_ball",
+        "dyeable": {
+          "color_when_undyed": 10264239
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/clay_ball_hardware"
+      }
+    ]
+  }
+}

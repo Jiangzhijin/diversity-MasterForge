@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "masterforge:block/brownstone_road_slab"
+    },
+    "type=double": {
+      "model": "masterforge:block/brownstone_road"
+    },
+    "type=top": {
+      "model": "masterforge:block/brownstone_road_slab_top"
+    }
+  }
+}

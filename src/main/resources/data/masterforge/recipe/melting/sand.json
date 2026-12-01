@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "#minecraft:sand",
+  "result": {
+    "id": "masterforge:molten_glass",
+    "amount": 1000
+  },
+  "temperature": 599
+}

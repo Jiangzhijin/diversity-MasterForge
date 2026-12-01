@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "minecraft:rotten_flesh",
+  "result": {
+    "id": "masterforge:molten_blood",
+    "amount": 40
+  },
+  "temperature": 312
+}

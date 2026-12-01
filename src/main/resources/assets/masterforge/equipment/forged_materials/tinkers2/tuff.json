@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/tuff",
+        "dyeable": {
+          "color_when_undyed": 7763303
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/tuff_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/tuff",
+        "dyeable": {
+          "color_when_undyed": 7763303
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/tuff_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/tuff",
+        "dyeable": {
+          "color_when_undyed": 7763303
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/tuff_hardware"
+      }
+    ]
+  }
+}

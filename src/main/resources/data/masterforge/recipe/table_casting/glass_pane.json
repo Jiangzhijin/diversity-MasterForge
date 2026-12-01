@@ -1,0 +1,11 @@
+{
+  "type": "masterforge:table_casting",
+  "fluid": {
+    "ingredient": "masterforge:molten_glass",
+    "amount": 375
+  },
+  "result": {
+    "id": "minecraft:glass_pane"
+  },
+  "time": 50
+}

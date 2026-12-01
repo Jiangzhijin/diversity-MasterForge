@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "#masterforge:recycling/stone_1",
+  "result": {
+    "id": "masterforge:molten_seared_stone",
+    "amount": 72
+  },
+  "temperature": 611
+}

@@ -1,0 +1,8 @@
+{
+  "title": "book.masterforge.workshop.furnace.title",
+  "text": "book.masterforge.workshop.furnace.body",
+  "items": [
+    "masterforge:seared_furnace_controller",
+    "masterforge:seared_brick_slab"
+  ]
+}

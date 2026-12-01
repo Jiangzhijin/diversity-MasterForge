@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/builtin/flint",
+        "dyeable": {
+          "color_when_undyed": 6908265
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/builtin/flint_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/builtin/flint",
+        "dyeable": {
+          "color_when_undyed": 6908265
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/builtin/flint_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/builtin/flint",
+        "dyeable": {
+          "color_when_undyed": 6908265
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/builtin/flint_hardware"
+      }
+    ]
+  }
+}

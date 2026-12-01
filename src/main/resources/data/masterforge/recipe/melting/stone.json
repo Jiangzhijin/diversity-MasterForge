@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "minecraft:stone",
+  "result": {
+    "id": "masterforge:molten_seared_stone",
+    "amount": 72
+  },
+  "temperature": 611
+}

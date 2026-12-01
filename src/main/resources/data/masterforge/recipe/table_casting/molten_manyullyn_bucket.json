@@ -1,0 +1,12 @@
+{
+  "type": "masterforge:table_casting",
+  "mold": "minecraft:bucket",
+  "fluid": {
+    "ingredient": "masterforge:molten_manyullyn",
+    "amount": 1000
+  },
+  "result": {
+    "id": "masterforge:molten_manyullyn_bucket"
+  },
+  "time": 20
+}

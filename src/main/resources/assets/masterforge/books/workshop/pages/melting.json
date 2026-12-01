@@ -1,0 +1,8 @@
+{
+  "title": "book.masterforge.workshop.melting.title",
+  "text": "book.masterforge.workshop.melting.body",
+  "items": [
+    "masterforge:smeltery_controller",
+    "masterforge:seared_tank"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/granite",
+        "dyeable": {
+          "color_when_undyed": 11171686
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/granite_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/granite",
+        "dyeable": {
+          "color_when_undyed": 11171686
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/granite_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/granite",
+        "dyeable": {
+          "color_when_undyed": 11171686
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/granite_hardware"
+      }
+    ]
+  }
+}

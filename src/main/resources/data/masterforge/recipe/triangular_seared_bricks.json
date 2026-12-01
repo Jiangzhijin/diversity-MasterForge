@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "masterforge:chiseled_seared_bricks"
+  ],
+  "result": {
+    "id": "masterforge:triangular_seared_bricks"
+  }
+}

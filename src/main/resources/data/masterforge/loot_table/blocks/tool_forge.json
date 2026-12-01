@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "masterforge:tool_forge"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "modifier": {
+        "type": "minecraft:copy_state",
+        "block": "masterforge:tool_forge",
+        "properties": [
+          "base"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/ominiworld/minecraft/sulfur_bricks",
+        "dyeable": {
+          "color_when_undyed": 12551439
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/ominiworld/minecraft/sulfur_bricks_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/ominiworld/minecraft/sulfur_bricks",
+        "dyeable": {
+          "color_when_undyed": 12551439
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/ominiworld/minecraft/sulfur_bricks_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/ominiworld/minecraft/sulfur_bricks",
+        "dyeable": {
+          "color_when_undyed": 12551439
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/ominiworld/minecraft/sulfur_bricks_hardware"
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "masterforge:alloy",
+  "ingredients": [
+    {
+      "ingredient": "masterforge:molten_copper",
+      "amount": 3
+    },
+    {
+      "ingredient": "masterforge:molten_tin",
+      "amount": 1
+    }
+  ],
+  "result": {
+    "id": "masterforge:molten_bronze",
+    "amount": 4
+  }
+}

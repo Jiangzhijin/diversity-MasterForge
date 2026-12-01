@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/andesite",
+        "dyeable": {
+          "color_when_undyed": 9014149
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/andesite_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/andesite",
+        "dyeable": {
+          "color_when_undyed": 9014149
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/andesite_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/andesite",
+        "dyeable": {
+          "color_when_undyed": 9014149
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/andesite_hardware"
+      }
+    ]
+  }
+}

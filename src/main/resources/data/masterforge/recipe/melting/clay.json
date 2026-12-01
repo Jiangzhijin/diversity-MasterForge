@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "minecraft:clay",
+  "result": {
+    "id": "masterforge:molten_clay",
+    "amount": 576
+  },
+  "temperature": 609
+}

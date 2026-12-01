@@ -1,9 +1,0 @@
-{
-  "type": "tinkers2:melting",
-  "ingredient": "minecraft:detector_rail",
-  "result": {
-    "id": "tinkers2:molten_iron",
-    "amount": 144
-  },
-  "temperature": 534
-}

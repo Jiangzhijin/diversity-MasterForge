@@ -1,10 +1,10 @@
 {
   "replace": false,
   "values": [
-    "tinkers2:tool_station",
-    "tinkers2:stencil_table",
-    "tinkers2:part_builder",
-    "tinkers2:pattern_chest",
-    "tinkers2:part_chest"
+    "masterforge:tool_station",
+    "masterforge:stencil_table",
+    "masterforge:part_builder",
+    "masterforge:pattern_chest",
+    "masterforge:part_chest"
   ]
 }

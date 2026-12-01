@@ -1,0 +1,13 @@
+{
+  "type": "masterforge:table_casting",
+  "fluid": {
+    "ingredient": "masterforge:molten_obsidian",
+    "amount": 432
+  },
+  "result": {
+    "id": "masterforge:obsidian_bow_limb"
+  },
+  "time": 213,
+  "mold": "masterforge:bow_limb_cast",
+  "consume_mold": false
+}

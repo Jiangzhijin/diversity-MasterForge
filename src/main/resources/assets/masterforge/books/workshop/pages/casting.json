@@ -1,0 +1,8 @@
+{
+  "title": "book.masterforge.workshop.casting.title",
+  "text": "book.masterforge.workshop.casting.body",
+  "items": [
+    "masterforge:casting_table",
+    "masterforge:casting_basin"
+  ]
+}

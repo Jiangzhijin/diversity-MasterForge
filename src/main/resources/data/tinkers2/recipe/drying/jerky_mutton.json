@@ -1,8 +1,0 @@
-{
-  "type": "tinkers2:drying",
-  "ingredient": "minecraft:mutton",
-  "result": {
-    "id": "tinkers2:jerky_mutton"
-  },
-  "time": 6000
-}

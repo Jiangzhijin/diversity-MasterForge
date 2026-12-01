@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "#c:glass_panes",
+  "result": {
+    "id": "masterforge:molten_glass",
+    "amount": 375
+  },
+  "temperature": 519
+}

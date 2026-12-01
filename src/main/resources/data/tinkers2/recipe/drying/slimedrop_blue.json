@@ -1,8 +1,0 @@
-{
-  "type": "tinkers2:drying",
-  "ingredient": "tinkers2:blue_slimeball",
-  "result": {
-    "id": "tinkers2:slimedrop_blue"
-  },
-  "time": 6000
-}

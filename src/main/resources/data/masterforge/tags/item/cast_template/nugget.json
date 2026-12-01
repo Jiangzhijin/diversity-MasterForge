@@ -1,0 +1,16 @@
+{
+  "values": [
+    "minecraft:iron_nugget",
+    "minecraft:gold_nugget",
+    "minecraft:copper_nugget",
+    "masterforge:tin_nugget",
+    "masterforge:bronze_nugget",
+    "masterforge:cobalt_nugget",
+    "masterforge:ardite_nugget",
+    "masterforge:manyullyn_nugget",
+    "masterforge:pigiron_nugget",
+    "masterforge:knightslime_nugget",
+    "masterforge:aluminum_nugget",
+    "masterforge:alubrass_nugget"
+  ]
+}

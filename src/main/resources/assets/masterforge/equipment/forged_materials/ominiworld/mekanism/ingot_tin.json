@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/ominiworld/mekanism/ingot_tin",
+        "dyeable": {
+          "color_when_undyed": 12306637
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/ominiworld/mekanism/ingot_tin_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/ominiworld/mekanism/ingot_tin",
+        "dyeable": {
+          "color_when_undyed": 12306637
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/ominiworld/mekanism/ingot_tin_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/ominiworld/mekanism/ingot_tin",
+        "dyeable": {
+          "color_when_undyed": 12306637
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/ominiworld/mekanism/ingot_tin_hardware"
+      }
+    ]
+  }
+}

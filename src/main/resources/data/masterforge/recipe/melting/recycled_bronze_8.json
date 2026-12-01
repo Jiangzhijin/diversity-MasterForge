@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "#masterforge:recycling/bronze_8",
+  "result": {
+    "id": "masterforge:molten_bronze",
+    "amount": 1152
+  },
+  "temperature": 468
+}

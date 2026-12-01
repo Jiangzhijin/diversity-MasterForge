@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/builtin/endstone",
+        "dyeable": {
+          "color_when_undyed": 14735504
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/builtin/endstone_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/builtin/endstone",
+        "dyeable": {
+          "color_when_undyed": 14735504
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/builtin/endstone_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/builtin/endstone",
+        "dyeable": {
+          "color_when_undyed": 14735504
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/builtin/endstone_hardware"
+      }
+    ]
+  }
+}

@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab",
-  "textures": {
-    "bottom": "tinkers2:block/smooth_seared_bricks",
-    "top": "tinkers2:block/smooth_seared_bricks",
-    "side": "tinkers2:block/smooth_seared_bricks"
-  }
-}

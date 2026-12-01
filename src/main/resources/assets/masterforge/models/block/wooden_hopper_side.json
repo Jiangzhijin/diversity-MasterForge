@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/hopper_side",
+  "textures": {
+    "top": "masterforge:block/wooden_hopper_rim",
+    "side": "minecraft:block/spruce_planks",
+    "particle": "minecraft:block/spruce_planks",
+    "inside": "masterforge:block/wooden_hopper_rim"
+  }
+}

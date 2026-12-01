@@ -1,17 +1,17 @@
 license="MIT"
 [[mods]]
-modId="tinkers2"
+modId="masterforge"
 version="0.36.7"
-displayName="Diversity ToolForge"
-authors="Diversity ToolForge"
+displayName="MasterForge"
+authors="MasterForge"
 description="""Community reimplementation for Minecraft 26.3. Includes persistent workshops, modular melee and ranged tools, material traits, a multiblock foundry, casting automation, slime islands and an illustrated workshop guide."""
-[[dependencies.tinkers2]]
+[[dependencies.masterforge]]
 modId="neoforge"
 type="required"
 versionRange="[26.3.0.103,)"
 ordering="NONE"
 side="BOTH"
-[[dependencies.tinkers2]]
+[[dependencies.masterforge]]
 modId="minecraft"
 type="required"
 versionRange="[26.3]"

@@ -1,9 +1,0 @@
-{
-  "type": "tinkers2:melting",
-  "ingredient": "#tinkers2:recycling/iron_3",
-  "result": {
-    "id": "tinkers2:molten_iron",
-    "amount": 432
-  },
-  "temperature": 631
-}

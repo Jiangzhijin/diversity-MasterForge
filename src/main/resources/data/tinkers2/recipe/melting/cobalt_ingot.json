@@ -1,9 +1,0 @@
-{
-  "type": "tinkers2:melting",
-  "ingredient": "tinkers2:cobalt_ingot",
-  "result": {
-    "id": "tinkers2:molten_cobalt",
-    "amount": 144
-  },
-  "temperature": 625
-}

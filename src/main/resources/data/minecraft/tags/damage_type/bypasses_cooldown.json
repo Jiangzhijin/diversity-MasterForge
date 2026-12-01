@@ -1,7 +1,7 @@
 {
   "replace": false,
   "values": [
-    "tinkers2:cactus_thorns",
-    "tinkers2:fiery"
+    "masterforge:cactus_thorns",
+    "masterforge:fiery"
   ]
 }

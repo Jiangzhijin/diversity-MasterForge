@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "B  ",
+    "BB ",
+    "BBB"
+  ],
+  "key": {
+    "B": "masterforge:seared_cobblestone"
+  },
+  "result": {
+    "id": "masterforge:seared_cobblestone_stairs",
+    "count": 4
+  }
+}

@@ -1,8 +1,0 @@
-{
-  "type": "tinkers2:drying",
-  "ingredient": "#minecraft:saplings",
-  "result": {
-    "id": "minecraft:dead_bush"
-  },
-  "time": 7200
-}

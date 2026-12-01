@@ -1,0 +1,13 @@
+{
+  "type": "masterforge:table_casting",
+  "mold": "masterforge:plate_cast",
+  "fluid": {
+    "ingredient": "masterforge:molten_ardite",
+    "amount": 144
+  },
+  "result": {
+    "id": "masterforge:ardite_plate"
+  },
+  "time": 74,
+  "consume_mold": false
+}

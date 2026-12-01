@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/deepslate",
+        "dyeable": {
+          "color_when_undyed": 5592160
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/deepslate_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/deepslate",
+        "dyeable": {
+          "color_when_undyed": 5592160
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/deepslate_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/deepslate",
+        "dyeable": {
+          "color_when_undyed": 5592160
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/deepslate_hardware"
+      }
+    ]
+  }
+}

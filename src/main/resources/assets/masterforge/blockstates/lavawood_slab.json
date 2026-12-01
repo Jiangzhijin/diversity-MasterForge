@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "masterforge:block/lavawood_slab"
+    },
+    "type=double": {
+      "model": "masterforge:block/lavawood"
+    },
+    "type=top": {
+      "model": "masterforge:block/lavawood_slab_top"
+    }
+  }
+}

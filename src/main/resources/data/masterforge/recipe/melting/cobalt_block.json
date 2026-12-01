@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "masterforge:cobalt_block",
+  "result": {
+    "id": "masterforge:molten_cobalt",
+    "amount": 1296
+  },
+  "temperature": 950
+}

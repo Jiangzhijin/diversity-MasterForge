@@ -1,0 +1,13 @@
+{
+  "type": "masterforge:table_casting",
+  "mold": "masterforge:plate_cast",
+  "fluid": {
+    "ingredient": "masterforge:molten_alubrass",
+    "amount": 144
+  },
+  "result": {
+    "id": "masterforge:alubrass_plate"
+  },
+  "time": 42,
+  "consume_mold": false
+}

@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "masterforge:bronze_nugget",
+  "result": {
+    "id": "masterforge:molten_bronze",
+    "amount": 16
+  },
+  "temperature": 343
+}

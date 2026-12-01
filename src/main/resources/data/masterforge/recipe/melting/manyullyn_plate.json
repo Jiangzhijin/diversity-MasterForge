@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "masterforge:manyullyn_plate",
+  "result": {
+    "id": "masterforge:molten_manyullyn",
+    "amount": 144
+  },
+  "temperature": 650
+}

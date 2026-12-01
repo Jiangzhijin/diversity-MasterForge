@@ -1,9 +1,0 @@
-{
-  "type": "tinkers2:melting",
-  "ingredient": "tinkers2:ardite_plate",
-  "result": {
-    "id": "tinkers2:molten_ardite",
-    "amount": 144
-  },
-  "temperature": 580
-}

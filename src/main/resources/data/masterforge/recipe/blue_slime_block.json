@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "AAA",
+    "AAA",
+    "AAA"
+  ],
+  "key": {
+    "A": "masterforge:blue_slimeball"
+  },
+  "result": {
+    "id": "masterforge:blue_slime_block"
+  }
+}

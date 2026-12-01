@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "masterforge:block/mud_brick_slab"
+    },
+    "type=double": {
+      "model": "masterforge:block/mud_bricks"
+    },
+    "type=top": {
+      "model": "masterforge:block/mud_brick_slab_top"
+    }
+  }
+}

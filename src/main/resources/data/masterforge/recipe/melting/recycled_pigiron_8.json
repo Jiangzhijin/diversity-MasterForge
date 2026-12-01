@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "#masterforge:recycling/pigiron_8",
+  "result": {
+    "id": "masterforge:molten_pigiron",
+    "amount": 1152
+  },
+  "temperature": 589
+}

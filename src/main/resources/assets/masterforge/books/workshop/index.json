@@ -1,0 +1,62 @@
+[
+  {
+    "name": "intro",
+    "title": "book.masterforge.workshop.start.title",
+    "icon": "masterforge:blank_pattern",
+    "data": "sections/intro.json"
+  },
+  {
+    "name": "tools",
+    "title": "book.masterforge.workshop.assembly.title",
+    "icon": "masterforge:tool_station",
+    "data": "sections/tools.json"
+  },
+  {
+    "name": "smeltery",
+    "title": "book.masterforge.workshop.melting.title",
+    "icon": "masterforge:smeltery_controller",
+    "data": "sections/smeltery.json"
+  },
+  {
+    "name": "seared_furnace",
+    "title": "book.masterforge.workshop.furnace.title",
+    "icon": "masterforge:seared_furnace_controller",
+    "data": "sections/seared_furnace.json"
+  },
+  {
+    "name": "tinker_tank",
+    "title": "book.masterforge.workshop.tank.title",
+    "icon": "masterforge:tinker_tank_controller",
+    "data": "sections/tinker_tank.json"
+  },
+  {
+    "name": "help",
+    "title": "book.masterforge.workshop.troubleshooting.title",
+    "icon": "masterforge:seared_bricks",
+    "data": "sections/help.json"
+  },
+  {
+    "name": "materials",
+    "title": "book.masterforge.workshop.materials.title",
+    "icon": "masterforge:blue_slime_crystal",
+    "data": "sections/materials.json"
+  },
+  {
+    "name": "upgrades",
+    "title": "book.masterforge.workshop.upgrades.title",
+    "icon": "masterforge:expander_width",
+    "data": "sections/upgrades.json"
+  },
+  {
+    "name": "ranged",
+    "title": "book.masterforge.ranged.title",
+    "icon": "masterforge:shortbow",
+    "data": "sections/ranged.json"
+  },
+  {
+    "name": "gadgets",
+    "title": "book.masterforge.gadgets",
+    "icon": "masterforge:wooden_hopper",
+    "data": "sections/gadgets.json"
+  }
+]

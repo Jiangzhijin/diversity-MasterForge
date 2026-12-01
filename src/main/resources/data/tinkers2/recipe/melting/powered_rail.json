@@ -1,9 +1,0 @@
-{
-  "type": "tinkers2:melting",
-  "ingredient": "minecraft:powered_rail",
-  "result": {
-    "id": "tinkers2:molten_gold",
-    "amount": 144
-  },
-  "temperature": 416
-}

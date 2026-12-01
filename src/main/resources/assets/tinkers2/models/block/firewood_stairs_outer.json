@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/outer_stairs",
-  "textures": {
-    "bottom": "tinkers2:block/firewood",
-    "top": "tinkers2:block/firewood",
-    "side": "tinkers2:block/firewood"
-  }
-}

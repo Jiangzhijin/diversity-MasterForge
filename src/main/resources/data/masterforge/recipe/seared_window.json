@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BGB",
+    "BGB",
+    "BGB"
+  ],
+  "key": {
+    "B": "masterforge:seared_brick",
+    "G": "minecraft:glass"
+  },
+  "result": {
+    "id": "masterforge:seared_window"
+  }
+}

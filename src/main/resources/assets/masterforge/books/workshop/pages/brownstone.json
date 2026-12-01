@@ -1,0 +1,10 @@
+{
+  "title": "book.masterforge.brownstone.title",
+  "text": "book.masterforge.brownstone.body",
+  "items": [
+    "masterforge:rough_brownstone",
+    "masterforge:brownstone_road",
+    "masterforge:fancy_brownstone_bricks",
+    "masterforge:dried_clay_bricks"
+  ]
+}

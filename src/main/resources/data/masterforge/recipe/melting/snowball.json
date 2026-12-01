@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "minecraft:snowball",
+  "result": {
+    "id": "minecraft:water",
+    "amount": 125
+  },
+  "temperature": 301
+}

@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "masterforge:obsidian_cross_guard",
+  "result": {
+    "id": "masterforge:molten_obsidian",
+    "amount": 144
+  },
+  "temperature": 650
+}

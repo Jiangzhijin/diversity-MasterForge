@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "masterforge:blood_slime_block",
+  "result": {
+    "id": "masterforge:molten_blood",
+    "amount": 360
+  },
+  "temperature": 324
+}

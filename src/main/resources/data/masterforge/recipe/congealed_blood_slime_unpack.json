@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "masterforge:congealed_blood_slime"
+  ],
+  "result": {
+    "id": "masterforge:blood_slimeball",
+    "count": 4
+  }
+}

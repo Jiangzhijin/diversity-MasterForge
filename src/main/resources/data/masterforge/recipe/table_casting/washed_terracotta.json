@@ -1,0 +1,13 @@
+{
+  "type": "masterforge:table_casting",
+  "fluid": {
+    "ingredient": "minecraft:water",
+    "amount": 250
+  },
+  "result": {
+    "id": "minecraft:terracotta"
+  },
+  "time": 150,
+  "mold": "#masterforge:stained_terracotta",
+  "basin": true
+}

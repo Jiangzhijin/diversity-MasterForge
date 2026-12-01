@@ -1,0 +1,12 @@
+{
+  "type": "masterforge:table_casting",
+  "mold": "masterforge:hard_spaghetti",
+  "fluid": {
+    "ingredient": "minecraft:water",
+    "amount": 3000
+  },
+  "result": {
+    "id": "masterforge:wet_spaghetti"
+  },
+  "time": 18000
+}

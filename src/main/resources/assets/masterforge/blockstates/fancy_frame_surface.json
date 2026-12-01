@@ -1,0 +1,46 @@
+{
+  "variants": {
+    "map=false,style=jewel": {
+      "model": "masterforge:block/fancy_frame_jewel"
+    },
+    "map=true,style=jewel": {
+      "model": "masterforge:block/fancy_frame_jewel_map"
+    },
+    "map=false,style=cobalt": {
+      "model": "masterforge:block/fancy_frame_cobalt"
+    },
+    "map=true,style=cobalt": {
+      "model": "masterforge:block/fancy_frame_cobalt_map"
+    },
+    "map=false,style=ardite": {
+      "model": "masterforge:block/fancy_frame_ardite"
+    },
+    "map=true,style=ardite": {
+      "model": "masterforge:block/fancy_frame_ardite_map"
+    },
+    "map=false,style=manyullyn": {
+      "model": "masterforge:block/fancy_frame_manyullyn"
+    },
+    "map=true,style=manyullyn": {
+      "model": "masterforge:block/fancy_frame_manyullyn_map"
+    },
+    "map=false,style=gold": {
+      "model": "masterforge:block/fancy_frame_gold"
+    },
+    "map=true,style=gold": {
+      "model": "masterforge:block/fancy_frame_gold_map"
+    },
+    "map=false,style=clear": {
+      "model": "masterforge:block/fancy_frame_clear"
+    },
+    "map=true,style=clear": {
+      "model": "masterforge:block/fancy_frame_clear_map"
+    },
+    "map=false,style=alubrass": {
+      "model": "masterforge:block/fancy_frame_alubrass"
+    },
+    "map=true,style=alubrass": {
+      "model": "masterforge:block/fancy_frame_alubrass_map"
+    }
+  }
+}

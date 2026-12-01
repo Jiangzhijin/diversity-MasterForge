@@ -1,0 +1,8 @@
+{
+  "title": "book.masterforge.workshop.start.title",
+  "text": "book.masterforge.workshop.start.body",
+  "items": [
+    "masterforge:blank_pattern",
+    "masterforge:part_builder"
+  ]
+}

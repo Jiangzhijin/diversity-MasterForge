@@ -1,0 +1,13 @@
+{
+  "type": "masterforge:table_casting",
+  "mold": "masterforge:nugget_cast",
+  "fluid": {
+    "ingredient": "masterforge:molten_iron",
+    "amount": 16
+  },
+  "result": {
+    "id": "minecraft:iron_nugget"
+  },
+  "time": 28,
+  "consume_mold": false
+}

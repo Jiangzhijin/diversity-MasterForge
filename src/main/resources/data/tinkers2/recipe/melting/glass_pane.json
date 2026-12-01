@@ -1,9 +1,0 @@
-{
-  "type": "tinkers2:melting",
-  "ingredient": "#c:glass_panes",
-  "result": {
-    "id": "tinkers2:molten_glass",
-    "amount": 375
-  },
-  "temperature": 519
-}

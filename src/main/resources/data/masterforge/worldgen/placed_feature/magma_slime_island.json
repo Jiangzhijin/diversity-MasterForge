@@ -1,0 +1,12 @@
+{
+  "feature": "masterforge:magma_slime_island",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 100
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

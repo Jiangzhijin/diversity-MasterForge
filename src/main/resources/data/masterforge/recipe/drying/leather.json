@@ -1,0 +1,8 @@
+{
+  "type": "masterforge:drying",
+  "ingredient": "#masterforge:cooked_meats",
+  "result": {
+    "id": "minecraft:leather"
+  },
+  "time": 10200
+}

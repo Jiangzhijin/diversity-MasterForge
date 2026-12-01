@@ -1,9 +1,0 @@
-{
-  "type": "tinkers2:melting",
-  "ingredient": "#tinkers2:recycling/copper_3",
-  "result": {
-    "id": "tinkers2:molten_copper",
-    "amount": 432
-  },
-  "temperature": 471
-}

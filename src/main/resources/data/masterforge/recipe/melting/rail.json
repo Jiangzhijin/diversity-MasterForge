@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "minecraft:rail",
+  "result": {
+    "id": "masterforge:molten_iron",
+    "amount": 54
+  },
+  "temperature": 472
+}

@@ -1,16 +1,16 @@
 {
   "values": [
-    "tinkers2:seared_stone_slab",
-    "tinkers2:seared_cobblestone_slab",
-    "tinkers2:seared_paver_slab",
-    "tinkers2:seared_brick_slab",
-    "tinkers2:cracked_seared_brick_slab",
-    "tinkers2:smooth_seared_brick_slab",
-    "tinkers2:chiseled_seared_brick_slab",
-    "tinkers2:seared_road_slab",
-    "tinkers2:creeper_seared_brick_slab",
-    "tinkers2:triangular_seared_brick_slab",
-    "tinkers2:small_seared_brick_slab",
-    "tinkers2:seared_tile_slab"
+    "masterforge:seared_stone_slab",
+    "masterforge:seared_cobblestone_slab",
+    "masterforge:seared_paver_slab",
+    "masterforge:seared_brick_slab",
+    "masterforge:cracked_seared_brick_slab",
+    "masterforge:smooth_seared_brick_slab",
+    "masterforge:chiseled_seared_brick_slab",
+    "masterforge:seared_road_slab",
+    "masterforge:creeper_seared_brick_slab",
+    "masterforge:triangular_seared_brick_slab",
+    "masterforge:small_seared_brick_slab",
+    "masterforge:seared_tile_slab"
   ]
 }

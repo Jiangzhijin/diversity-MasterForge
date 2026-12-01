@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "BBB",
+    "BFB",
+    "BBB"
+  ],
+  "key": {
+    "B": "masterforge:seared_brick",
+    "F": "minecraft:bucket"
+  },
+  "result": {
+    "id": "masterforge:tinker_tank_controller"
+  }
+}

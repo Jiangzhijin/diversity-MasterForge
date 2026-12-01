@@ -1,7 +1,7 @@
 {
   "replace": false,
   "values": [
-    "tinkers2:fiery",
-    "tinkers2:smeltery"
+    "masterforge:fiery",
+    "masterforge:smeltery"
   ]
 }

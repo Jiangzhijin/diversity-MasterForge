@@ -1,0 +1,9 @@
+{
+  "title": "book.masterforge.slime_gadgets.title",
+  "text": "book.masterforge.slime_gadgets.body",
+  "items": [
+    "masterforge:slime_sling_green",
+    "masterforge:slime_boots_blue",
+    "masterforge:congealed_blood_slime"
+  ]
+}

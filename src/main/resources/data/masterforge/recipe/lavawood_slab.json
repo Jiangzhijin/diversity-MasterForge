@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "AAA"
+  ],
+  "key": {
+    "A": "masterforge:lavawood"
+  },
+  "result": {
+    "id": "masterforge:lavawood_slab",
+    "count": 6
+  }
+}

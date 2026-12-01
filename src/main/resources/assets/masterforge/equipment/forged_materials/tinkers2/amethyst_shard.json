@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/amethyst_shard",
+        "dyeable": {
+          "color_when_undyed": 10975976
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/amethyst_shard_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/amethyst_shard",
+        "dyeable": {
+          "color_when_undyed": 10975976
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/amethyst_shard_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/amethyst_shard",
+        "dyeable": {
+          "color_when_undyed": 10975976
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/amethyst_shard_hardware"
+      }
+    ]
+  }
+}

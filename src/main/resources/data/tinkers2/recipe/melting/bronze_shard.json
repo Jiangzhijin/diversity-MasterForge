@@ -1,9 +1,0 @@
-{
-  "type": "tinkers2:melting",
-  "ingredient": "tinkers2:bronze_shard",
-  "result": {
-    "id": "tinkers2:molten_bronze",
-    "amount": 72
-  },
-  "temperature": 370
-}

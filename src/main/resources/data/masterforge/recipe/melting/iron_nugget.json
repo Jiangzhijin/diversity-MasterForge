@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "minecraft:iron_nugget",
+  "result": {
+    "id": "masterforge:molten_iron",
+    "amount": 16
+  },
+  "temperature": 417
+}

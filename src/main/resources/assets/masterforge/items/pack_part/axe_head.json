@@ -1,0 +1,613 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "masterforge:part_skin",
+    "cases": [
+      {
+        "when": "ominiworld:ae2/certus_quartz_crystal",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/ae2/certus_quartz_crystal/axe_head"
+        }
+      },
+      {
+        "when": "ominiworld:ae2/charged_certus_quartz_crystal",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/ae2/charged_certus_quartz_crystal/axe_head"
+        }
+      },
+      {
+        "when": "ominiworld:ae2/fluix_crystal",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/ae2/fluix_crystal/axe_head"
+        }
+      },
+      {
+        "when": "ominiworld:aquaculture/neptunium_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/aquaculture/neptunium_ingot/axe_head"
+        }
+      },
+      {
+        "when": "ominiworld:energizedpower/advanced_alloy_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/energizedpower/advanced_alloy_ingot/axe_head"
+        }
+      },
+      {
+        "when": "ominiworld:energizedpower/crystallized_alloy_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/energizedpower/crystallized_alloy_ingot/axe_head"
+        }
+      },
+      {
+        "when": "ominiworld:energizedpower/energized_alloy_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/energizedpower/energized_alloy_ingot/axe_head"
+        }
+      },
+      {
+        "when": "ominiworld:evilcraft/dark_gem",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/evilcraft/dark_gem/axe_head"
+        }
+      },
+      {
+        "when": "ominiworld:evilcraft/dark_power_gem",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/evilcraft/dark_power_gem/axe_head"
+        }
+      },
+      {
+        "when": "ominiworld:forcecraft/force_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/forcecraft/force_ingot/axe_head"
+        }
+      },
+      {
+        "when": "ominiworld:integrateddynamics/crystalized_chorus_chunk",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/integrateddynamics/crystalized_chorus_chunk/axe_head"
+        }
+      },
+      {
+        "when": "ominiworld:integrateddynamics/crystalized_menril_chunk",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/integrateddynamics/crystalized_menril_chunk/axe_head"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/alloy_atomic",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/mekanism/alloy_atomic/axe_head"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/alloy_infused",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/mekanism/alloy_infused/axe_head"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/alloy_reinforced",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/mekanism/alloy_reinforced/axe_head"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/fluorite_gem",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/mekanism/fluorite_gem/axe_head"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/ingot_lead",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/mekanism/ingot_lead/axe_head"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/ingot_osmium",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/mekanism/ingot_osmium/axe_head"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/ingot_refined_glowstone",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/mekanism/ingot_refined_glowstone/axe_head"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/ingot_refined_obsidian",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/mekanism/ingot_refined_obsidian/axe_head"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/ingot_steel",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/mekanism/ingot_steel/axe_head"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/ingot_tin",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/mekanism/ingot_tin/axe_head"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/ingot_uranium",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/mekanism/ingot_uranium/axe_head"
+        }
+      },
+      {
+        "when": "ominiworld:minecraft/poplar_planks",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/minecraft/poplar_planks/axe_head"
+        }
+      },
+      {
+        "when": "ominiworld:minecraft/sulfur",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/minecraft/sulfur/axe_head"
+        }
+      },
+      {
+        "when": "ominiworld:minecraft/sulfur_bricks",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/minecraft/sulfur_bricks/axe_head"
+        }
+      },
+      {
+        "when": "ominiworld:occultism/iesnium_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/occultism/iesnium_ingot/axe_head"
+        }
+      },
+      {
+        "when": "ominiworld:occultism/silver_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/occultism/silver_ingot/axe_head"
+        }
+      },
+      {
+        "when": "ominiworld:powah/crystal_blazing",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/powah/crystal_blazing/axe_head"
+        }
+      },
+      {
+        "when": "ominiworld:powah/crystal_niotic",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/powah/crystal_niotic/axe_head"
+        }
+      },
+      {
+        "when": "ominiworld:powah/crystal_nitro",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/powah/crystal_nitro/axe_head"
+        }
+      },
+      {
+        "when": "ominiworld:powah/crystal_spirited",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/powah/crystal_spirited/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:amethyst_shard",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/amethyst_shard/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:andesite",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/andesite/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:armadillo_scute",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/armadillo_scute/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:bamboo",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/bamboo/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:basalt",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/basalt/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:blackstone",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/blackstone/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:breeze_rod",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/breeze_rod/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:brick",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/brick/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:calcite",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/calcite/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:charcoal",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/charcoal/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:clay_ball",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/clay_ball/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:coal",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/coal/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:crying_obsidian",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/crying_obsidian/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:deepslate",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/deepslate/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:diamond",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/diamond/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:diorite",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/diorite/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:dried_kelp",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/dried_kelp/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:echo_shard",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/echo_shard/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:emerald",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/emerald/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:ender_pearl",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/ender_pearl/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:ghast_tear",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/ghast_tear/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:glass",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/glass/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:glowstone_dust",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/glowstone_dust/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:gold_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/gold_ingot/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:granite",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/granite/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:gunpowder",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/gunpowder/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:heart_of_the_sea",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/heart_of_the_sea/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:heavy_core",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/heavy_core/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:honeycomb",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/honeycomb/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:lapis_lazuli",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/lapis_lazuli/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:leather",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/leather/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:nautilus_shell",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/nautilus_shell/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:nether_brick",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/nether_brick/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:nether_star",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/nether_star/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:netherite_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/netherite_ingot/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:phantom_membrane",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/phantom_membrane/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:popped_chorus_fruit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/popped_chorus_fruit/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:prismarine_crystals",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/prismarine_crystals/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:purpur_block",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/purpur_block/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:quartz",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/quartz/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:rabbit_hide",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/rabbit_hide/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:red_sandstone",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/red_sandstone/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:redstone",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/redstone/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:resin_brick",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/resin_brick/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:resin_clump",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/resin_clump/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:rotten_flesh",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/rotten_flesh/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:sandstone",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/sandstone/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:shulker_shell",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/shulker_shell/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:spider_eye",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/spider_eye/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:stick",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/stick/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:terracotta",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/terracotta/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:tuff",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/tuff/axe_head"
+        }
+      },
+      {
+        "when": "masterforge:turtle_scute",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/turtle_scute/axe_head"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "masterforge:item/material_parts/fallback/axe_head",
+      "tints": [
+        {
+          "type": "masterforge:tool_material",
+          "layer": 2
+        }
+      ]
+    }
+  }
+}

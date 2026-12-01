@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/builtin/leaf",
+        "dyeable": {
+          "color_when_undyed": 7444295
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/builtin/leaf_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/builtin/leaf",
+        "dyeable": {
+          "color_when_undyed": 7444295
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/builtin/leaf_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/builtin/leaf",
+        "dyeable": {
+          "color_when_undyed": 7444295
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/builtin/leaf_hardware"
+      }
+    ]
+  }
+}

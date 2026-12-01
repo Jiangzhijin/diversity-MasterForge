@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/terracotta",
+        "dyeable": {
+          "color_when_undyed": 11234645
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/terracotta_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/terracotta",
+        "dyeable": {
+          "color_when_undyed": 11234645
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/terracotta_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/terracotta",
+        "dyeable": {
+          "color_when_undyed": 11234645
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/terracotta_hardware"
+      }
+    ]
+  }
+}

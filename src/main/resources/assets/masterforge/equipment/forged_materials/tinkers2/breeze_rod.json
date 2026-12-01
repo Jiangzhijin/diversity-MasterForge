@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/breeze_rod",
+        "dyeable": {
+          "color_when_undyed": 11059176
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/breeze_rod_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/breeze_rod",
+        "dyeable": {
+          "color_when_undyed": 11059176
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/breeze_rod_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/breeze_rod",
+        "dyeable": {
+          "color_when_undyed": 11059176
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/breeze_rod_hardware"
+      }
+    ]
+  }
+}

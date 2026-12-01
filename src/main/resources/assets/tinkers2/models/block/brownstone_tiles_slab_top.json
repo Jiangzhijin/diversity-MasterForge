@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab_top",
-  "textures": {
-    "bottom": "tinkers2:block/brownstone_tiles",
-    "top": "tinkers2:block/brownstone_tiles",
-    "side": "tinkers2:block/brownstone_tiles"
-  }
-}

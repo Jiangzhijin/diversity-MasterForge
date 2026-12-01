@@ -1,0 +1,9 @@
+{
+  "title": "book.masterforge.wood_transport.title",
+  "text": "book.masterforge.wood_transport.body",
+  "items": [
+    "masterforge:wooden_hopper",
+    "masterforge:wood_rail",
+    "masterforge:wood_rail_trapdoor"
+  ]
+}

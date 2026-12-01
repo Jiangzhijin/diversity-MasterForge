@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "masterforge:block/orange_slime_fern"
+  },
+  "render_type": "minecraft:cutout"
+}

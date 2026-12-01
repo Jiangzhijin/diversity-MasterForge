@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "#masterforge:recycling/knightslime_2",
+  "result": {
+    "id": "masterforge:molten_knightslime",
+    "amount": 288
+  },
+  "temperature": 436
+}

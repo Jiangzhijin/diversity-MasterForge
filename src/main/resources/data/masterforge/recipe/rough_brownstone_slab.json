@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "AAA"
+  ],
+  "key": {
+    "A": "masterforge:rough_brownstone"
+  },
+  "result": {
+    "id": "masterforge:rough_brownstone_slab",
+    "count": 6
+  }
+}

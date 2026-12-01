@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "masterforge:item/cross_guard_cast"
+  }
+}

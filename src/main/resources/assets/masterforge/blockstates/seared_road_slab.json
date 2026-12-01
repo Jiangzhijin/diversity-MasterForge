@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "masterforge:block/seared_road_slab"
+    },
+    "type=double": {
+      "model": "masterforge:block/seared_road"
+    },
+    "type=top": {
+      "model": "masterforge:block/seared_road_slab_top"
+    }
+  }
+}

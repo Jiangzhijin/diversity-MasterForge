@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "minecraft:emerald",
+  "result": {
+    "id": "masterforge:molten_emerald",
+    "amount": 666
+  },
+  "temperature": 866
+}

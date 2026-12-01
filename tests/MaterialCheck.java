@@ -1,9 +1,9 @@
-import community.tinkers2.tool.Material;
-import community.tinkers2.tool.ToolPartItem.Kind;
-import community.tinkers2.tool.ToolType;
-import community.tinkers2.tool.ToolComposition;
-import community.tinkers2.tool.ToolModifiers;
-import community.tinkers2.tool.ToolModifiers.Upgrade;
+import community.masterforge.tool.Material;
+import community.masterforge.tool.ToolPartItem.Kind;
+import community.masterforge.tool.ToolType;
+import community.masterforge.tool.ToolComposition;
+import community.masterforge.tool.ToolModifiers;
+import community.masterforge.tool.ToolModifiers.Upgrade;
 import com.google.gson.JsonParser;
 import com.mojang.serialization.JsonOps;
 import net.minecraft.SharedConstants;

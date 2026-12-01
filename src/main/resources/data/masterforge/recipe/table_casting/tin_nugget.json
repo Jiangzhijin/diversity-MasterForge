@@ -1,0 +1,13 @@
+{
+  "type": "masterforge:table_casting",
+  "mold": "masterforge:nugget_cast",
+  "fluid": {
+    "ingredient": "masterforge:molten_tin",
+    "amount": 16
+  },
+  "result": {
+    "id": "masterforge:tin_nugget"
+  },
+  "time": 24,
+  "consume_mold": false
+}

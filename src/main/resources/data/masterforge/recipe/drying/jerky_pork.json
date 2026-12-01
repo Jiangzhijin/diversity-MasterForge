@@ -1,0 +1,8 @@
+{
+  "type": "masterforge:drying",
+  "ingredient": "minecraft:porkchop",
+  "result": {
+    "id": "masterforge:jerky_pork"
+  },
+  "time": 6000
+}

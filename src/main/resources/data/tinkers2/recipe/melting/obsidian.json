@@ -1,9 +1,0 @@
-{
-  "type": "tinkers2:melting",
-  "ingredient": "minecraft:obsidian",
-  "result": {
-    "id": "tinkers2:molten_obsidian",
-    "amount": 288
-  },
-  "temperature": 735
-}

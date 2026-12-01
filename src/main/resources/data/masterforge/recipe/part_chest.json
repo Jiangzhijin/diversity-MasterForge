@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:chest",
+    "masterforge:wood_handle"
+  ],
+  "result": {
+    "id": "masterforge:part_chest"
+  }
+}

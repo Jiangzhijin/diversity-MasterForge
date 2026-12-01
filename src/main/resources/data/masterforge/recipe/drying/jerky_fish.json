@@ -1,0 +1,8 @@
+{
+  "type": "masterforge:drying",
+  "ingredient": "minecraft:cod",
+  "result": {
+    "id": "masterforge:jerky_fish"
+  },
+  "time": 6000
+}

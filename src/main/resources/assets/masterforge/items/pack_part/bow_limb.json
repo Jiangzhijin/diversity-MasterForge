@@ -1,0 +1,613 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "masterforge:part_skin",
+    "cases": [
+      {
+        "when": "ominiworld:ae2/certus_quartz_crystal",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/ae2/certus_quartz_crystal/bow_limb"
+        }
+      },
+      {
+        "when": "ominiworld:ae2/charged_certus_quartz_crystal",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/ae2/charged_certus_quartz_crystal/bow_limb"
+        }
+      },
+      {
+        "when": "ominiworld:ae2/fluix_crystal",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/ae2/fluix_crystal/bow_limb"
+        }
+      },
+      {
+        "when": "ominiworld:aquaculture/neptunium_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/aquaculture/neptunium_ingot/bow_limb"
+        }
+      },
+      {
+        "when": "ominiworld:energizedpower/advanced_alloy_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/energizedpower/advanced_alloy_ingot/bow_limb"
+        }
+      },
+      {
+        "when": "ominiworld:energizedpower/crystallized_alloy_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/energizedpower/crystallized_alloy_ingot/bow_limb"
+        }
+      },
+      {
+        "when": "ominiworld:energizedpower/energized_alloy_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/energizedpower/energized_alloy_ingot/bow_limb"
+        }
+      },
+      {
+        "when": "ominiworld:evilcraft/dark_gem",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/evilcraft/dark_gem/bow_limb"
+        }
+      },
+      {
+        "when": "ominiworld:evilcraft/dark_power_gem",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/evilcraft/dark_power_gem/bow_limb"
+        }
+      },
+      {
+        "when": "ominiworld:forcecraft/force_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/forcecraft/force_ingot/bow_limb"
+        }
+      },
+      {
+        "when": "ominiworld:integrateddynamics/crystalized_chorus_chunk",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/integrateddynamics/crystalized_chorus_chunk/bow_limb"
+        }
+      },
+      {
+        "when": "ominiworld:integrateddynamics/crystalized_menril_chunk",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/integrateddynamics/crystalized_menril_chunk/bow_limb"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/alloy_atomic",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/mekanism/alloy_atomic/bow_limb"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/alloy_infused",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/mekanism/alloy_infused/bow_limb"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/alloy_reinforced",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/mekanism/alloy_reinforced/bow_limb"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/fluorite_gem",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/mekanism/fluorite_gem/bow_limb"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/ingot_lead",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/mekanism/ingot_lead/bow_limb"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/ingot_osmium",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/mekanism/ingot_osmium/bow_limb"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/ingot_refined_glowstone",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/mekanism/ingot_refined_glowstone/bow_limb"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/ingot_refined_obsidian",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/mekanism/ingot_refined_obsidian/bow_limb"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/ingot_steel",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/mekanism/ingot_steel/bow_limb"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/ingot_tin",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/mekanism/ingot_tin/bow_limb"
+        }
+      },
+      {
+        "when": "ominiworld:mekanism/ingot_uranium",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/mekanism/ingot_uranium/bow_limb"
+        }
+      },
+      {
+        "when": "ominiworld:minecraft/poplar_planks",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/minecraft/poplar_planks/bow_limb"
+        }
+      },
+      {
+        "when": "ominiworld:minecraft/sulfur",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/minecraft/sulfur/bow_limb"
+        }
+      },
+      {
+        "when": "ominiworld:minecraft/sulfur_bricks",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/minecraft/sulfur_bricks/bow_limb"
+        }
+      },
+      {
+        "when": "ominiworld:occultism/iesnium_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/occultism/iesnium_ingot/bow_limb"
+        }
+      },
+      {
+        "when": "ominiworld:occultism/silver_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/occultism/silver_ingot/bow_limb"
+        }
+      },
+      {
+        "when": "ominiworld:powah/crystal_blazing",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/powah/crystal_blazing/bow_limb"
+        }
+      },
+      {
+        "when": "ominiworld:powah/crystal_niotic",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/powah/crystal_niotic/bow_limb"
+        }
+      },
+      {
+        "when": "ominiworld:powah/crystal_nitro",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/powah/crystal_nitro/bow_limb"
+        }
+      },
+      {
+        "when": "ominiworld:powah/crystal_spirited",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/ominiworld/powah/crystal_spirited/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:amethyst_shard",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/amethyst_shard/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:andesite",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/andesite/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:armadillo_scute",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/armadillo_scute/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:bamboo",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/bamboo/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:basalt",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/basalt/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:blackstone",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/blackstone/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:breeze_rod",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/breeze_rod/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:brick",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/brick/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:calcite",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/calcite/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:charcoal",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/charcoal/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:clay_ball",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/clay_ball/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:coal",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/coal/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:crying_obsidian",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/crying_obsidian/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:deepslate",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/deepslate/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:diamond",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/diamond/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:diorite",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/diorite/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:dried_kelp",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/dried_kelp/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:echo_shard",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/echo_shard/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:emerald",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/emerald/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:ender_pearl",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/ender_pearl/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:ghast_tear",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/ghast_tear/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:glass",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/glass/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:glowstone_dust",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/glowstone_dust/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:gold_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/gold_ingot/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:granite",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/granite/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:gunpowder",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/gunpowder/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:heart_of_the_sea",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/heart_of_the_sea/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:heavy_core",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/heavy_core/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:honeycomb",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/honeycomb/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:lapis_lazuli",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/lapis_lazuli/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:leather",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/leather/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:nautilus_shell",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/nautilus_shell/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:nether_brick",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/nether_brick/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:nether_star",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/nether_star/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:netherite_ingot",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/netherite_ingot/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:phantom_membrane",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/phantom_membrane/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:popped_chorus_fruit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/popped_chorus_fruit/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:prismarine_crystals",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/prismarine_crystals/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:purpur_block",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/purpur_block/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:quartz",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/quartz/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:rabbit_hide",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/rabbit_hide/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:red_sandstone",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/red_sandstone/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:redstone",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/redstone/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:resin_brick",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/resin_brick/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:resin_clump",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/resin_clump/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:rotten_flesh",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/rotten_flesh/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:sandstone",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/sandstone/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:shulker_shell",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/shulker_shell/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:spider_eye",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/spider_eye/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:stick",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/stick/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:terracotta",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/terracotta/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:tuff",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/tuff/bow_limb"
+        }
+      },
+      {
+        "when": "masterforge:turtle_scute",
+        "model": {
+          "type": "minecraft:model",
+          "model": "masterforge:item/material_parts/masterforge/turtle_scute/bow_limb"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "masterforge:item/material_parts/fallback/bow_limb",
+      "tints": [
+        {
+          "type": "masterforge:tool_material",
+          "layer": 2
+        }
+      ]
+    }
+  }
+}

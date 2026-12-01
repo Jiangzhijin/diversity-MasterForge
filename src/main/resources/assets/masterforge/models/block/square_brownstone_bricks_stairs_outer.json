@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "masterforge:block/square_brownstone_bricks",
+    "top": "masterforge:block/square_brownstone_bricks",
+    "side": "masterforge:block/square_brownstone_bricks"
+  }
+}

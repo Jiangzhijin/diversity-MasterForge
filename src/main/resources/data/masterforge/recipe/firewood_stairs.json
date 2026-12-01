@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "A  ",
+    "AA ",
+    "AAA"
+  ],
+  "key": {
+    "A": "masterforge:firewood"
+  },
+  "result": {
+    "id": "masterforge:firewood_stairs",
+    "count": 4
+  }
+}

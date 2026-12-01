@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "A  ",
+    "AA ",
+    "AAA"
+  ],
+  "key": {
+    "A": "masterforge:triangular_brownstone_bricks"
+  },
+  "result": {
+    "id": "masterforge:triangular_brownstone_bricks_stairs",
+    "count": 4
+  }
+}

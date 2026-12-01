@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MMM",
+    "MMM",
+    "MMM"
+  ],
+  "key": {
+    "M": "masterforge:pigiron_ingot"
+  },
+  "result": {
+    "id": "masterforge:pigiron_block"
+  }
+}

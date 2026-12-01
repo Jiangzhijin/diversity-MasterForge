@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": "masterforge:green_slimy_mud",
+  "result": {
+    "id": "masterforge:green_slime_crystal"
+  },
+  "experience": 0.5,
+  "cookingtime": 200
+}

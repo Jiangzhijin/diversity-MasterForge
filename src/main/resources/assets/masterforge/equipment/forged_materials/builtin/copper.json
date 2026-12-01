@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/builtin/copper",
+        "dyeable": {
+          "color_when_undyed": 15572743
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/builtin/copper_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/builtin/copper",
+        "dyeable": {
+          "color_when_undyed": 15572743
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/builtin/copper_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/builtin/copper",
+        "dyeable": {
+          "color_when_undyed": 15572743
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/builtin/copper_hardware"
+      }
+    ]
+  }
+}

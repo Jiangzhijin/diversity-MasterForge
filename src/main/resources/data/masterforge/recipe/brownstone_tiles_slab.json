@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "AAA"
+  ],
+  "key": {
+    "A": "masterforge:brownstone_tiles"
+  },
+  "result": {
+    "id": "masterforge:brownstone_tiles_slab",
+    "count": 6
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "masterforge:brownstone",
+  "ingredients": [
+    "masterforge:small_brownstone_bricks"
+  ],
+  "result": {
+    "id": "masterforge:brownstone_tiles"
+  }
+}

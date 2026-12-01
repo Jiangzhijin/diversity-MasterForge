@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/netherite_ingot",
+        "dyeable": {
+          "color_when_undyed": 5522253
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/netherite_ingot_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/netherite_ingot",
+        "dyeable": {
+          "color_when_undyed": 5522253
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/netherite_ingot_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/netherite_ingot",
+        "dyeable": {
+          "color_when_undyed": 5522253
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/netherite_ingot_hardware"
+      }
+    ]
+  }
+}

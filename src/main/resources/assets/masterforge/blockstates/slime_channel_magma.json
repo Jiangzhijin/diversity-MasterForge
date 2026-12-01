@@ -1,0 +1,112 @@
+{
+  "variants": {
+    "facing=down,flow=down": {
+      "model": "masterforge:block/slime_channel_magma_down_north"
+    },
+    "facing=down,flow=up": {
+      "model": "masterforge:block/slime_channel_magma_down_north"
+    },
+    "facing=down,flow=north": {
+      "model": "masterforge:block/slime_channel_magma_down_north"
+    },
+    "facing=down,flow=south": {
+      "model": "masterforge:block/slime_channel_magma_down_south"
+    },
+    "facing=down,flow=west": {
+      "model": "masterforge:block/slime_channel_magma_down_west"
+    },
+    "facing=down,flow=east": {
+      "model": "masterforge:block/slime_channel_magma_down_east"
+    },
+    "facing=up,flow=down": {
+      "model": "masterforge:block/slime_channel_magma_up_north"
+    },
+    "facing=up,flow=up": {
+      "model": "masterforge:block/slime_channel_magma_up_north"
+    },
+    "facing=up,flow=north": {
+      "model": "masterforge:block/slime_channel_magma_up_north"
+    },
+    "facing=up,flow=south": {
+      "model": "masterforge:block/slime_channel_magma_up_south"
+    },
+    "facing=up,flow=west": {
+      "model": "masterforge:block/slime_channel_magma_up_west"
+    },
+    "facing=up,flow=east": {
+      "model": "masterforge:block/slime_channel_magma_up_east"
+    },
+    "facing=north,flow=down": {
+      "model": "masterforge:block/slime_channel_magma_north_down"
+    },
+    "facing=north,flow=up": {
+      "model": "masterforge:block/slime_channel_magma_north_up"
+    },
+    "facing=north,flow=north": {
+      "model": "masterforge:block/slime_channel_magma_north_up"
+    },
+    "facing=north,flow=south": {
+      "model": "masterforge:block/slime_channel_magma_north_up"
+    },
+    "facing=north,flow=west": {
+      "model": "masterforge:block/slime_channel_magma_north_west"
+    },
+    "facing=north,flow=east": {
+      "model": "masterforge:block/slime_channel_magma_north_east"
+    },
+    "facing=south,flow=down": {
+      "model": "masterforge:block/slime_channel_magma_south_down"
+    },
+    "facing=south,flow=up": {
+      "model": "masterforge:block/slime_channel_magma_south_up"
+    },
+    "facing=south,flow=north": {
+      "model": "masterforge:block/slime_channel_magma_south_up"
+    },
+    "facing=south,flow=south": {
+      "model": "masterforge:block/slime_channel_magma_south_up"
+    },
+    "facing=south,flow=west": {
+      "model": "masterforge:block/slime_channel_magma_south_west"
+    },
+    "facing=south,flow=east": {
+      "model": "masterforge:block/slime_channel_magma_south_east"
+    },
+    "facing=west,flow=down": {
+      "model": "masterforge:block/slime_channel_magma_west_down"
+    },
+    "facing=west,flow=up": {
+      "model": "masterforge:block/slime_channel_magma_west_up"
+    },
+    "facing=west,flow=north": {
+      "model": "masterforge:block/slime_channel_magma_west_north"
+    },
+    "facing=west,flow=south": {
+      "model": "masterforge:block/slime_channel_magma_west_south"
+    },
+    "facing=west,flow=west": {
+      "model": "masterforge:block/slime_channel_magma_west_up"
+    },
+    "facing=west,flow=east": {
+      "model": "masterforge:block/slime_channel_magma_west_up"
+    },
+    "facing=east,flow=down": {
+      "model": "masterforge:block/slime_channel_magma_east_down"
+    },
+    "facing=east,flow=up": {
+      "model": "masterforge:block/slime_channel_magma_east_up"
+    },
+    "facing=east,flow=north": {
+      "model": "masterforge:block/slime_channel_magma_east_north"
+    },
+    "facing=east,flow=south": {
+      "model": "masterforge:block/slime_channel_magma_east_south"
+    },
+    "facing=east,flow=west": {
+      "model": "masterforge:block/slime_channel_magma_east_up"
+    },
+    "facing=east,flow=east": {
+      "model": "masterforge:block/slime_channel_magma_east_up"
+    }
+  }
+}

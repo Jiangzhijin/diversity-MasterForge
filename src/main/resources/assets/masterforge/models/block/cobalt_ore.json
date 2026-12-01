@@ -1,0 +1,7 @@
+{
+  "parent": "masterforge:block/nether_ore",
+  "textures": {
+    "base": "minecraft:block/netherrack",
+    "ore": "masterforge:block/cobalt_ore"
+  }
+}

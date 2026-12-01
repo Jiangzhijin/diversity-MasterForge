@@ -1,8 +1,0 @@
-{
-  "parent": "tinkers2:block/tool_forge",
-  "textures": {
-    "bottom": "tinkers2:block/ardite_block",
-    "leg": "tinkers2:block/ardite_block",
-    "legBottom": "tinkers2:block/ardite_block"
-  }
-}

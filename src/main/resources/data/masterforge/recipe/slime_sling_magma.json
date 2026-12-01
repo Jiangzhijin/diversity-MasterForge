@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "SCS",
+    "B B",
+    " B "
+  ],
+  "key": {
+    "S": "minecraft:string",
+    "C": "masterforge:congealed_magma_slime",
+    "B": "masterforge:magma_slimeball"
+  },
+  "result": {
+    "id": "masterforge:slime_sling_magma"
+  },
+  "group": "masterforge:slime_sling"
+}

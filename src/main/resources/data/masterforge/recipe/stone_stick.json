@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "S",
+    "S"
+  ],
+  "key": {
+    "S": [
+      "minecraft:stone",
+      "minecraft:cobblestone"
+    ]
+  },
+  "result": {
+    "id": "masterforge:stone_stick",
+    "count": 4
+  }
+}

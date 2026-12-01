@@ -1,0 +1,8 @@
+{
+  "type": "masterforge:drying",
+  "ingredient": "minecraft:mutton",
+  "result": {
+    "id": "masterforge:jerky_mutton"
+  },
+  "time": 6000
+}

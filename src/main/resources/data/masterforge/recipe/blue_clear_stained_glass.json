@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "masterforge:clear_stained_glass",
+  "pattern": [
+    "AAA",
+    "ABA",
+    "AAA"
+  ],
+  "key": {
+    "A": "masterforge:clear_glass",
+    "B": "minecraft:blue_dye"
+  },
+  "result": {
+    "id": "masterforge:blue_clear_stained_glass",
+    "count": 8
+  }
+}

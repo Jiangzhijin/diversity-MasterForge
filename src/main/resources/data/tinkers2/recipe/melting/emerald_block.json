@@ -1,9 +1,0 @@
-{
-  "type": "tinkers2:melting",
-  "ingredient": "minecraft:emerald_block",
-  "result": {
-    "id": "tinkers2:molten_emerald",
-    "amount": 5994
-  },
-  "temperature": 1300
-}

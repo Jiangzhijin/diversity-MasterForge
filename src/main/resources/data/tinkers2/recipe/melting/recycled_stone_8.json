@@ -1,9 +1,0 @@
-{
-  "type": "tinkers2:melting",
-  "ingredient": "#tinkers2:recycling/stone_8",
-  "result": {
-    "id": "tinkers2:molten_seared_stone",
-    "amount": 576
-  },
-  "temperature": 899
-}

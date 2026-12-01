@@ -1,8 +1,8 @@
 {
   "values": [
-    "tinkers2:forged_helmet",
-    "tinkers2:forged_chestplate",
-    "tinkers2:forged_leggings",
-    "tinkers2:forged_boots"
+    "masterforge:forged_helmet",
+    "masterforge:forged_chestplate",
+    "masterforge:forged_leggings",
+    "masterforge:forged_boots"
   ]
 }

@@ -1,9 +1,0 @@
-{
-  "type": "tinkers2:melting",
-  "ingredient": "tinkers2:alubrass_gear",
-  "result": {
-    "id": "tinkers2:molten_alubrass",
-    "amount": 576
-  },
-  "temperature": 454
-}

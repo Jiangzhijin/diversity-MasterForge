@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/inner_stairs",
-  "textures": {
-    "bottom": "tinkers2:block/seared_road",
-    "top": "tinkers2:block/seared_road",
-    "side": "tinkers2:block/seared_road"
-  }
-}

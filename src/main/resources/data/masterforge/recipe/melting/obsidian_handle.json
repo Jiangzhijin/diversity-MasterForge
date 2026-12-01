@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "masterforge:obsidian_handle",
+  "result": {
+    "id": "masterforge:molten_obsidian",
+    "amount": 144
+  },
+  "temperature": 650
+}

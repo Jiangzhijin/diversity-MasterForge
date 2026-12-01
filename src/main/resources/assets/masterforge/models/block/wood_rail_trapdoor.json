@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/rail_flat",
+  "textures": {
+    "rail": "masterforge:block/wood_rail_trapdoor"
+  }
+}

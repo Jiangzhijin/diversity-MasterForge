@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/ominiworld/minecraft/poplar_planks",
+        "dyeable": {
+          "color_when_undyed": 14532634
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/ominiworld/minecraft/poplar_planks_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/ominiworld/minecraft/poplar_planks",
+        "dyeable": {
+          "color_when_undyed": 14532634
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/ominiworld/minecraft/poplar_planks_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/ominiworld/minecraft/poplar_planks",
+        "dyeable": {
+          "color_when_undyed": 14532634
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/ominiworld/minecraft/poplar_planks_hardware"
+      }
+    ]
+  }
+}

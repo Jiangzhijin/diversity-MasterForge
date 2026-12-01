@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " T ",
+    "RCR",
+    " T "
+  ],
+  "key": {
+    "T": "minecraft:resin_brick",
+    "R": "minecraft:redstone",
+    "C": "minecraft:copper_ingot"
+  },
+  "result": {
+    "id": "masterforge:portable_power_cell"
+  }
+}

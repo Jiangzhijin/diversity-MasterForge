@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "masterforge:knightslime_plate",
+  "result": {
+    "id": "masterforge:molten_knightslime",
+    "amount": 144
+  },
+  "temperature": 410
+}

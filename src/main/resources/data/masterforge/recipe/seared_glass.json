@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    " B ",
+    "BGB",
+    " B "
+  ],
+  "key": {
+    "B": "masterforge:seared_brick",
+    "G": "#c:glass_blocks/colorless"
+  },
+  "result": {
+    "id": "masterforge:seared_glass"
+  }
+}

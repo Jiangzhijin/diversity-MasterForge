@@ -1,5 +1,5 @@
-import community.tinkers2.tool.AssemblyRecipe;
-import community.tinkers2.tool.RepairRecipe;
+import community.masterforge.tool.AssemblyRecipe;
+import community.masterforge.tool.RepairRecipe;
 import com.mojang.serialization.MapCodec;
 import com.mojang.serialization.JsonOps;
 import com.google.gson.JsonObject;

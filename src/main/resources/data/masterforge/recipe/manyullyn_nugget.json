@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "masterforge:manyullyn_ingot"
+  ],
+  "result": {
+    "id": "masterforge:manyullyn_nugget",
+    "count": 9
+  }
+}

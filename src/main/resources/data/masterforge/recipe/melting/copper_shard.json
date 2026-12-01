@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "masterforge:copper_shard",
+  "result": {
+    "id": "masterforge:molten_copper",
+    "amount": 72
+  },
+  "temperature": 397
+}

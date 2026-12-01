@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "S S",
+    "SSS",
+    "S S"
+  ],
+  "key": {
+    "S": "masterforge:stone_stick"
+  },
+  "result": {
+    "id": "masterforge:stone_ladder",
+    "count": 3
+  }
+}

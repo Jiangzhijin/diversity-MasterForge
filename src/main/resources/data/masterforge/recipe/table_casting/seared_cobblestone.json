@@ -1,0 +1,13 @@
+{
+  "type": "masterforge:table_casting",
+  "fluid": {
+    "ingredient": "masterforge:molten_seared_stone",
+    "amount": 216
+  },
+  "result": {
+    "id": "masterforge:seared_cobblestone"
+  },
+  "time": 91,
+  "mold": "minecraft:cobblestone",
+  "basin": true
+}

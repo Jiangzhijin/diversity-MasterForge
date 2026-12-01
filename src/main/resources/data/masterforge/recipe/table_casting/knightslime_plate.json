@@ -1,0 +1,13 @@
+{
+  "type": "masterforge:table_casting",
+  "mold": "masterforge:plate_cast",
+  "fluid": {
+    "ingredient": "masterforge:molten_knightslime",
+    "amount": 144
+  },
+  "result": {
+    "id": "masterforge:knightslime_plate"
+  },
+  "time": 43,
+  "consume_mold": false
+}

@@ -1,0 +1,13 @@
+{
+  "type": "masterforge:table_casting",
+  "mold": "masterforge:nugget_cast",
+  "fluid": {
+    "ingredient": "masterforge:molten_pigiron",
+    "amount": 16
+  },
+  "result": {
+    "id": "masterforge:pigiron_nugget"
+  },
+  "time": 27,
+  "consume_mold": false
+}

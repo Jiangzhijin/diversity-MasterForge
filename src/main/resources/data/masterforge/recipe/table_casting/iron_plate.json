@@ -1,0 +1,13 @@
+{
+  "type": "masterforge:table_casting",
+  "mold": "masterforge:plate_cast",
+  "fluid": {
+    "ingredient": "masterforge:molten_iron",
+    "amount": 144
+  },
+  "result": {
+    "id": "masterforge:iron_plate"
+  },
+  "time": 66,
+  "consume_mold": false
+}

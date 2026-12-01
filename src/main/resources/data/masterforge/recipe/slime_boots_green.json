@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "B B",
+    "C C"
+  ],
+  "key": {
+    "C": "masterforge:congealed_green_slime",
+    "B": "minecraft:slime_ball"
+  },
+  "result": {
+    "id": "masterforge:slime_boots_green"
+  },
+  "group": "masterforge:slime_boots"
+}

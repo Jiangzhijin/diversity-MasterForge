@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "AA"
+  ],
+  "key": {
+    "A": "masterforge:dried_brick"
+  },
+  "result": {
+    "id": "masterforge:dried_clay_brick_slab"
+  }
+}

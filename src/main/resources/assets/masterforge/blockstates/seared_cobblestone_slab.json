@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "masterforge:block/seared_cobblestone_slab"
+    },
+    "type=double": {
+      "model": "masterforge:block/seared_cobblestone"
+    },
+    "type=top": {
+      "model": "masterforge:block/seared_cobblestone_slab_top"
+    }
+  }
+}

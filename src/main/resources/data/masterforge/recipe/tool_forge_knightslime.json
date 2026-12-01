@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BBB",
+    "MTM",
+    "M M"
+  ],
+  "key": {
+    "B": "masterforge:seared_bricks",
+    "M": "masterforge:knightslime_block",
+    "T": "masterforge:tool_station"
+  },
+  "result": {
+    "id": "masterforge:tool_forge",
+    "components": {
+      "minecraft:block_state": {
+        "base": "knightslime"
+      }
+    }
+  }
+}

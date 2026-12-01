@@ -1,0 +1,9 @@
+{
+  "title": "book.masterforge.slime_islands.title",
+  "text": "book.masterforge.slime_islands.body",
+  "items": [
+    "masterforge:blue_slime_sapling",
+    "masterforge:purple_slime_bucket",
+    "masterforge:magma_slime_sapling"
+  ]
+}

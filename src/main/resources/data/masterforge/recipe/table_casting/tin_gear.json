@@ -1,0 +1,13 @@
+{
+  "type": "masterforge:table_casting",
+  "mold": "masterforge:gear_cast",
+  "fluid": {
+    "ingredient": "masterforge:molten_tin",
+    "amount": 576
+  },
+  "result": {
+    "id": "masterforge:tin_gear"
+  },
+  "time": 42,
+  "consume_mold": false
+}

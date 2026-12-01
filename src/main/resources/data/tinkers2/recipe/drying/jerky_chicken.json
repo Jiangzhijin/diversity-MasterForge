@@ -1,8 +1,0 @@
-{
-  "type": "tinkers2:drying",
-  "ingredient": "minecraft:chicken",
-  "result": {
-    "id": "tinkers2:jerky_chicken"
-  },
-  "time": 6000
-}

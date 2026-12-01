@@ -1,0 +1,13 @@
+{
+  "type": "masterforge:table_casting",
+  "mold": "masterforge:nugget_cast",
+  "fluid": {
+    "ingredient": "masterforge:molten_knightslime",
+    "amount": 16
+  },
+  "result": {
+    "id": "masterforge:knightslime_nugget"
+  },
+  "time": 26,
+  "consume_mold": false
+}

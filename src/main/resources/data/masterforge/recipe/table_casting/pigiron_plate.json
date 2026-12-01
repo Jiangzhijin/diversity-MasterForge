@@ -1,0 +1,13 @@
+{
+  "type": "masterforge:table_casting",
+  "mold": "masterforge:plate_cast",
+  "fluid": {
+    "ingredient": "masterforge:molten_pigiron",
+    "amount": 144
+  },
+  "result": {
+    "id": "masterforge:pigiron_plate"
+  },
+  "time": 51,
+  "consume_mold": false
+}

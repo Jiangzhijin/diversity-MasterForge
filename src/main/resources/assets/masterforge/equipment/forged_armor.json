@@ -1,0 +1,64 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_core",
+        "dyeable": {
+          "color_when_undyed": 12100498
+        }
+      },
+      {
+        "texture": "masterforge:forged_plate",
+        "dyeable": {
+          "color_when_undyed": 13160152
+        }
+      },
+      {
+        "texture": "masterforge:forged_trim",
+        "dyeable": {
+          "color_when_undyed": 7833246
+        }
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_core",
+        "dyeable": {
+          "color_when_undyed": 12100498
+        }
+      },
+      {
+        "texture": "masterforge:forged_plate",
+        "dyeable": {
+          "color_when_undyed": 13160152
+        }
+      },
+      {
+        "texture": "masterforge:forged_trim",
+        "dyeable": {
+          "color_when_undyed": 7833246
+        }
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_core",
+        "dyeable": {
+          "color_when_undyed": 12100498
+        }
+      },
+      {
+        "texture": "masterforge:forged_plate",
+        "dyeable": {
+          "color_when_undyed": 13160152
+        }
+      },
+      {
+        "texture": "masterforge:forged_trim",
+        "dyeable": {
+          "color_when_undyed": 7833246
+        }
+      }
+    ]
+  }
+}

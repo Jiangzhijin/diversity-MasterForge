@@ -1,9 +1,0 @@
-{
-  "type": "tinkers2:melting",
-  "ingredient": "minecraft:gold_nugget",
-  "result": {
-    "id": "tinkers2:molten_gold",
-    "amount": 16
-  },
-  "temperature": 358
-}

@@ -1,9 +1,0 @@
-{
-  "type": "tinkers2:melting",
-  "ingredient": "tinkers2:copper_shard",
-  "result": {
-    "id": "tinkers2:molten_copper",
-    "amount": 72
-  },
-  "temperature": 397
-}

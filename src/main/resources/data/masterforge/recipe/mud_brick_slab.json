@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "AAA"
+  ],
+  "key": {
+    "A": "masterforge:mud_bricks"
+  },
+  "result": {
+    "id": "masterforge:mud_brick_slab",
+    "count": 6
+  }
+}

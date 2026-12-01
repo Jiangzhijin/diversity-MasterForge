@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "masterforge:block/seared_paver_slab"
+    },
+    "type=double": {
+      "model": "masterforge:block/seared_paver"
+    },
+    "type=top": {
+      "model": "masterforge:block/seared_paver_slab_top"
+    }
+  }
+}

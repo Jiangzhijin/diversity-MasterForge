@@ -1,0 +1,13 @@
+{
+  "type": "masterforge:table_casting",
+  "fluid": {
+    "ingredient": "masterforge:molten_obsidian",
+    "amount": 288
+  },
+  "result": {
+    "id": "masterforge:obsidian_axe_head"
+  },
+  "time": 150,
+  "mold": "masterforge:axe_head_cast",
+  "consume_mold": false
+}

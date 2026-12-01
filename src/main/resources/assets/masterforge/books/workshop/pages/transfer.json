@@ -1,0 +1,8 @@
+{
+  "title": "book.masterforge.workshop.transfer.title",
+  "text": "book.masterforge.workshop.transfer.body",
+  "items": [
+    "masterforge:smeltery_drain",
+    "masterforge:fluid_channel"
+  ]
+}

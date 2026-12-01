@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "masterforge:item/material_parts/ominiworld/ae2/fluix_crystal/shovel_head"
+  }
+}

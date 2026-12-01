@@ -1,0 +1,37 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/basalt",
+        "dyeable": {
+          "color_when_undyed": 6314589
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/basalt_hardware"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/basalt",
+        "dyeable": {
+          "color_when_undyed": 6314589
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/basalt_hardware"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "masterforge:forged_materials/masterforge/basalt",
+        "dyeable": {
+          "color_when_undyed": 6314589
+        }
+      },
+      {
+        "texture": "masterforge:forged_materials/masterforge/basalt_hardware"
+      }
+    ]
+  }
+}

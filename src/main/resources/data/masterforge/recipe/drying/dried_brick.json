@@ -1,0 +1,8 @@
+{
+  "type": "masterforge:drying",
+  "ingredient": "minecraft:clay_ball",
+  "result": {
+    "id": "masterforge:dried_brick"
+  },
+  "time": 2400
+}

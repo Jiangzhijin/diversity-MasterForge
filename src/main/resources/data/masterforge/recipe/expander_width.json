@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " L ",
+    "PSP",
+    " L "
+  ],
+  "key": {
+    "L": "minecraft:lapis_lazuli",
+    "P": "minecraft:piston",
+    "S": "masterforge:blue_slimeball"
+  },
+  "result": {
+    "id": "masterforge:expander_width"
+  }
+}

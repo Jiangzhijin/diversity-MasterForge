@@ -1,0 +1,11 @@
+{
+  "title": "book.masterforge.metal_forms.title",
+  "text": "book.masterforge.metal_forms.body",
+  "items": [
+    "masterforge:nugget_cast",
+    "masterforge:plate_cast",
+    "masterforge:gear_cast",
+    "masterforge:iron_plate",
+    "masterforge:iron_gear"
+  ]
+}

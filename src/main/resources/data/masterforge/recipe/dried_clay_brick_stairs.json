@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "A  ",
+    "AA ",
+    "AAA"
+  ],
+  "key": {
+    "A": "masterforge:dried_clay_bricks"
+  },
+  "result": {
+    "id": "masterforge:dried_clay_brick_stairs",
+    "count": 4
+  }
+}

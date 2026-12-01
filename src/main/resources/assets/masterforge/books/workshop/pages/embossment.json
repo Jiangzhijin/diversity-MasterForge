@@ -1,0 +1,10 @@
+{
+  "title": "book.masterforge.embossment.title",
+  "text": "book.masterforge.embossment.body",
+  "items": [
+    "masterforge:green_slime_crystal",
+    "masterforge:blue_slime_crystal",
+    "masterforge:magma_slime_crystal",
+    "minecraft:gold_block"
+  ]
+}

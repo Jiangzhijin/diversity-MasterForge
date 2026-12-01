@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "masterforge:item/workshop_molds/bow_limb_clay_cast"
+  }
+}
