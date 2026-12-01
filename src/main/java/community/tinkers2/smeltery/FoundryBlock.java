@@ -116,7 +116,9 @@ public final class FoundryBlock extends BaseEntityBlock {
         if(level instanceof ServerLevel) {
             if(casting && level.getBlockEntity(pos) instanceof CastingEntity table) {
                 if(table.cooling() > 0) hint(player, "cooling");
-                else if(table.hasPendingFluid()) hint(player, "table_partial_fluid");
+                else if(table.hasPendingFluid()) {
+                    hint(player, table.needsFluidRecovery() ? "table_recover_fluid" : "table_partial_fluid");
+                }
                 else if(player.isShiftKeyDown() || table.hasResult()) {
                     ItemStack taken = table.take();
                     if(!taken.isEmpty()) player.getInventory().placeItemBackInInventory(taken, net.minecraft.util.Prediction.SERVER_ONLY);

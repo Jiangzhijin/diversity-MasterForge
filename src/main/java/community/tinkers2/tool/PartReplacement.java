@@ -41,12 +41,15 @@ public final class PartReplacement {
         }
         if(changed.equals(original)) return ItemStack.EMPTY;
         if(type.parts.size() == 2 && type != ToolType.BOLT) changed = type.composition(changed.head(), changed.handle(), changed.handle());
-        // Preserve absolute damage; reducing maximum durability must not destroy the tool.
         var modifiers = ToolModifiers.of(tool);
-        if(!modifiers.fits(tool, changed) || MaterialTraits.has(tool, changed, Material.FIREWOOD) && ToolModifiers.hasSilkTouch(tool)
-            || tool.getDamageValue() >= ((ModularTool)tool.getItem()).durability(tool, changed)) return ItemStack.EMPTY;
+        if(!modifiers.fits(tool, changed) || MaterialTraits.has(tool, changed, Material.FIREWOOD)
+            && ToolModifiers.hasSilkTouch(tool)) return ItemStack.EMPTY;
+
         ItemStack result = tool.copy();
         Tinkers2.applyComposition(result, changed);
+        double damageFraction = (double) tool.getDamageValue() / Math.max(1, tool.getMaxDamage());
+        int maxDamage = result.getMaxDamage();
+        result.setDamageValue((int) Math.clamp(Math.round(damageFraction * maxDamage), 0, maxDamage - 1L));
         return result;
     }
 }

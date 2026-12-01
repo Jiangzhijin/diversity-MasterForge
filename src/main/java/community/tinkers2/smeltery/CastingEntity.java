@@ -94,6 +94,8 @@ public final class CastingEntity extends BlockEntity {
         return recipeFluid.isEmpty() ? intake.getResource(0).toStack(intake.getAmountAsInt(0)) : recipeFluid;
     }
 
+    boolean needsFluidRecovery() { return cooling == 0 && hasPendingFluid() && targetVolume == 0; }
+
     public boolean hasPendingFluid() { return intake.getAmountAsInt(0) > 0; }
 
     public boolean canInteractWithFluidContainer() {
@@ -262,11 +264,15 @@ public final class CastingEntity extends BlockEntity {
         if(cooling == 0 && hasPendingFluid() && result.isEmpty()) {
             var resource = intake.getResource(0);
             var plan = planFor(resource);
-            if(plan == null) return;
-            if(intake.getAmountAsInt(0) == plan.volume()) startCasting(plan, resource, false);
-            else if(targetVolume != plan.volume()) {
-                targetVolume = plan.volume();
-                synchronize();
+            int stored = intake.getAmountAsInt(0);
+            if(plan != null && stored == plan.volume()) {
+                startCasting(plan, resource, false);
+            } else {
+                int reachableTarget = plan != null && stored < plan.volume() ? plan.volume() : 0;
+                if(targetVolume != reachableTarget) {
+                    targetVolume = reachableTarget;
+                    synchronize();
+                }
             }
             return;
         }

@@ -199,45 +199,7 @@ public final class ModularArmor extends Item {
     }
 
     public static final class Pattern extends Item {
-        private static final ResourceKey<EquipmentAsset> FORGED_ASSET = ResourceKey.create(EquipmentAssets.ROOT_ID,
-        Identifier.fromNamespaceAndPath(Tinkers2.MOD_ID, "forged_armor"));
-    private static final java.util.Set<String> PAINTED_MATERIALS = loadPaintedMaterials();
-    private final ArmorType type;
-
-    private static java.util.Set<String> loadPaintedMaterials() {
-        try (var stream = ModularArmor.class.getResourceAsStream("/toolforge-armor-materials.txt")) {
-            if (stream == null) return java.util.Set.of();
-            try (var reader = new java.io.BufferedReader(new java.io.InputStreamReader(stream, java.nio.charset.StandardCharsets.UTF_8))) {
-                return reader.lines().collect(java.util.stream.Collectors.toUnmodifiableSet());
-            }
-        } catch (java.io.IOException exception) {
-            throw new java.io.UncheckedIOException(exception);
-        }
-    }
-
-    private static ResourceKey<EquipmentAsset> assetFor(ItemStack stack) {
-        var parts = stack.get(Tinkers2.COMPOSITION.get());
-        if (parts == null || !PAINTED_MATERIALS.contains(parts.binding().id)) return FORGED_ASSET;
-        var material = parts.binding();
-        var path = material.fromPack() ? material.id.replace(':', '/') : "builtin/" + material.id;
-        return ResourceKey.create(EquipmentAssets.ROOT_ID, Identifier.fromNamespaceAndPath(Tinkers2.MOD_ID,
-            "forged_materials/" + path));
-    }
-
-    private static void updateEquipmentAsset(ItemStack stack) {
-        var equip = stack.get(DataComponents.EQUIPPABLE);
-        if (equip == null || equip.assetId().isEmpty()) return;
-        var previous = equip.assetId().get();
-        var id = previous.identifier();
-        if (!previous.equals(EquipmentAssets.LEATHER) && !previous.equals(FORGED_ASSET)
-                && !(id.getNamespace().equals(Tinkers2.MOD_ID) && id.getPath().startsWith("forged_materials/"))) return;
-        var target = assetFor(stack);
-        if (previous.equals(target)) return;
-        stack.set(DataComponents.EQUIPPABLE, new Equippable(equip.slot(), equip.equipSound(),
-            java.util.Optional.of(target), equip.cameraOverlay(), equip.allowedEntities(),
-            equip.dispensable(), equip.swappable(), equip.damageOnHurt(), equip.equipOnInteract(),
-            equip.canBeSheared(), equip.shearingSound()));
-    }
+        private final ArmorType type;
 
         public Pattern(Properties properties, ArmorType type) {
             super(properties);

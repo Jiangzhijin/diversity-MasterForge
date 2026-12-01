@@ -55,7 +55,8 @@ public record PackTrait(String name, String description, String trigger, String 
             .filter(trait -> trait.matchesDamage(event)).toList();
         int protection = applicable.stream().filter(trait -> trait.effect.equals("guard"))
             .mapToInt(PackTrait::strength).max().orElse(0);
-        if (protection > 0) event.setAmount(event.getAmount() * (1 - protection / 100F));
+        int boundedProtection = Math.clamp(protection, 0, 80);
+        if (boundedProtection > 0) event.setAmount(event.getAmount() * (1F - boundedProtection / 100F));
         var attacker = event.getSource().getEntity() instanceof LivingEntity entity ? entity : null;
         applicable.forEach(trait -> trait.apply(wearer, attacker));
     }

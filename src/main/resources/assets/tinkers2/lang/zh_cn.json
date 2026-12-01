@@ -1716,6 +1716,7 @@
   "tooltip.tinkers2.spaghetti_sauce": "甜菜根酱",
   "tooltip.tinkers2.spaghetti_meat": "熟肉配料",
   "jei.tinkers2.casting_time": "处理用时 %s 秒",
+  "smeltery.tinkers2.table_recover_fluid": "浇注配方已变更。请从侧面用流体容器或管道抽出剩余流体。",
   "smeltery.tinkers2.table_partial_fluid": "浇铸台还没注满。补齐液体，或排空后再取出原料。",
   "book.tinkers2.spaghetti.title": "妈妈的意大利面",
   "book.tinkers2.spaghetti.body": "先用小麦和鸡蛋做出硬面条，在浇铸台用三桶水浸泡，再挂到晾干架晾干，最后放进熔炉。成品可在工具装配台用小麦补充份数，也可加甜菜根汤和熟肉。",

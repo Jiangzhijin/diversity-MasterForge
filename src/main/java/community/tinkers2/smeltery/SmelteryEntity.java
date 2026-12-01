@@ -48,6 +48,7 @@ public final class SmelteryEntity extends BlockEntity {
     private static final ResourceKey<DamageType> MELTING_DAMAGE = ResourceKey.create(Registries.DAMAGE_TYPE,
         Identifier.fromNamespaceAndPath(Tinkers2.MOD_ID, "smeltery"));
     private RecipeMap lastAlloys;
+    private List<net.minecraft.world.item.crafting.RecipeHolder<Alloy>> orderedAlloys = List.of();
     private static final int ALLOY_VOLUME_PER_PULSE = 10;
     private boolean needsAlloyCheck = true;
     private final RecipeManager.CachedCheck<SingleRecipeInput, Melting> meltingRecipes = RecipeManager.createCheck(Tinkers2.MELTING_TYPE.get());
@@ -532,17 +533,30 @@ public final class SmelteryEntity extends BlockEntity {
     boolean alloy() {
         if(!(level instanceof ServerLevel server) || totalMb() == 0) return false;
         var recipes = server.getServer().getRecipeManager().recipeMap();
-        if(!needsAlloyCheck && recipes == lastAlloys) return false;
+        if(recipes != lastAlloys) {
+            var ordered = new java.util.ArrayList<>(recipes.byType(Tinkers2.ALLOY_TYPE.get()));
+            ordered.sort(java.util.Comparator
+                .<net.minecraft.world.item.crafting.RecipeHolder<Alloy>>comparingInt(
+                    holder -> holder.value().ingredients().size())
+                .reversed()
+                .thenComparing(holder -> holder.id().identifier().toString()));
+            orderedAlloys = List.copyOf(ordered);
+            lastAlloys = recipes;
+        } else if(!needsAlloyCheck) {
+            return false;
+        }
         needsAlloyCheck = false;
-        lastAlloys = recipes;
-        boolean changed = false;
-        for(var holder : recipes.byType(Tinkers2.ALLOY_TYPE.get())) {
+        int produced = 0;
+        for(var holder : orderedAlloys) {
             var recipe = holder.value();
-            for(int output = 0; output < ALLOY_VOLUME_PER_PULSE && recipe.apply(liquidTransfer); output += recipe.result().amount()) {
-                changed = true;
+            int batch = recipe.result().amount();
+            while(produced == 0 || batch <= ALLOY_VOLUME_PER_PULSE - produced) {
+                if(!recipe.apply(liquidTransfer)) break;
+                produced += batch;
+                if(produced >= ALLOY_VOLUME_PER_PULSE) return true;
             }
         }
-        return changed;
+        return produced > 0;
     }
 
     boolean drain(Metal metal, int count) {

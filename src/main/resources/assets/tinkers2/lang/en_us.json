@@ -1716,6 +1716,7 @@
   "tooltip.tinkers2.spaghetti_sauce": "Beetroot sauce",
   "tooltip.tinkers2.spaghetti_meat": "Cooked meat",
   "jei.tinkers2.casting_time": "Processing time %s s",
+  "smeltery.tinkers2.table_recover_fluid": "The casting recipe changed. Extract the remaining fluid from a side using a fluid container or pipe.",
   "smeltery.tinkers2.table_partial_fluid": "The casting table is partly filled. Add the rest or drain the liquid before removing the ingredient.",
   "book.tinkers2.spaghetti.title": "Mom’s Spaghetti",
   "book.tinkers2.spaghetti.body": "Make uncooked pasta with wheat and an egg. Soak it in the casting table with 3 buckets of water, dry it on the rack, and finish it in a furnace. Refill the dish with wheat at the tool station. Beetroot soup and cooked meat improve the meal.",

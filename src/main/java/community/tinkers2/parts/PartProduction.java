@@ -78,7 +78,12 @@ public final class PartProduction {
 
     public static int count(Kind kind, Stock stock) {
         int units = costUnits(kind);
-        return (units + stock.units() - 1) / stock.units();
+        int consumed = (units + stock.units() - 1) / stock.units();
+        // Offcuts must be representable by whole shards.
+        if(stock.material().structural() && (consumed * stock.units() - units) % UNITS_PER_SHARD != 0) {
+            consumed++;
+        }
+        return consumed;
     }
 
     public static Cut cut(Kind kind, ItemStack input) {
