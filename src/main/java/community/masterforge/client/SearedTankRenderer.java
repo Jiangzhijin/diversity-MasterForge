@@ -11,7 +11,10 @@ import net.minecraft.client.renderer.state.level.CameraRenderState;
 import net.minecraft.world.phys.Vec3;
 
 final class SearedTankRenderer implements BlockEntityRenderer<SearedTankEntity, SearedTankRenderer.State> {
-    static final class State extends BlockEntityRenderState { float fill; }
+    static final class State extends BlockEntityRenderState {
+        float fill;
+        MoltenGeometry.Appearance fuel;
+    }
 
     private final BlockEntityRendererProvider.Context context;
 
@@ -21,10 +24,12 @@ final class SearedTankRenderer implements BlockEntityRenderer<SearedTankEntity, 
 
     @Override public void extractRenderState(SearedTankEntity tank, State state, float tick, Vec3 camera, CrumblingOverlay overlay) {
         BlockEntityRenderer.super.extractRenderState(tank, state, tick, camera, overlay);
-        state.fill = (float) tank.amount() / SearedTankEntity.CAPACITY;
+        var fuel = tank.storedFuel();
+        state.fill = (float) fuel.getAmount() / SearedTankEntity.CAPACITY;
+        state.fuel = fuel.isEmpty() ? null : MoltenGeometry.appearance(context.sprites(), fuel);
     }
 
     @Override public void submit(State state, PoseStack pose, SubmitNodeCollector nodes, CameraRenderState camera) {
-        if(state.fill > 0F) MoltenGeometry.tankLava(pose, nodes, context.sprites(), 0.12F + 0.76F * state.fill);
+        if (state.fuel != null) MoltenGeometry.tankFuel(pose, nodes, state.fuel, 0.12F + 0.76F * state.fill);
     }
 }

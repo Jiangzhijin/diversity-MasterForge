@@ -135,7 +135,8 @@ final class SmelteryScreen extends AbstractContainerScreen<SmelteryMenu> {
             g.setTooltipForNextFrame(Component.translatable("gui.masterforge.smeltery.fuel", menu.fuel(), menu.fuelCapacity())
                 .append("\n").append(Component.translatable("gui.masterforge.smeltery.burn_ticks", menu.burnTicks()))
                 .append("\n").append(Component.translatable("gui.masterforge.smeltery.fuel_temperature",
-                    community.masterforge.smeltery.Melting.LAVA_TEMPERATURE)), mouseX, mouseY);
+                    community.masterforge.smeltery.Melting.LAVA_TEMPERATURE,
+                    community.masterforge.smeltery.Melting.BLAZING_BLOOD_TEMPERATURE)), mouseX, mouseY);
         }
     }
 

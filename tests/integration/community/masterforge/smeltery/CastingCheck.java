@@ -474,8 +474,16 @@ public final class CastingCheck {
         var cobaltBlock = MasterForge.COBALT_BLOCK_ITEM.get().getDefaultInstance();
         check(melting.stream().anyMatch(recipe -> recipe.value().accepts(cobaltBlock)
             && recipe.value().result().amount() == 1296), "storage block melt value");
-        int priorBurn = furnace.burnTicks();
         furnace.input().setItem(0, cobaltOre);
+        furnace.tickStructure(level, controller);
+        check(furnace.input().getItem(0).is(MasterForge.COBALT_ORE_ITEM.get())
+            && activeTank.amount() == FluidType.BUCKET_VOLUME, "cobalt ore accepted insufficient lava heat");
+        try (var tx = Transaction.openRoot()) {
+            check(activeTank.fluids().extract(0, FluidResource.of(Fluids.LAVA), 1000, tx) == 1000, "could not remove lava");
+            check(activeTank.fluids().insert(0, MoltenFluids.resource(Metal.BLAZING_BLOOD), 4000, tx) == 4000,
+                "could not supply blazing blood");
+            tx.commit();
+        }
         furnace.input().setItem(1, Items.GOLD_INGOT.getDefaultInstance());
         furnace.tickStructure(level, controller);
         check(furnace.input().getItem(0).isEmpty() && furnace.progress(0) > 0,
@@ -484,20 +492,18 @@ public final class CastingCheck {
         check(furnace.displayedInput(0).is(MasterForge.COBALT_ORE_ITEM.get()),
             "a different queued item replaced the active melting preview");
         furnace.input().removeItemNoUpdate(0);
-        check(furnace.progress(0) == 1296 && furnace.progress(1) == 372
+        check(furnace.progress(0) == 3840 && furnace.progress(1) == 372
             && furnace.displayedInput(1).is(Items.GOLD_INGOT), "original heating times for parallel cobalt and gold");
         furnace.tick();
-        int consumed = priorBurn == 0 ? SmelteryEntity.LAVA_PER_BURN : 0;
-        check(activeTank.amount() == FluidType.BUCKET_VOLUME - consumed
-            && furnace.burnTicks() == (priorBurn == 0 ? SmelteryEntity.TICKS_PER_BURN : priorBurn) - 1,
-            "heating two slots must use one shared tick of fuel");
+        check(activeTank.amount() == 4000 - SmelteryEntity.LAVA_PER_BURN,
+            "parallel charges did not share the available compatible fuel");
         var savedOre = furnace.saveWithFullMetadata(level.registryAccess());
         var resumedOre = (SmelteryEntity)BlockEntity.loadStatic(controller, furnace.getBlockState(),
             savedOre, level.registryAccess());
         resumedOre.setLevel(level);
         resumedOre.refreshStructure(level, controller);
         var inlet = resumedOre.liquids();
-        check(resumedOre.progress(0) == 1295
+        check(resumedOre.progress(0) == 3839
             && resumedOre.progress(1) == 371, "parallel progress lost on reload");
         int available = resumedOre.capacityMb() - 3 * MoltenFluids.INGOT;
         try(var tx = Transaction.openRoot()) {
@@ -505,7 +511,7 @@ public final class CastingCheck {
             check(accepted == available, "pipe insertion must reserve room for already heating ore");
         }
         check(resumedOre.totalMb() == 0, "aborted pipe insertion left a partial volume");
-        for(int tick = 0; tick < 1295; tick++) {
+        for(int tick = 0; tick < 3839; tick++) {
             furnace.tick();
             resumedOre.tick();
         }

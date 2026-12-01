@@ -74,15 +74,20 @@ final class MoltenGeometry {
     }
 
     static void tankLava(PoseStack pose, SubmitNodeCollector nodes, SpriteGetter sprites, float top) {
-        lava(pose, nodes, sprites, top);
         var texture = sprites.get(LAVA);
+        tankFuel(pose, nodes, new Appearance(texture, texture, 0xFFFFFFFF, false), top);
+    }
+
+    static void tankFuel(PoseStack pose, SubmitNodeCollector nodes, Appearance fuel, float top) {
         float min = 0.13F, max = 0.87F, bottom = 0.12F;
-        nodes.submitCustomGeometry(pose, RenderTypes.entityCutout(TextureAtlas.LOCATION_BLOCKS), (part, vertices) -> {
-            var out = texture.wrap(vertices);
-            side(part, out, min, min, max, min, bottom, top, 0xFFFFFFFF, 0, -1);
-            side(part, out, max, min, max, max, bottom, top, 0xFFFFFFFF, 1, 0);
-            side(part, out, max, max, min, max, bottom, top, 0xFFFFFFFF, 0, 1);
-            side(part, out, min, max, min, min, bottom, top, 0xFFFFFFFF, -1, 0);
+        rectangularSurface(pose, nodes, fuel, min, top, min, max - min, max - min);
+        nodes.submitCustomGeometry(pose, materialType(fuel.translucent()), (part, vertices) -> {
+            var out = fuel.still().wrap(vertices);
+            int color = fuel.color();
+            side(part, out, min, min, max, min, bottom, top, color, 0, -1);
+            side(part, out, max, min, max, max, bottom, top, color, 1, 0);
+            side(part, out, max, max, min, max, bottom, top, color, 0, 1);
+            side(part, out, min, max, min, min, bottom, top, color, -1, 0);
         });
     }
 

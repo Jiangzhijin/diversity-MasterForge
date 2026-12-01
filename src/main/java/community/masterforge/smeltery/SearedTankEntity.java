@@ -62,6 +62,10 @@ public final class SearedTankEntity extends BlockEntity {
     }
 
     public ResourceHandler<FluidResource> fluids() { return lava; }
+    public FluidStack storedFuel() {
+        return lava.getResource(0).toStack(amount());
+    }
+
     public int amount() { return lava.getAmountAsInt(0); }
 
     boolean burn(int cost) {
