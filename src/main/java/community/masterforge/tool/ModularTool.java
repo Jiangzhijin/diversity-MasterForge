@@ -255,6 +255,7 @@ public class ModularTool extends Item {
     @Override
     public <T extends LivingEntity> int damageItem(ItemStack stack, int amount, @org.jspecify.annotations.Nullable T entity, Consumer<ItemStack> onBroken) {
         if(stack.getOrDefault(MasterForge.BROKEN.get(), false)) return 0;
+        if (entity != null && entity.hasInfiniteMaterials()) return 0;
         if (type == ToolType.KATANA) amount *= 2;
         if (community.masterforge.power.PowerCell.pay(stack, amount)) return 0;
         int reinforced = ToolModifiers.of(stack).points(ToolModifiers.Upgrade.REINFORCED);
@@ -272,17 +273,8 @@ public class ModularTool extends Item {
         if(amount > 0 && entity != null && composition != null && MaterialTraits.head(stack, composition, Material.MANYULLYN)) {
             amount += MaterialTraits.effectLevel(entity, MasterForge.INSATIABLE) / 3;
         }
-        if (amount > 0) {
-            int shield = stack.getOrDefault(MasterForge.OVERSLIME.get(), 0);
-            int absorbed = Math.min(shield, amount);
-            if (absorbed > 0) {
-                int balance = shield - absorbed;
-                if (balance == 0) stack.remove(MasterForge.OVERSLIME.get());
-                else stack.set(MasterForge.OVERSLIME.get(), balance);
-                amount -= absorbed;
-                if (amount == 0) return 0;
-            }
-        }
+        amount = absorbOverslime(stack, amount);
+        if (amount == 0) return 0;
         int remaining = stack.getMaxDamage() - stack.getDamageValue();
         if(amount >= remaining) {
             stack.set(MasterForge.BROKEN.get(), true);
@@ -291,6 +283,16 @@ public class ModularTool extends Item {
             return Math.max(0, remaining - 1);
         }
         return amount;
+    }
+
+    static int absorbOverslime(ItemStack stack, int damage) {
+        if (damage <= 0) return damage;
+        int shield = stack.getOrDefault(MasterForge.OVERSLIME.get(), 0);
+        int absorbed = Math.min(shield, damage);
+        if (absorbed == 0) return damage;
+        if (absorbed == shield) stack.remove(MasterForge.OVERSLIME.get());
+        else stack.set(MasterForge.OVERSLIME.get(), shield - absorbed);
+        return damage - absorbed;
     }
 
     @Override

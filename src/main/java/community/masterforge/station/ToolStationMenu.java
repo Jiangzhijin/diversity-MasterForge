@@ -167,6 +167,8 @@ public final class ToolStationMenu extends AbstractContainerMenu {
         if(mode() != 0) {
             return named(AssemblyRecipe.assembleAtStation(crafting, ToolType.values()[mode() - 1]));
         }
+        ItemStack shielded = applyOverslime(contents);
+        if (!shielded.isEmpty()) return named(shielded);
         if (armorForge || contents.stream().anyMatch(stack -> stack.getItem() instanceof ModularArmor)) {
             var armor = ModularArmor.assemble(crafting);
             if (!armor.isEmpty()) return named(armor);
@@ -187,8 +189,6 @@ public final class ToolStationMenu extends AbstractContainerMenu {
         if(!embossed.isEmpty()) return named(embossed);
         ItemStack replaced = community.masterforge.tool.PartReplacement.assemble(crafting);
         if(!replaced.isEmpty()) return named(replaced);
-        ItemStack shielded = applyOverslime(contents);
-        if (!shielded.isEmpty()) return named(shielded);
         ItemStack upgraded = community.masterforge.tool.ToolModifiers.assemble(crafting);
         return named(upgraded.isEmpty() ? new RepairRecipe().assemble(crafting) : upgraded);
     }
@@ -196,10 +196,10 @@ public final class ToolStationMenu extends AbstractContainerMenu {
     private static ItemStack applyOverslime(java.util.List<ItemStack> inputs) {
         var items = inputs.stream().filter(stack -> !stack.isEmpty()).toList();
         if (items.size() != 2) return ItemStack.EMPTY;
-        var tool = items.getFirst().getItem() instanceof community.masterforge.tool.ModularTool
+        var tool = supportsOverslime(items.getFirst())
             ? items.getFirst() : items.getLast();
         var reagent = tool == items.getFirst() ? items.getLast() : items.getFirst();
-        if (!(tool.getItem() instanceof community.masterforge.tool.ModularTool)
+        if (!supportsOverslime(tool)
                 || !tool.has(MasterForge.COMPOSITION.get())
                 || tool.getOrDefault(MasterForge.BROKEN.get(), false)
                 || !reagent.is(net.minecraft.world.item.Items.SLIME_BALL)) return ItemStack.EMPTY;
@@ -208,6 +208,10 @@ public final class ToolStationMenu extends AbstractContainerMenu {
         var result = tool.copyWithCount(1);
         result.set(MasterForge.OVERSLIME.get(), Math.min(50, shield + 10));
         return result;
+    }
+
+    private static boolean supportsOverslime(ItemStack stack) {
+        return stack.getItem() instanceof community.masterforge.tool.ModularTool || stack.getItem() instanceof ModularArmor;
     }
 
     private ItemStack named(ItemStack stack) {

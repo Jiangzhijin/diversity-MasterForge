@@ -123,6 +123,9 @@ public final class ModularArmor extends Item {
         result.set(DataComponents.MAX_DAMAGE, 5 * armor.type.getDurability(durabilityGrade));
         result.set(MasterForge.ARMOR_DURABILITY_UPGRADED.get(), true);
         result.set(MasterForge.MODIFIERS.get(), ToolModifiers.of(shell));
+        if (reforge && shell.has(MasterForge.OVERSLIME.get())) {
+            result.set(MasterForge.OVERSLIME.get(), shell.get(MasterForge.OVERSLIME.get()));
+        }
         if (shell.getOrDefault(MasterForge.BROKEN.get(), false)) {
             result.set(MasterForge.BROKEN.get(), true);
         }
@@ -171,7 +174,9 @@ public final class ModularArmor extends Item {
     public <T extends net.minecraft.world.entity.LivingEntity> int damageItem(
             ItemStack stack, int amount, @org.jspecify.annotations.Nullable T entity, Consumer<ItemStack> onBroken) {
         if (stack.getOrDefault(MasterForge.BROKEN.get(), false)) return 0;
+        if (entity != null && entity.hasInfiniteMaterials()) return 0;
         var parts = stack.get(MasterForge.COMPOSITION.get());
+        if (parts != null) amount = ModularTool.absorbOverslime(stack, amount);
         int remaining = stack.getMaxDamage() - stack.getDamageValue();
         if (parts == null || amount <= 0 || amount < remaining) return amount;
         stack.set(MasterForge.BROKEN.get(), true);
