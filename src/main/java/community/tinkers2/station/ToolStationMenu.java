@@ -187,8 +187,27 @@ public final class ToolStationMenu extends AbstractContainerMenu {
         if(!embossed.isEmpty()) return named(embossed);
         ItemStack replaced = community.tinkers2.tool.PartReplacement.assemble(crafting);
         if(!replaced.isEmpty()) return named(replaced);
+        ItemStack shielded = applyOverslime(contents);
+        if (!shielded.isEmpty()) return named(shielded);
         ItemStack upgraded = community.tinkers2.tool.ToolModifiers.assemble(crafting);
         return named(upgraded.isEmpty() ? new RepairRecipe().assemble(crafting) : upgraded);
+    }
+
+    private static ItemStack applyOverslime(java.util.List<ItemStack> inputs) {
+        var items = inputs.stream().filter(stack -> !stack.isEmpty()).toList();
+        if (items.size() != 2) return ItemStack.EMPTY;
+        var tool = items.getFirst().getItem() instanceof community.tinkers2.tool.ModularTool
+            ? items.getFirst() : items.getLast();
+        var reagent = tool == items.getFirst() ? items.getLast() : items.getFirst();
+        if (!(tool.getItem() instanceof community.tinkers2.tool.ModularTool)
+                || !tool.has(Tinkers2.COMPOSITION.get())
+                || tool.getOrDefault(Tinkers2.BROKEN.get(), false)
+                || !reagent.is(net.minecraft.world.item.Items.SLIME_BALL)) return ItemStack.EMPTY;
+        int shield = tool.getOrDefault(Tinkers2.OVERSLIME.get(), 0);
+        if (shield >= 50) return ItemStack.EMPTY;
+        var result = tool.copyWithCount(1);
+        result.set(Tinkers2.OVERSLIME.get(), Math.min(50, shield + 10));
+        return result;
     }
 
     private ItemStack named(ItemStack stack) {

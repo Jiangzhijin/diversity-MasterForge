@@ -988,6 +988,9 @@ public final class Tinkers2 {
     public static final Supplier<DataComponentType<community.tinkers2.tool.AlienGrowth>> ALIEN_GROWTH =
         COMPONENTS.register("alien_growth", () -> DataComponentType.<community.tinkers2.tool.AlienGrowth>builder()
             .persistent(community.tinkers2.tool.AlienGrowth.CODEC).build());
+    public static final Supplier<DataComponentType<Integer>> OVERSLIME = COMPONENTS.register("overslime",
+        () -> DataComponentType.<Integer>builder().persistent(com.mojang.serialization.Codec.intRange(0, 50))
+            .networkSynchronized(ByteBufCodecs.VAR_INT).build());
     public static final Supplier<DataComponentType<Boolean>> BROKEN = COMPONENTS.register("broken",
         () -> DataComponentType.<Boolean>builder().persistent(com.mojang.serialization.Codec.BOOL)
             .networkSynchronized(ByteBufCodecs.BOOL).build());

@@ -84,16 +84,18 @@ public record FurnaceStructure(BlockPos center, BlockPos controller, List<BlockP
         return level.getBlockState(pos).is(SearedMasonry.FULL_BLOCKS);
     }
 
-    private static Check validate(Level level, BlockPos origin, int width, int depth, int requiredHeight) {
-        if(!level.hasChunkAt(origin.offset(-1, 0, -1)) || !level.hasChunkAt(origin.offset(width, 0, depth))) {
-            return new Check(null, Problem.WALL, origin, Integer.MAX_VALUE);
-        }
+    static boolean chunksLoaded(Level level, BlockPos origin, int width, int depth) {
         for (int cx = (origin.getX() - 1) >> 4; cx <= (origin.getX() + width) >> 4; cx++) {
             for (int cz = (origin.getZ() - 1) >> 4; cz <= (origin.getZ() + depth) >> 4; cz++) {
-                if (!level.hasChunkAt(new BlockPos(cx << 4, origin.getY(), cz << 4))) {
-                    return new Check(null, Problem.WALL, origin, Integer.MAX_VALUE);
-                }
+                if (!level.hasChunkAt(new BlockPos(cx << 4, origin.getY(), cz << 4))) return false;
             }
+        }
+        return true;
+    }
+
+    private static Check validate(Level level, BlockPos origin, int width, int depth, int requiredHeight) {
+        if (!chunksLoaded(level, origin, width, depth)) {
+            return new Check(null, Problem.WALL, origin, Integer.MAX_VALUE);
         }
         BlockPos controller = null;
         List<BlockPos> tanks = new ArrayList<>();

@@ -272,6 +272,17 @@ public class ModularTool extends Item {
         if(amount > 0 && entity != null && composition != null && MaterialTraits.head(stack, composition, Material.MANYULLYN)) {
             amount += MaterialTraits.effectLevel(entity, Tinkers2.INSATIABLE) / 3;
         }
+        if (amount > 0) {
+            int shield = stack.getOrDefault(Tinkers2.OVERSLIME.get(), 0);
+            int absorbed = Math.min(shield, amount);
+            if (absorbed > 0) {
+                int balance = shield - absorbed;
+                if (balance == 0) stack.remove(Tinkers2.OVERSLIME.get());
+                else stack.set(Tinkers2.OVERSLIME.get(), balance);
+                amount -= absorbed;
+                if (amount == 0) return 0;
+            }
+        }
         int remaining = stack.getMaxDamage() - stack.getDamageValue();
         if(amount >= remaining) {
             stack.set(Tinkers2.BROKEN.get(), true);

@@ -454,9 +454,10 @@ public final class MaterialTraits {
             if(recipe.isEmpty()) continue;
             var smelted = recipe.get().value().assemble(input);
             if(smelted.isEmpty()) continue;
-            smelted.setCount(drop.getItem().getCount());
+            int inputCount = drop.getItem().getCount();
+            smelted.setCount(inputCount);
             drop.setItem(smelted);
-            float experience = recipe.get().value().experience();
+            float experience = recipe.get().value().experience() * inputCount;
             xp += (int)experience;
             if(level.getRandom().nextFloat() < experience % 1) xp++;
         }

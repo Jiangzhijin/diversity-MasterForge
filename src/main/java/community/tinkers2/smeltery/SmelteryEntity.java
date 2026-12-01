@@ -214,7 +214,7 @@ public final class SmelteryEntity extends BlockEntity {
 
     void tickStructure(net.minecraft.world.level.Level world, BlockPos pos) {
         long time = world.getGameTime();
-        if(time >= nextStructureCheck) {
+        if(time >= nextStructureCheck || (center != null && !FurnaceStructure.chunksLoaded(world, center, width, depth))) {
             nextStructureCheck = time + (width * depth > 49 ? 40 : 10);
             refreshStructure(world, pos);
         }
