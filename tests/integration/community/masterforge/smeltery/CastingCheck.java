@@ -101,7 +101,7 @@ public final class CastingCheck {
         fillTank(storage, FluidType.BUCKET_VOLUME);
         check(table.place(MasterForge.part(Material.WOOD, Kind.HEAD)), "sample insertion");
         check(!pour(level, outlet), "poured without metal");
-        melt(furnace, Metal.GOLD, 2);
+        melt(furnace, Metal.GOLD, 1);
         check(storage.amount() == FluidType.BUCKET_VOLUME - SmelteryEntity.LAVA_PER_BURN, "melting did not draw tank lava");
         level.setBlockAndUpdate(center.south(2), Blocks.AIR.defaultBlockState());
         check(!pour(level, outlet), "damaged structure poured");
@@ -113,7 +113,7 @@ public final class CastingCheck {
         check(!pour(level, outlet) && table.take().isEmpty(), "cooling did not lock");
         var restored = (CastingEntity) BlockEntity.loadStatic(vessel, table.getBlockState(),
             table.saveWithFullMetadata(level.registryAccess()), level.registryAccess());
-        check(restored != null && restored.cooling() == 65 && restored.streaming(), "stream was not persisted");
+        check(restored != null && restored.cooling() == 44 && restored.streaming(), "stream was not persisted");
         for(int i = 0; i < 20; i++) table.tick();
         check(!table.streaming() && table.liquid() == Metal.GOLD, "stream did not end before cooling");
         finish(table);
@@ -178,7 +178,7 @@ public final class CastingCheck {
         check(table.take().is(cast.getItem()), "bronze casting consumed reusable cast");
         fillTank(storage, FluidType.BUCKET_VOLUME);
         check(table.place(MasterForge.part(Material.STONE, Kind.LARGE_PLATE)), "large plate sample placement");
-        melt(furnace, Metal.GOLD, 2);
+        melt(furnace, Metal.GOLD, 1);
         furnace.select(Metal.GOLD);
         check(pour(level, outlet), "could not make large plate mold");
         finish(table);
@@ -193,7 +193,7 @@ public final class CastingCheck {
         check(table.take().is(MasterForge.part(Material.IRON, Kind.LARGE_PLATE).getItem())
             && table.take().is(plateCast.getItem()), "large plate or cast was lost");
         fillTank(storage, FluidType.BUCKET_VOLUME);
-        melt(furnace, Metal.GOLD, 2);
+        melt(furnace, Metal.GOLD, 1);
         check(table.place(new net.minecraft.world.item.ItemStack(Items.COPPER_INGOT)), "ingot sample placement");
         furnace.select(Metal.BRONZE);
         check(!pour(level, outlet), "non-gold liquid made ingot cast");

@@ -3,10 +3,10 @@
   "mold": "#masterforge:cast_template/gear",
   "fluid": {
     "ingredient": "masterforge:molten_gold",
-    "amount": 288
+    "amount": 144
   },
   "result": {
     "id": "masterforge:gear_cast"
   },
-  "time": 65
+  "time": 44
 }

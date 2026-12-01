@@ -37,7 +37,7 @@ public final class MetalFormCheck {
             "iron plate bootstrap missing");
         for(var form : forms) {
             check(table.place(form.template().getDefaultInstance()), "template refused: " + form.name());
-            check(insert(fill, gold, 1000) == 288, "gold template did not cap at 288 mB");
+            check(insert(fill, gold, 1000) == 144, "gold template did not cap at one ingot");
             finish(table);
             var goldCast = table.take();
             check(goldCast.is(form.cast()) && table.take().isEmpty(), "template did not create exactly one cast and consume master");
@@ -55,6 +55,10 @@ public final class MetalFormCheck {
             check(recipes.getRecipeFor(MasterForge.MELTING_TYPE.get(), product, level).orElseThrow().value().result().amount() == form.volume(),
                 "remelting did not conserve metal volume for " + form.name());
         }
+        check(table.place(Items.DIAMOND.getDefaultInstance()), "gem template refused diamond");
+        check(insert(fill, gold, 1000) == 144, "gem template did not cap at one ingot");
+        finish(table);
+        check(table.take().is(MasterForge.GEM_CAST.get()) && table.take().isEmpty(), "gem cast did not consume the template");
         System.out.println("METAL_FORMS_CHECK_PASSED: gold masters, exact 16/144/576 mB, reusable molds and conserved remelting");
     }
 

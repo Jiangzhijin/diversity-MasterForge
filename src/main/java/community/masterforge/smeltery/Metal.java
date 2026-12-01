@@ -121,8 +121,7 @@ public enum Metal implements net.minecraft.util.StringRepresentable {
 
     public int castMetalVolume() {
         return switch(this) {
-            case GOLD -> MoltenFluids.INGOT * 2;
-            case ALUBRASS -> MoltenFluids.INGOT;
+            case GOLD, ALUBRASS -> MoltenFluids.INGOT;
             default -> 0;
         };
     }
