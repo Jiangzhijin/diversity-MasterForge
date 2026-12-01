@@ -2197,5 +2197,7 @@
   "block.masterforge.molten_blazing_blood": "熔融烈焰血",
   "item.masterforge.molten_blazing_blood_bucket": "烈焰血桶",
   "tooltip.masterforge.overslime_charge": "过量黏液护盾：%s / %s",
-  "tooltip.masterforge.armor_broken": "已损坏，使用工位修复以恢复防护"
+  "tooltip.masterforge.armor_broken": "已损坏，使用工位修复以恢复防护",
+  "item.masterforge.blank_gold_cast": "空白金铸模",
+  "item.masterforge.blaze_head": "烈焰人头颅"
 }

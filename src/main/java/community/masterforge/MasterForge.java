@@ -1125,6 +1125,8 @@ public final class MasterForge {
     // TEXTURE_REWORK[masterforge:ingot_cast]: revise the gold ingot mold sprite.
     public static final DeferredItem<Item> INGOT_CAST = ITEMS.registerItem("ingot_cast", properties -> new Item(properties.stacksTo(1)));
     // TEXTURE_REWORK[masterforge:gem_cast]: review the gem recess alongside ingot molds.
+    public static final DeferredItem<Item> BLANK_GOLD_CAST = ITEMS.registerSimpleItem("blank_gold_cast");
+    public static final DeferredItem<Item> BLAZE_HEAD = ITEMS.registerSimpleItem("blaze_head");
     public static final DeferredItem<Item> GEM_CAST = ITEMS.registerItem("gem_cast", properties -> new Item(properties.stacksTo(1)));
     // TEXTURE_REWORK[masterforge:copper_head]: revise copper pickaxe head.
     // TEXTURE_REWORK[masterforge:copper_handle]: revise copper handle.
@@ -1908,6 +1910,8 @@ public final class MasterForge {
                 output.accept(FAUCET_ITEM.get());
                 output.accept(INGOT_CAST.get());
                 output.accept(GEM_CAST.get());
+                output.accept(BLANK_GOLD_CAST.get());
+                output.accept(BLAZE_HEAD.get());
                 output.accept(REINFORCEMENT.get());
                 output.accept(NECROTIC_BONE.get());
                 output.accept(SILKY_CLOTH.get());

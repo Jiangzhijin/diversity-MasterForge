@@ -1,0 +1,11 @@
+{
+  "type": "masterforge:table_casting",
+  "fluid": {
+    "ingredient": "masterforge:molten_gold",
+    "amount": 144
+  },
+  "result": {
+    "id": "masterforge:blank_gold_cast"
+  },
+  "time": 44
+}

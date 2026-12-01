@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "masterforge:blank_gold_cast",
+  "result": {
+    "id": "masterforge:molten_gold",
+    "amount": 144
+  },
+  "temperature": 0
+}

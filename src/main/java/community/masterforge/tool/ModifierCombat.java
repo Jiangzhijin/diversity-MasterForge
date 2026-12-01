@@ -74,6 +74,7 @@ final class ModifierCombat {
         var head = type == EntityTypes.SKELETON ? net.minecraft.world.item.Items.SKELETON_SKULL
             : type == EntityTypes.WITHER_SKELETON ? net.minecraft.world.item.Items.WITHER_SKELETON_SKULL
             : type == EntityTypes.ZOMBIE ? net.minecraft.world.item.Items.ZOMBIE_HEAD
+            : type == EntityTypes.BLAZE ? MasterForge.BLAZE_HEAD.get()
             : type == EntityTypes.CREEPER ? net.minecraft.world.item.Items.CREEPER_HEAD
             : target instanceof net.minecraft.server.level.ServerPlayer ? net.minecraft.world.item.Items.PLAYER_HEAD : null;
         if(head == null) return ItemStack.EMPTY;

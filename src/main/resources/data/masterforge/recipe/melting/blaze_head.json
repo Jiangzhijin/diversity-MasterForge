@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "masterforge:blaze_head",
+  "result": {
+    "id": "masterforge:molten_blazing_blood",
+    "amount": 100
+  },
+  "temperature": 1000
+}
