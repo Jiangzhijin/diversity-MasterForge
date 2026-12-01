@@ -52,6 +52,7 @@ final class ProductionCategory implements IRecipeCategory<ProductionCategory.Ent
         }
     }
 
+    static final IRecipeType<Entry> ARMOR = IRecipeType.create(Tinkers2.MOD_ID, "armor_forge", Entry.class);
     static final IRecipeType<Entry> UPGRADE = IRecipeType.create(Tinkers2.MOD_ID, "tool_upgrade", Entry.class);
     static final IRecipeType<Entry> MELTING = IRecipeType.create(Tinkers2.MOD_ID, "melting", Entry.class);
     static final IRecipeType<Entry> ALLOY = IRecipeType.create(Tinkers2.MOD_ID, "alloying", Entry.class);
@@ -88,7 +89,7 @@ final class ProductionCategory implements IRecipeCategory<ProductionCategory.Ent
     @Override public IRecipeType<Entry> getRecipeType() { return type; }
     @Override public Component getTitle() { return Component.translatable(title); }
     @Override public int getWidth() { return 146; }
-    @Override public int getHeight() { return stencil ? 28 : 51; }
+    @Override public int getHeight() { return stencil ? 28 : type == ALLOY ? 68 : 51; }
     @Override public IDrawable getIcon() { return icon; }
     @Override public Identifier getIdentifier(Entry entry) { return entry.id(); }
 
@@ -104,9 +105,9 @@ final class ProductionCategory implements IRecipeCategory<ProductionCategory.Ent
         }
         if(entry.liquids().size() > 1) {
             for(int i = 0; i < entry.liquids().size(); i++) {
-                fluidSlot(builder.addInputSlot(9 + i * 20, 5).setStandardSlotBackground(), entry.liquids().get(i));
+                fluidSlot(builder.addInputSlot(9 + (i % 4) * 20, 5 + (i / 4) * 20).setStandardSlotBackground(), entry.liquids().get(i));
             }
-            fluidSlot(builder.addOutputSlot(102, 5).setOutputSlotBackground(), entry.liquidResult());
+            fluidSlot(builder.addOutputSlot(116, 5).setOutputSlotBackground(), entry.liquidResult());
             builder.addInvisibleIngredients(RecipeIngredientRole.INPUT).add(entry.template()).addItemStacks(entry.materials());
             builder.addInvisibleIngredients(RecipeIngredientRole.OUTPUT).add(entry.result());
             return;
@@ -136,6 +137,12 @@ final class ProductionCategory implements IRecipeCategory<ProductionCategory.Ent
     @Override public void draw(Entry entry, IRecipeSlotsView slots, GuiGraphicsExtractor graphics, double mx, double my) {
         if(!entry.required().isEmpty()) {
             arrow.draw(graphics, 85, 14);
+            return;
+        }
+        if (entry.liquids().size() > 1) {
+            arrow.draw(graphics, 88, 4);
+            if (note != null) graphics.textWithWordWrap(Minecraft.getInstance().font, Component.translatable(note),
+                5, entry.liquids().size() > 4 ? 45 : 29, 136, 0xFF404040, false);
             return;
         }
         arrow.draw(graphics, entry.catalyst().isEmpty() ? 67 : 78, 4);

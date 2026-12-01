@@ -63,6 +63,8 @@ public final class CommunityJeiPlugin implements IModPlugin {
                 "jei.tinkers2.basin_title", "jei.tinkers2.basin_note"),
             new ProductionCategory(gui, ProductionCategory.UPGRADE, Tinkers2.TOOL_STATION_ITEM.get(),
                 "jei.tinkers2.upgrades", "jei.tinkers2.upgrades_note"),
+            new ProductionCategory(gui, ProductionCategory.ARMOR, Tinkers2.ARMOR_FORGE_ITEM.get(),
+                "block.tinkers2.armor_forge", null),
             new ToolAssemblyCategory(gui, false), new ToolAssemblyCategory(gui, true), new DryingCategory(gui), new TableCastingCategory(gui, false), new TableCastingCategory(gui, true),
             new ProductionCategory(gui, ProductionCategory.MELTING, Tinkers2.SMELTERY_CONTROLLER_ITEM.get(),
                 "jei.tinkers2.melting_title", "jei.tinkers2.melting_note"),
@@ -92,6 +94,8 @@ public final class CommunityJeiPlugin implements IModPlugin {
         registration.addCraftingStation(ProductionCategory.BASIN, Tinkers2.CASTING_BASIN_ITEM.get(), Tinkers2.FAUCET_ITEM.get());
         registration.addCraftingStation(ProductionCategory.CAST_MAKE, Tinkers2.CASTING_TABLE_ITEM.get(), Tinkers2.SMELTERY_CONTROLLER_ITEM.get());
         registration.addCraftingStation(ProductionCategory.CAST_USE, Tinkers2.CASTING_TABLE_ITEM.get(), Tinkers2.SMELTERY_CONTROLLER_ITEM.get());
+        registration.addCraftingStation(ProductionCategory.ARMOR, Tinkers2.ARMOR_FORGE_ITEM.get());
+        registration.addCraftingStation(ProductionCategory.UPGRADE, Tinkers2.ARMOR_FORGE_ITEM.get());
         registration.addCraftingStation(ProductionCategory.STENCIL, Tinkers2.STENCIL_TABLE_ITEM.get());
         registration.addCraftingStation(ProductionCategory.BUILDER, Tinkers2.PART_BUILDER_ITEM.get());
     }
@@ -239,6 +243,17 @@ public final class CommunityJeiPlugin implements IModPlugin {
         }
         BuiltInRegistries.ITEM.getTagOrEmpty(ItemTags.LOGS).forEach(item -> candidates.add(new ItemStack(item)));
         candidates.add(new ItemStack(Items.STICK));
+        var level = net.minecraft.client.Minecraft.getInstance().level;
+        var registries = level == null ? null : level.registryAccess();
+        if (registries != null) {
+            registries.lookupOrThrow(community.tinkers2.tool.PackMaterial.KEY).listElements().forEach(entry -> {
+                var material = Material.fromPack(entry.key().identifier(), entry.value());
+                if (PartProduction.availableForBuilder(material)) {
+                    entry.value().ingredient().items().map(ItemStack::new).forEach(candidates::add);
+                    if (material.structural()) candidates.add(Tinkers2.part(material, Kind.SHARD));
+                }
+            });
+        }
         for(Kind kind : Kind.values()) {
             if(!kind.patternable()) continue;
             var pattern = Tinkers2.pattern(kind);
@@ -247,18 +262,21 @@ public final class CommunityJeiPlugin implements IModPlugin {
             // Group ingredients only when they yield the same part and the same offcut.
             var options = new java.util.LinkedHashMap<ProductionKey, List<ItemStack>>();
             for(ItemStack candidate : candidates) {
-                PartProduction.Stock stock = PartProduction.stock(kind, candidate);
+                PartProduction.Stock stock = registries == null ? PartProduction.stock(kind, candidate)
+                    : PartProduction.stock(registries, kind, candidate);
                 if(stock == null) continue;
                 ItemStack ingredient = candidate.copyWithCount(PartProduction.count(kind, stock));
-                PartProduction.Cut cut = PartProduction.cut(kind, ingredient);
+                PartProduction.Cut cut = registries == null ? PartProduction.cut(kind, ingredient)
+                    : PartProduction.cut(registries, kind, ingredient);
+                if (cut == null || ingredient.getCount() > ingredient.getMaxStackSize()) continue;
                 var key = new ProductionKey(stock.material(), cut.offcuts());
                 options.computeIfAbsent(key, unused -> new ArrayList<>()).add(ingredient);
             }
             options.forEach((key, inputs) -> {
                 var offcut = key.offcuts() == 0 ? ItemStack.EMPTY : Tinkers2.part(key.material(), Kind.SHARD).copyWithCount(key.offcuts());
-                parts.add(new ProductionCategory.Entry(id("part_builder/" + key.material().id + "_" + kind.id() + "_" + key.offcuts()),
+                parts.add(new ProductionCategory.Entry(id("part_builder/" + key.material().id.replace(':', '/') + "_" + kind.id() + "_" + key.offcuts()),
                     pattern, inputs, Tinkers2.part(key.material(), kind), offcut));
-                parts.add(new ProductionCategory.Entry(id("direct_part/" + key.material().id + "_" + kind.id() + "_" + key.offcuts()),
+                parts.add(new ProductionCategory.Entry(id("direct_part/" + key.material().id.replace(':', '/') + "_" + kind.id() + "_" + key.offcuts()),
                     blank, inputs, Tinkers2.part(key.material(), kind), offcut));
             });
         }
@@ -309,6 +327,23 @@ public final class CommunityJeiPlugin implements IModPlugin {
                 }
             }
         }
+        var armorRecipes = new ArrayList<ProductionCategory.Entry>();
+        for (int slot = 0; slot < 4; slot++) {
+            var pattern = Tinkers2.armorPattern(slot);
+            var components = List.of(Tinkers2.part(Material.IRON, Kind.ARMOR_CORE),
+                Tinkers2.part(Material.IRON, Kind.ARMOR_PLATE), Tinkers2.part(Material.WOOD, Kind.ARMOR_LINING));
+            var armor = community.tinkers2.tool.ModularArmor.assembleAtStation(CraftingInput.of(3, 1, components), slot);
+            if (armor.isEmpty()) continue;
+            armorRecipes.add(new ProductionCategory.Entry(id("armor/assembly/" + slot), pattern,
+                List.of(components.getFirst()), armor, ItemStack.EMPTY).requiring(components.subList(1, 3)));
+            var star = Items.NETHER_STAR.getDefaultInstance();
+            var soulbound = community.tinkers2.tool.ModularArmor.applySoulbound(CraftingInput.of(2, 1, List.of(armor, star)));
+            if (!soulbound.isEmpty()) {
+                examples.add(new ProductionCategory.Entry(id("armor/soulbound/" + slot), armor,
+                    List.of(star), soulbound, ItemStack.EMPTY));
+            }
+        }
+        registration.addRecipes(ProductionCategory.ARMOR, armorRecipes);
         registration.addRecipes(ProductionCategory.UPGRADE, examples);
         registration.addItemStackInfo(Tinkers2.MENDING_MOSS.get().getDefaultInstance(),
             Component.translatable("jei.tinkers2.mending_moss"));
