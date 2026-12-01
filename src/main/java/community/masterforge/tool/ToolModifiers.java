@@ -289,10 +289,16 @@ public record ToolModifiers(Map<Upgrade, Integer> progress) {
             + Integer.signum(points(Upgrade.BLASTING));
         return used() <= totalSlots(stack, composition)
             && usedAbilities() <= Math.max(baseAbilities(stack), of(stack).usedAbilities())
+            && damageModifierTypes() <= Math.max(1, of(stack).damageModifierTypes())
             && exclusive <= 1
             && (exclusive == 0 || !traits.has(Material.SPONGE))
             && (!traits.has(Material.FIREWOOD) || !traits.has(Material.SPONGE)
                 && points(Upgrade.SILKTOUCH) == 0 && points(Upgrade.BLASTING) == 0);
+    }
+
+    private int damageModifierTypes() {
+        return Integer.signum(points(Upgrade.SHARPNESS)) + Integer.signum(points(Upgrade.SMITE))
+            + Integer.signum(points(Upgrade.BANE));
     }
 
     boolean enchantmentsCompatible(ItemStack tool) {

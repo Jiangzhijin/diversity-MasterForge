@@ -112,7 +112,8 @@ public final class ModularArmor extends Item {
         }
 
         var result = armor.getDefaultInstance();
-        result.set(MasterForge.COMPOSITION.get(), new ToolComposition(core, lining, plate, java.util.Optional.empty()));
+        var composition = new ToolComposition(core, lining, plate, java.util.Optional.empty());
+        result.set(MasterForge.COMPOSITION.get(), composition);
         result.set(DataComponents.DYED_COLOR, new DyedItemColor(plate.color));
         updateEquipmentAsset(result);
         int durabilityGrade = Math.max(8, Math.round(
@@ -126,9 +127,9 @@ public final class ModularArmor extends Item {
         if (reforge && shell.has(MasterForge.ARMOR_VISION.get())) {
             result.set(MasterForge.ARMOR_VISION.get(), shell.get(MasterForge.ARMOR_VISION.get()));
         }
-        if (reforge && shell.has(MasterForge.OVERSLIME.get())) {
-            result.set(MasterForge.OVERSLIME.get(), shell.get(MasterForge.OVERSLIME.get()));
-        }
+        int shield = reforge ? Math.min(shell.getOrDefault(MasterForge.OVERSLIME.get(), 0), composition.overslimeCapacity())
+            : composition.startingOverslime();
+        if (shield > 0) result.set(MasterForge.OVERSLIME.get(), shield);
         if (shell.getOrDefault(MasterForge.BROKEN.get(), false)) {
             result.set(MasterForge.BROKEN.get(), true);
         }

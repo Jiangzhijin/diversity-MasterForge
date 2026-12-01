@@ -132,7 +132,10 @@ public final class MaterialTraits {
         if(traits.has(Material.FIREWOOD)) output.accept(tooltip("autosmelt"));
         if(traits.has(Material.PIGIRON)) output.accept(tooltip("tasty"));
         if(traits.head(Material.PIGIRON)) output.accept(tooltip("baconlicious"));
-        if(traits.has(Material.KNIGHTSLIME)) output.accept(tooltip("unnatural"));
+        if(traits.has(Material.KNIGHTSLIME)) {
+            output.accept(tooltip("unnatural"));
+            output.accept(tooltip("duritae"));
+        }
         if(traits.head(Material.KNIGHTSLIME)) output.accept(tooltip("crumbling"));
         if(traits.has(Material.OBSIDIAN)) output.accept(tooltip("duritos"));
         if(traits.has(Material.PRISMARINE)) output.accept(tooltip("aquadynamic"));

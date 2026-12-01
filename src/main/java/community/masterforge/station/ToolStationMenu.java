@@ -206,9 +206,10 @@ public final class ToolStationMenu extends AbstractContainerMenu {
                 || tool.getOrDefault(MasterForge.BROKEN.get(), false)
                 || !reagent.is(net.minecraft.world.item.Items.SLIME_BALL)) return ItemStack.EMPTY;
         int shield = tool.getOrDefault(MasterForge.OVERSLIME.get(), 0);
-        if (shield >= 50) return ItemStack.EMPTY;
+        int capacity = tool.get(MasterForge.COMPOSITION.get()).overslimeCapacity();
+        if (shield >= capacity) return ItemStack.EMPTY;
         var result = tool.copyWithCount(1);
-        result.set(MasterForge.OVERSLIME.get(), Math.min(50, shield + 10));
+        result.set(MasterForge.OVERSLIME.get(), Math.min(capacity, shield + 10));
         return result;
     }
 

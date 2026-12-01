@@ -998,7 +998,7 @@ public final class MasterForge {
         COMPONENTS.register("alien_growth", () -> DataComponentType.<community.masterforge.tool.AlienGrowth>builder()
             .persistent(community.masterforge.tool.AlienGrowth.CODEC).build());
     public static final Supplier<DataComponentType<Integer>> OVERSLIME = COMPONENTS.register("overslime",
-        () -> DataComponentType.<Integer>builder().persistent(com.mojang.serialization.Codec.intRange(0, 50))
+        () -> DataComponentType.<Integer>builder().persistent(com.mojang.serialization.Codec.intRange(0, ToolComposition.MAX_OVERSLIME))
             .networkSynchronized(ByteBufCodecs.VAR_INT).build());
     public static final Supplier<DataComponentType<Boolean>> ARMOR_VISION = COMPONENTS.register("armor_vision",
         () -> DataComponentType.<Boolean>builder().persistent(com.mojang.serialization.Codec.BOOL)
@@ -1780,6 +1780,8 @@ public final class MasterForge {
     public static ItemStack createTool(ToolComposition composition, ToolType type) {
         ItemStack stack = toolItem(type).getDefaultInstance();
         applyComposition(stack, composition);
+        int startingShield = composition.startingOverslime();
+        if (startingShield > 0) stack.set(OVERSLIME.get(), startingShield);
         stack.set(DataComponents.DAMAGE, 0);
         return stack;
     }
@@ -1787,6 +1789,8 @@ public final class MasterForge {
     public static void applyComposition(ItemStack stack, ToolComposition composition) {
         ModularTool tool = (ModularTool) stack.getItem();
         stack.set(COMPOSITION.get(), composition);
+        int shield = stack.getOrDefault(OVERSLIME.get(), 0);
+        if (shield > composition.overslimeCapacity()) stack.set(OVERSLIME.get(), composition.overslimeCapacity());
         stack.set(DataComponents.ITEM_MODEL, Identifier.fromNamespaceAndPath(MOD_ID, tool.type.id));
         var modifiers = ToolModifiers.of(stack);
         stack.set(DataComponents.MAX_DAMAGE, tool.durability(stack, composition));

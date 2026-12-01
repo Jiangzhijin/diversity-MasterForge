@@ -265,6 +265,8 @@ public class ModularTool extends Item {
             float wear = 0.75F * stack.getDamageValue() / stack.getMaxDamage();
             if(java.util.concurrent.ThreadLocalRandom.current().nextFloat() < wear * wear * wear) amount -= Math.max(1, amount / 2);
         }
+        if (amount > 0 && composition != null && MaterialTraits.has(stack, composition, Material.KNIGHTSLIME)
+                && java.util.concurrent.ThreadLocalRandom.current().nextFloat() < 0.12F) return 0;
         if(amount > 0 && composition != null && MaterialTraits.has(stack, composition, Material.OBSIDIAN)) {
             float roll = java.util.concurrent.ThreadLocalRandom.current().nextFloat();
             if(roll < .1F) amount = (int)Math.min(Integer.MAX_VALUE, (long)amount * 2);
@@ -297,7 +299,10 @@ public class ModularTool extends Item {
 
     static void appendOverslimeTooltip(ItemStack stack, Consumer<Component> output) {
         int shield = stack.getOrDefault(MasterForge.OVERSLIME.get(), 0);
-        if (shield > 0) output.accept(Component.translatable("tooltip.masterforge.overslime_charge", shield, 50));
+        var parts = stack.get(MasterForge.COMPOSITION.get());
+        if (parts != null && (shield > 0 || parts.startingOverslime() > 0)) {
+            output.accept(Component.translatable("tooltip.masterforge.overslime_charge", shield, parts.overslimeCapacity()));
+        }
     }
 
     static int absorbOverslime(ItemStack stack, int damage) {
