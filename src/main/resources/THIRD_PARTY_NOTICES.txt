@@ -27,3 +27,12 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+Construct's Armory artwork
+
+Armor equipment sprites and item layers are adapted from Construct's Armory
+for Minecraft 1.16.5, copyright (C) 2018-2022 C4, published by Illusive Soulworks.
+Source: https://github.com/illusivesoulworks/constructsarmory/tree/1.16.5
+The artwork is licensed under LGPL-3.0-or-later. See licenses/constructsarmory/.
+MasterForge separates plate shadow and highlight pixels into independent tint
+layers and retains the upstream mail layer, alpha values and pixel brightness.
