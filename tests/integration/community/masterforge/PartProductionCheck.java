@@ -833,6 +833,15 @@ public final class PartProductionCheck {
         var extremeDefinition = community.masterforge.tool.PackMaterial.resolve(level.registryAccess(),
             Identifier.parse("masterforge_test:extreme_armor"));
         var extremeMaterial = Material.fromPack(Identifier.parse("masterforge_test:extreme_armor"), extremeDefinition.value());
+        var extremeComposition = new ToolComposition(extremeMaterial, extremeMaterial, extremeMaterial)
+            .withFourth(extremeMaterial);
+        var extremeTool = MasterForge.createTool(extremeComposition, ToolType.LUMBERAXE);
+        var upgradedExtremeTool = ToolModifiers.assemble(CraftingInput.of(2, 1,
+            List.of(extremeTool, Items.EMERALD.getDefaultInstance())));
+        int extremeBase = ToolType.LUMBERAXE.durability(extremeComposition);
+        int expectedExtreme = (int) Math.min(Integer.MAX_VALUE, 5L * (extremeBase + extremeBase / 2L));
+        check(upgradedExtremeTool.getMaxDamage() == expectedExtreme,
+            "high-durability data pack tool did not bound durability after upgrade");
         var extremeParts = List.of(MasterForge.part(extremeMaterial, Kind.ARMOR_CORE),
             MasterForge.part(extremeMaterial, Kind.ARMOR_PLATE), MasterForge.part(extremeMaterial, Kind.ARMOR_LINING));
         var extremeArmor = community.masterforge.tool.ModularArmor.assembleAtStation(CraftingInput.of(3, 1, extremeParts), 1);

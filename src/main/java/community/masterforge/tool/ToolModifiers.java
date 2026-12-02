@@ -333,8 +333,9 @@ public record ToolModifiers(Map<Upgrade, Integer> progress) {
     }
 
     public int durability(int base) {
-        return base + points(Upgrade.DIAMOND) * 500 + points(Upgrade.EMERALD) * (base / 2)
-            + points(Upgrade.NETHERITE) * (base / 5);
+        long result = (long) base + points(Upgrade.DIAMOND) * 500L + points(Upgrade.EMERALD) * (base / 2L)
+            + points(Upgrade.NETHERITE) * (base / 5L);
+        return (int) Math.clamp(result, 1L, Integer.MAX_VALUE);
     }
 
     public ToolMaterial harvest(ToolMaterial base) {

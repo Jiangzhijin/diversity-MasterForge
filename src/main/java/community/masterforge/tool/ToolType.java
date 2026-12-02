@@ -135,7 +135,7 @@ public enum ToolType {
         }
         int base = Math.round(composition.durability() * durabilityMultiplier);
         if(this == BROADSWORD) base = Math.round(base * 1.1F);
-        return composition.head() == Material.STONE ? Math.max(1, base * 80 / 100) : base;
+        return composition.head() == Material.STONE ? (int) Math.max(1L, base * 80L / 100) : base;
     }
 
     public boolean requiresForge() { return parts.size() > 3 || this == BOLT; }

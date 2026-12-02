@@ -13,7 +13,7 @@ fixture="$scratch/world/datapacks/fuel-check"
 mkdir -p "$fixture/data/masterforge_test/recipe" "$fixture/data/masterforge_test/masterforge/tool_material"
 printf '%s\n' '{"pack":{"min_format":121,"max_format":121,"description":"Fuel regression fixture"}}' > "$fixture/pack.mcmeta"
 printf '%s\n' '{"type":"masterforge:melting","ingredient":"minecraft:amethyst_shard","result":{"id":"masterforge:molten_iron","amount":144},"temperature":1800}' > "$fixture/data/masterforge_test/recipe/hot_melting.json"
-printf '%s\n' '{"ingredient":"minecraft:nether_star","base":"iron","color":16777215,"head_durability":1000000,"speed":1,"attack":1,"handle_multiplier":100,"armor":{"core_durability":100000,"core_multiplier":10,"plates_durability":100000,"trim_durability":100000}}' > "$fixture/data/masterforge_test/masterforge/tool_material/extreme_armor.json"
+printf '%s\n' '{"ingredient":"minecraft:nether_star","base":"iron","color":16777215,"head_durability":1000000,"speed":1,"attack":1,"handle_multiplier":100,"extra_durability":1000000,"armor":{"core_durability":100000,"core_multiplier":10,"plates_durability":100000,"trim_durability":100000}}' > "$fixture/data/masterforge_test/masterforge/tool_material/extreme_armor.json"
 printf 'Test log: %s\n' "$log"
 ./gradlew runServer --offline --no-daemon -I tests/part-production.init.gradle \
   -Dmasterforge.smoke.dir="$scratch" -Dmasterforge.soak.rounds="$soak_rounds" > "$log" 2>&1 || { tail -75 "$log"; exit 1; }

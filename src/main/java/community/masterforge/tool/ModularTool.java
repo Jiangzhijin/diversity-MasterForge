@@ -203,9 +203,10 @@ public class ModularTool extends Item {
     public int durability(ItemStack stack, ToolComposition composition) {
         int base = type.durability(composition);
         if(composition.head() != Material.STONE && MaterialTraits.head(stack, composition, Material.STONE)) {
-            base = Math.max(1, base * 80 / 100);
+            base = (int) Math.max(1L, base * 80L / 100);
         }
-        return 5 * (ToolModifiers.of(stack).durability(base) + AlienGrowth.durability(stack, composition));
+        long upgraded = (long) ToolModifiers.of(stack).durability(base) + AlienGrowth.durability(stack, composition);
+        return (int) Math.clamp(5 * upgraded, 1L, Integer.MAX_VALUE);
     }
 
     @Override
@@ -260,7 +261,7 @@ public class ModularTool extends Item {
     public <T extends LivingEntity> int damageItem(ItemStack stack, int amount, @org.jspecify.annotations.Nullable T entity, Consumer<ItemStack> onBroken) {
         if(stack.getOrDefault(MasterForge.BROKEN.get(), false)) return 0;
         if (entity != null && entity.hasInfiniteMaterials()) return 0;
-        if (type == ToolType.KATANA) amount *= 2;
+        if (type == ToolType.KATANA && amount > 0) amount = (int) Math.min(Integer.MAX_VALUE, amount * 2L);
         if (community.masterforge.power.PowerCell.pay(stack, amount)) return 0;
         int reinforced = ToolModifiers.of(stack).points(ToolModifiers.Upgrade.REINFORCED);
         if(amount > 0 && reinforced > 0 && (reinforced == 5 || java.util.concurrent.ThreadLocalRandom.current().nextFloat() < reinforced * 0.2F)) return 0;
@@ -277,7 +278,8 @@ public class ModularTool extends Item {
             else if(roll < .5F) amount = 0;
         }
         if(amount > 0 && entity != null && composition != null && MaterialTraits.head(stack, composition, Material.MANYULLYN)) {
-            amount += MaterialTraits.effectLevel(entity, MasterForge.INSATIABLE) / 3;
+            amount = (int) Math.min(Integer.MAX_VALUE,
+                (long) amount + MaterialTraits.effectLevel(entity, MasterForge.INSATIABLE) / 3);
         }
         amount = absorbOverslime(stack, amount);
         if (amount == 0) return 0;
