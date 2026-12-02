@@ -7,6 +7,14 @@
     {
       "type": "minecraft:single",
       "resource": "masterforge:block/molten_metal_flow"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "masterforge:block/blazing_blood"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "masterforge:block/blazing_blood_flow"
     }
   ]
 }

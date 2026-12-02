@@ -16,6 +16,8 @@ final class MoltenGeometry {
     static final SpriteId STILL = sprite("molten_metal");
     static final SpriteId SLIME = sprite("slime_liquid");
     private static final SpriteId FLOW = sprite("molten_metal_flow");
+    private static final SpriteId BLOOD = sprite("blazing_blood");
+    private static final SpriteId BLOOD_FLOW = sprite("blazing_blood_flow");
     private static final SpriteId SLIME_FLOW = sprite("slime_liquid_flow");
     static final SpriteId LAVA = new SpriteId(TextureAtlas.LOCATION_BLOCKS,
         Identifier.withDefaultNamespace("block/lava_still"));
@@ -33,18 +35,24 @@ final class MoltenGeometry {
         return switch(material) {
             case WATER -> WATER;
             case LAVA -> LAVA;
+            case BLAZING_BLOOD -> BLOOD;
             case BLUE_SLIME, PURPLE_SLIME -> SLIME;
             default -> STILL;
         };
     }
 
-    private static SpriteId flowing(Metal material) {
+    static SpriteId flowing(Metal material) {
         return switch(material) {
             case WATER -> WATER_FLOW;
             case LAVA -> LAVA_FLOW;
+            case BLAZING_BLOOD -> BLOOD_FLOW;
             case BLUE_SLIME, PURPLE_SLIME -> SLIME_FLOW;
             default -> FLOW;
         };
+    }
+
+    static int tint(Metal metal) {
+        return metal == Metal.BLAZING_BLOOD ? 0xFFFFFFFF : metal.color;
     }
 
     record Appearance(net.minecraft.client.renderer.texture.TextureAtlasSprite still,
@@ -53,7 +61,7 @@ final class MoltenGeometry {
     static Appearance appearance(SpriteGetter sprites, net.neoforged.neoforge.fluids.FluidStack stack) {
         var fluid = stack.getFluid();
         var metal = community.masterforge.smeltery.MoltenFluids.metal(fluid);
-        if(metal != null && metal != Metal.WATER && metal != Metal.LAVA && metal != Metal.MILK) return new Appearance(sprites.get(still(metal)), sprites.get(flowing(metal)), metal.color, false);
+        if(metal != null && metal != Metal.WATER && metal != Metal.LAVA && metal != Metal.MILK) return new Appearance(sprites.get(still(metal)), sprites.get(flowing(metal)), tint(metal), false);
         var model = net.minecraft.client.Minecraft.getInstance().getModelManager().getFluidStateModelSet().get(fluid.defaultFluidState());
         int tint = model.fluidTintSource() == null ? 0xFFFFFFFF : model.fluidTintSource().colorAsStack(stack);
         return new Appearance(model.stillMaterial().sprite(), model.flowingMaterial().sprite(), tint,
@@ -66,7 +74,7 @@ final class MoltenGeometry {
 
     static void surface(PoseStack pose, SubmitNodeCollector nodes, SpriteGetter sprites, Metal metal,
             float x, float y, float z, float size) {
-        surface(pose, nodes, sprites, still(metal), metal.color, x, y, z, size);
+        surface(pose, nodes, sprites, still(metal), tint(metal), x, y, z, size);
     }
 
     static void lava(PoseStack pose, SubmitNodeCollector nodes, SpriteGetter sprites, float y) {
@@ -121,7 +129,7 @@ final class MoltenGeometry {
 
     static void trough(PoseStack pose, SubmitNodeCollector nodes, SpriteGetter sprites, Metal metal,
             net.minecraft.core.Direction facing, float x, float z) {
-        trough(pose, nodes, new Appearance(sprites.get(still(metal)), sprites.get(flowing(metal)), metal.color, false), facing, x, z);
+        trough(pose, nodes, new Appearance(sprites.get(still(metal)), sprites.get(flowing(metal)), tint(metal), false), facing, x, z);
     }
 
     static void trough(PoseStack pose, SubmitNodeCollector nodes, Appearance appearance,
@@ -142,7 +150,7 @@ final class MoltenGeometry {
 
     static void stream(PoseStack pose, SubmitNodeCollector nodes, SpriteGetter sprites, Metal metal,
             float x, float z, float bottom, float top) {
-        stream(pose, nodes, new Appearance(sprites.get(still(metal)), sprites.get(flowing(metal)), metal.color, false), x, z, bottom, top);
+        stream(pose, nodes, new Appearance(sprites.get(still(metal)), sprites.get(flowing(metal)), tint(metal), false), x, z, bottom, top);
     }
 
     static void stream(PoseStack pose, SubmitNodeCollector nodes, Appearance appearance, float x, float z, float bottom, float top) {

@@ -108,7 +108,7 @@ final class SmelteryScreen extends AbstractContainerScreen<SmelteryMenu> {
         StationArt.draw(g, "smeltery", leftPos + PANEL_X, topPos, 0, 0, 176, 166);
         for(Segment segment : segments()) {
             drawFluid(g, MoltenGeometry.still(segment.metal()), LIQUID_X, segment.top(), 52,
-                segment.bottom() - segment.top(), segment.metal().color);
+                segment.bottom() - segment.top(), MoltenGeometry.tint(segment.metal()));
         }
         int fuelHeight = Math.min(52, (int)(menu.fuel() * 52L / menu.fuelCapacity()));
         drawFluid(g, MoltenGeometry.LAVA, FUEL_X, BOTTOM - fuelHeight, 12, fuelHeight, 0xFFFFFFFF);
