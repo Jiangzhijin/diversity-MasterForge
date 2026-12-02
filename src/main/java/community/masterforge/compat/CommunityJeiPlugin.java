@@ -101,6 +101,8 @@ public final class CommunityJeiPlugin implements IModPlugin {
     }
 
     private void registerCasting(IRecipeRegistration registration) {
+        var level = net.minecraft.client.Minecraft.getInstance().level;
+        var registries = level == null ? null : level.registryAccess();
         List<ProductionCategory.Entry> casts = new ArrayList<>();
         List<ProductionCategory.Entry> products = new ArrayList<>();
         for(Kind kind : Kind.values()) {
@@ -119,7 +121,7 @@ public final class CommunityJeiPlugin implements IModPlugin {
             int volume = PartProduction.castingVolume(kind);
             int cost = Math.ceilDiv(volume, MoltenFluids.INGOT);
             for(Metal metal : Metal.values()) {
-                var material = metal == Metal.OBSIDIAN ? Material.OBSIDIAN : metal.toolMaterial();
+                var material = metal == Metal.OBSIDIAN ? Material.OBSIDIAN : metal.toolMaterial(registries);
                 if(material == null) continue;
                 var result = MasterForge.part(material, kind);
                 if(metal != Metal.OBSIDIAN || kind == Kind.SHARD) {

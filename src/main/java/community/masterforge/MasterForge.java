@@ -368,6 +368,7 @@ public final class MasterForge {
     // TEXTURE_REWORK[masterforge:aluminum_ingot]: refine the aluminum finish.
     public static final DeferredItem<Item> ALUMINUM_INGOT = ITEMS.registerSimpleItem("aluminum_ingot");
     // TEXTURE_REWORK[masterforge:alubrass_ingot]: refine the aluminum brass finish.
+    public static final DeferredItem<Item> ROSE_GOLD_INGOT = ITEMS.registerSimpleItem("rose_gold_ingot");
     public static final DeferredItem<Item> ALUBRASS_INGOT = ITEMS.registerSimpleItem("alubrass_ingot");
     public static final DeferredBlock<Block> ALUMINUM_BLOCK = metalBlock("aluminum_block");
     public static final DeferredBlock<Block> ALUBRASS_BLOCK = metalBlock("alubrass_block");

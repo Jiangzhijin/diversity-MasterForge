@@ -6,7 +6,7 @@ log="$scratch/run.log"
 soak_rounds="${MF_SOAK_ROUNDS:-0}"
 printf '%s\n' 'eula=true' > "$scratch/eula.txt"
 printf '%s\n' 'server-ip=127.0.0.1' 'server-port=0' 'online-mode=false' \
-  'view-distance=3' 'simulation-distance=3' 'generate-structures=false' 'level-type=minecraft:flat' \
+  'view-distance=3' 'simulation-distance=3' 'pause-when-empty-seconds=0' 'generate-structures=false' 'level-type=minecraft:flat' \
   'generator-settings={"layers":[{"height":1,"block":"minecraft:bedrock"},{"height":2,"block":"minecraft:dirt"},{"height":1,"block":"minecraft:grass_block"}],"biome":"minecraft:plains"}' \
   > "$scratch/server.properties"
 fixture="$scratch/world/datapacks/fuel-check"

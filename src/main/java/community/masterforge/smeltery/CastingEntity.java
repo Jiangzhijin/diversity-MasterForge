@@ -185,7 +185,7 @@ public final class CastingEntity extends BlockEntity {
             return !mold.isEmpty() || selected.basinVolume() == 0 ? null
                 : new PourPlan(selected.basinVolume(), selected.coolingTicks(selected.basinVolume()), new ItemStack(selected.block()), false, selected);
         }
-        Material material = selected.toolMaterial();
+        Material material = selected.toolMaterial(level == null ? null : level.registryAccess());
         if(mold.getItem() instanceof CastItem cast) {
             var castMaterial = selected == Metal.OBSIDIAN ? Material.OBSIDIAN : material;
             return castMaterial == null ? null : standardPlan(selected, PartProduction.castingVolume(cast.kind),

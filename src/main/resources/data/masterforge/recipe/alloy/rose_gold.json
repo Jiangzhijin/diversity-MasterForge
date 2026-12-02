@@ -1,0 +1,17 @@
+{
+  "type": "masterforge:alloy",
+  "ingredients": [
+    {
+      "ingredient": "masterforge:molten_gold",
+      "amount": 144
+    },
+    {
+      "ingredient": "masterforge:molten_copper",
+      "amount": 144
+    }
+  ],
+  "result": {
+    "id": "masterforge:molten_rose_gold",
+    "amount": 288
+  }
+}

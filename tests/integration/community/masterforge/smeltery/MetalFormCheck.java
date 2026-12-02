@@ -66,6 +66,37 @@ public final class MetalFormCheck {
         System.out.println("METAL_FORMS_CHECK_PASSED: gold masters, exact 16/144/576 mB, reusable molds and conserved remelting");
     }
 
+    static void checkRoseGold(ServerLevel level, SmelteryEntity foundry) {
+        var table = new CastingEntity(foundry.getBlockPos(), MasterForge.CASTING_TABLE.get().defaultBlockState());
+        table.setLevel(level);
+        try (var tx = Transaction.openRoot()) {
+            for (var metal : List.of(Metal.GOLD, Metal.COPPER)) {
+                check(foundry.liquids().insert(metal.ordinal(), MoltenFluids.resource(metal), 144, tx) == 144,
+                    "rose gold fixture could not insert " + metal);
+            }
+            tx.commit();
+        }
+        check(foundry.alloy() && foundry.amountMb(Metal.ROSE_GOLD) == 288
+            && foundry.amountMb(Metal.GOLD) == 0 && foundry.amountMb(Metal.COPPER) == 0, "rose gold alloy did not conserve volume");
+        var headCast = MasterForge.cast(community.masterforge.tool.ToolPartItem.Kind.HEAD);
+        foundry.select(Metal.ROSE_GOLD);
+        check(table.place(headCast) && table.pour(foundry), "rose gold part casting failed");
+        finish(table);
+        var head = table.take();
+        var material = head.get(MasterForge.PACK_PART_MATERIAL.get());
+        check(material != null && material.id.equals("masterforge:rose_gold") && table.take().is(headCast.getItem()),
+            "rose gold part composition or reusable cast was lost");
+        var composition = new community.masterforge.tool.ToolComposition(material, community.masterforge.tool.Material.WOOD, material);
+        check(community.masterforge.tool.ToolModifiers.capacity(composition) == 4,
+            "rose gold must grant one extra upgrade slot even when used twice");
+        foundry.input().setItem(0, head);
+        for (int ticks = 0; ticks < 2000 && foundry.amountMb(Metal.ROSE_GOLD) < 288; ticks++) {
+            foundry.tickStructure(level, foundry.getBlockPos());
+        }
+        check(foundry.amountMb(Metal.ROSE_GOLD) == 288 && foundry.input().getItem(0).isEmpty(),
+            "recycling a rose gold part did not restore its exact casting volume");
+    }
+
     private static int insert(ResourceHandler<FluidResource> handler, FluidResource fluid, int amount) {
         try(var tx = Transaction.openRoot()) {
             int inserted = handler.insert(0, fluid, amount, tx);

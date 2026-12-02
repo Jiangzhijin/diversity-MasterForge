@@ -2204,5 +2204,10 @@
   "book.masterforge.workshop.armory.title": "Modular Armor Upgrades",
   "book.masterforge.workshop.armory.body": "Forge a core, plates and lining. Hold Shift over armor to see parts and slots. Use slimeballs to restore the Overslime shield.\n\nUse a golden carrot on a helmet for Night Vision, then press its bound key (N by default). Turtle scutes add Respiration and prismarine shards improve underwater mining. Sugar makes leggings faster. Rabbit feet increase boot step height, feathers cushion falls, prismarine crystals improve water movement, and packed ice adds Frost Walker.\n\nChestplates accept iron blocks, blaze powder, obsidian or arrows for general, fire, blast or projectile protection respectively.",
   "tooltip.masterforge.part_material": "Material: %s",
-  "tooltip.masterforge.part_volume": "Casting volume: %s mB"
+  "tooltip.masterforge.part_volume": "Casting volume: %s mB",
+  "item.masterforge.rose_gold_ingot": "Rose Gold Ingot",
+  "fluid_type.masterforge.molten_rose_gold": "Molten Rose Gold",
+  "block.masterforge.molten_rose_gold": "Molten Rose Gold",
+  "item.masterforge.molten_rose_gold_bucket": "Rose Gold Bucket",
+  "material.masterforge.rose_gold": "Rose Gold"
 }

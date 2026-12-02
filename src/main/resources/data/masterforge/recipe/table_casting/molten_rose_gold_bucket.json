@@ -1,0 +1,12 @@
+{
+  "type": "masterforge:table_casting",
+  "mold": "minecraft:bucket",
+  "fluid": {
+    "ingredient": "masterforge:molten_rose_gold",
+    "amount": 1000
+  },
+  "result": {
+    "id": "masterforge:molten_rose_gold_bucket"
+  },
+  "time": 20
+}

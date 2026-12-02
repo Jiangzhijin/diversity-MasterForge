@@ -270,6 +270,9 @@ public final class CastingCheck {
         tallFurnace.input().removeItemNoUpdate(255);
         checkFuelTemperature(level, tallFurnace, tallController, (SearedTankEntity) level.getBlockEntity(tall.west()));
 
+        fillTank((SearedTankEntity) level.getBlockEntity(tall.west()), 1000);
+
+        MetalFormCheck.checkRoseGold(level, tallFurnace);
         checkNetherMetals(level, furnace, controller, table);
         checkFractionalAlloys(level, furnace, controller);
         System.out.println("CASTING_CHECK_PASSED: casting and alloys, 256-layer furnace, hopper and redstone automation, multi-tank fuel and legacy reserve");

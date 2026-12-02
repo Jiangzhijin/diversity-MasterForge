@@ -11,7 +11,7 @@ import net.neoforged.neoforge.registries.NewDatapackRegistryEvent;
 
 public record PackMaterial(Ingredient ingredient, Material base, int color, int headDurability,
                            float speed, float attack, float handleMultiplier, int handleDurability,
-                           int extraDurability, int unitsPerItem, java.util.Optional<PackTrait> trait, java.util.List<PackTrait> traits, ArmorStats armor) {
+                           int extraDurability, int unitsPerItem, java.util.Optional<PackTrait> trait, java.util.List<PackTrait> traits, ArmorStats armor, int extraUpgradeSlots, boolean castOnly) {
     public record ArmorStats(java.util.Optional<Float> coreDurability, float coreMultiplier,
                              java.util.Optional<Float> platesArmor, java.util.Optional<Float> platesToughness,
                              java.util.Optional<Float> platesDurability, java.util.Optional<Float> trimToughness,
@@ -59,7 +59,9 @@ public record PackMaterial(Ingredient ingredient, Material base, int color, int 
         Codec.intRange(1, 64).optionalFieldOf("units_per_item", 4).forGetter(PackMaterial::unitsPerItem),
         PackTrait.CODEC.optionalFieldOf("trait").forGetter(PackMaterial::trait),
         PackTrait.CODEC.listOf(0, 4).optionalFieldOf("traits", java.util.List.of()).forGetter(PackMaterial::traits),
-        ArmorStats.CODEC.optionalFieldOf("armor", ArmorStats.DEFAULT).forGetter(PackMaterial::armor)
+        ArmorStats.CODEC.optionalFieldOf("armor", ArmorStats.DEFAULT).forGetter(PackMaterial::armor),
+        Codec.intRange(0, 3).optionalFieldOf("extra_upgrade_slots", 0).forGetter(PackMaterial::extraUpgradeSlots),
+        Codec.BOOL.optionalFieldOf("cast_only", false).forGetter(PackMaterial::castOnly)
     ).apply(fields, PackMaterial::new));
 
     public java.util.stream.Stream<PackTrait> allTraits() {

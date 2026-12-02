@@ -1,0 +1,11 @@
+{
+  "ingredient": "masterforge:rose_gold_ingot",
+  "base": "copper",
+  "color": 15967108,
+  "head_durability": 175,
+  "speed": 9,
+  "attack": 1,
+  "handle_multiplier": 0.7,
+  "extra_upgrade_slots": 1,
+  "cast_only": true
+}

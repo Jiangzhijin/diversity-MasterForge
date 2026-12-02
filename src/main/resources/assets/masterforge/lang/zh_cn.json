@@ -2222,5 +2222,10 @@
   "book.masterforge.workshop.armory.title": "模块化盔甲强化",
   "book.masterforge.workshop.armory.body": "将核心、护甲板与内衬锻造成盔甲。按住 Shift 查看部件与槽位，使用黏液球为过量黏液护盾充能。\n\n头盔可用金胡萝卜安装夜视，按设置中的快捷键切换（默认 N）。海龟鳞甲增加水下呼吸能力，海晶碎片加快水下挖掘。糖可为护腿增加移速。兔子脚提高靴子步幅，羽毛缓冲摔落，海晶砂改善水中移动，浮冰提供冰霜行者。\n\n胸甲可分别使用铁块、烈焰粉、黑曜石或箭安装通用、火焰、爆炸或弹射物保护。",
   "tooltip.masterforge.part_material": "材质：%s",
-  "tooltip.masterforge.part_volume": "浇铸用量：%s mB"
+  "tooltip.masterforge.part_volume": "浇铸用量：%s mB",
+  "item.masterforge.rose_gold_ingot": "玫瑰金锭",
+  "fluid_type.masterforge.molten_rose_gold": "熔融玫瑰金",
+  "block.masterforge.molten_rose_gold": "熔融玫瑰金",
+  "item.masterforge.molten_rose_gold_bucket": "玫瑰金桶",
+  "material.masterforge.rose_gold": "玫瑰金"
 }

@@ -138,7 +138,7 @@ public record ToolModifiers(Map<Upgrade, Integer> progress) {
     }
 
     public static int capacity(ToolComposition composition) {
-        return writableSlots(MaterialTraits.sources(ItemStack.EMPTY, composition));
+        return writableSlots(MaterialTraits.sources(ItemStack.EMPTY, composition)) + enhancedSlots(composition);
     }
 
     public int points(Upgrade upgrade) { return progress.getOrDefault(upgrade, 0); }
@@ -396,7 +396,13 @@ public record ToolModifiers(Map<Upgrade, Integer> progress) {
     }
 
     private int totalSlots(ItemStack stack, ToolComposition composition) {
-        return writableSlots(MaterialTraits.sources(stack, composition)) + points(Upgrade.CREATIVE);
+        return writableSlots(MaterialTraits.sources(stack, composition)) + enhancedSlots(composition) + points(Upgrade.CREATIVE);
+    }
+
+    private static int enhancedSlots(ToolComposition composition) {
+        return java.util.stream.Stream.concat(
+            java.util.stream.Stream.of(composition.head(), composition.handle(), composition.binding()),
+            composition.fourth().stream()).distinct().mapToInt(Material::extraUpgradeSlots).sum();
     }
 
     private static int writableSlots(MaterialTraits.Sources traits) {

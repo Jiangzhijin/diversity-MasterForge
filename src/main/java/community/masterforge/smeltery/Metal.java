@@ -32,7 +32,8 @@ public enum Metal implements net.minecraft.util.StringRepresentable {
     WATER(0xFF456FC7, () -> Items.WATER_BUCKET, () -> Items.AIR, () -> Items.ICE),
     LAVA(0xFFFFFFFF, () -> Items.LAVA_BUCKET, () -> Items.AIR, () -> Items.LAVA_BUCKET),
     MILK(0xFFF6EFE0, () -> Items.MILK_BUCKET, () -> Items.AIR, () -> Items.MILK_BUCKET),
-    BLAZING_BLOOD(0xFFFF851B, () -> Items.AIR, () -> Items.AIR, () -> Items.BLAZE_ROD);
+    BLAZING_BLOOD(0xFFFF851B, () -> Items.AIR, () -> Items.AIR, () -> Items.BLAZE_ROD),
+    ROSE_GOLD(0xFFF3A384, () -> MasterForge.ROSE_GOLD_INGOT.get(), () -> Items.AIR, () -> MasterForge.ROSE_GOLD_INGOT.get());
 
     public final int color;
     private final Supplier<Item> ingot, block, raw;
@@ -61,6 +62,14 @@ public enum Metal implements net.minecraft.util.StringRepresentable {
         };
     }
 
+    public community.masterforge.tool.Material toolMaterial(net.minecraft.core.RegistryAccess registries) {
+        if (this != ROSE_GOLD || registries == null) return toolMaterial();
+        var id = net.minecraft.resources.Identifier.fromNamespaceAndPath(MasterForge.MOD_ID, "rose_gold");
+        return registries.lookupOrThrow(community.masterforge.tool.PackMaterial.KEY)
+            .get(net.minecraft.resources.ResourceKey.create(community.masterforge.tool.PackMaterial.KEY, id))
+            .map(entry -> community.masterforge.tool.Material.fromPack(id, entry.value())).orElse(null);
+    }
+
     public static boolean isIngot(ItemStack stack) {
         for(Metal metal : values()) if(metal.hasIngotCast() && stack.is(metal.ingot())) return true;
         return false;
@@ -78,12 +87,12 @@ public enum Metal implements net.minecraft.util.StringRepresentable {
     public boolean canForge() {
         return switch(this) {
             case BLOOD, CLAY, BLUE_SLIME, PURPLE_SLIME, SEARED_STONE,
-                OBSIDIAN, EMERALD, GLASS, MUD, WATER, LAVA, MILK, BLAZING_BLOOD -> false;
+                OBSIDIAN, EMERALD, GLASS, MUD, WATER, LAVA, MILK, BLAZING_BLOOD, ROSE_GOLD -> false;
             default -> true;
         };
     }
 
-    public boolean hasIngotCast() { return canForge() || this == CLAY || this == SEARED_STONE; }
+    public boolean hasIngotCast() { return canForge() || this == CLAY || this == SEARED_STONE || this == ROSE_GOLD; }
     public int ingotCastVolume() { return this == SEARED_STONE ? 72 : MoltenFluids.INGOT; }
     public int temperature() {
         return switch(this) {
@@ -112,6 +121,7 @@ public enum Metal implements net.minecraft.util.StringRepresentable {
             case LAVA -> 1300;
             case MILK -> 320;
             case BLAZING_BLOOD -> Melting.BLAZING_BLOOD_TEMPERATURE;
+            case ROSE_GOLD -> 550;
         };
     }
 

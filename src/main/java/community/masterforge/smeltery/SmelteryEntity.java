@@ -316,6 +316,14 @@ public final class SmelteryEntity extends BlockEntity {
 
     private Melting meltingRecipe(ItemStack stack) {
         if(stack.isEmpty() || !(level instanceof ServerLevel server)) return null;
+        var packedMaterial = stack.get(MasterForge.PACK_PART_MATERIAL.get());
+        if (packedMaterial != null && packedMaterial.id.equals(MasterForge.MOD_ID + ":rose_gold")
+                && stack.getItem() instanceof community.masterforge.tool.ToolPartItem part && part.kind.castable()) {
+            int amount = community.masterforge.parts.PartProduction.castingVolume(part.kind);
+            return new Melting(net.minecraft.world.item.crafting.Ingredient.of(stack.getItem()),
+                new net.neoforged.neoforge.fluids.FluidStackTemplate(MoltenFluids.source(Metal.ROSE_GOLD), amount),
+                Melting.STANDARD_TICKS, Metal.ROSE_GOLD.temperature());
+        }
         return meltingRecipes.getRecipeFor(new SingleRecipeInput(stack), server).map(holder -> holder.value()).orElse(null);
     }
 

@@ -111,6 +111,8 @@ public final class Material implements StringRepresentable {
             ingredientName.orElse(net.minecraft.network.chat.Component.literal(fallback)));
     }
 
+    int extraUpgradeSlots() { return definition == null ? 0 : definition.material().extraUpgradeSlots(); }
+
     public boolean fromPack() { return definition != null; }
 
     public static Material fromPack(net.minecraft.resources.Identifier id, PackMaterial data) {
@@ -119,7 +121,7 @@ public final class Material implements StringRepresentable {
         }
         Material material = new Material(id.toString(), data.headDurability(), data.speed(), data.attack(),
             data.handleMultiplier(), data.handleDurability(), data.extraDurability(), data.base().harvestMaterial,
-            data.color(), false, data::ingredient);
+            data.color(), data.castOnly(), data::ingredient);
         material.definition = new Definition(id, data);
         return material;
     }
