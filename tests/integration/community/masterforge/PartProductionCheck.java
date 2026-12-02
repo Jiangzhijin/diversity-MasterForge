@@ -830,6 +830,18 @@ public final class PartProductionCheck {
         check(ToolModifiers.of(reinforced).points(ToolModifiers.Upgrade.REINFORCED) == 5, "paper head did not grant two slots");
         check(community.masterforge.tool.PartReplacement.assemble(CraftingInput.of(2, 1,
             List.of(reinforced, MasterForge.part(Material.IRON, Kind.HEAD)))).isEmpty(), "replacement invalidated modifier slots");
+        var extremeDefinition = community.masterforge.tool.PackMaterial.resolve(level.registryAccess(),
+            Identifier.parse("masterforge_test:extreme_armor"));
+        var extremeMaterial = Material.fromPack(Identifier.parse("masterforge_test:extreme_armor"), extremeDefinition.value());
+        var extremeParts = List.of(MasterForge.part(extremeMaterial, Kind.ARMOR_CORE),
+            MasterForge.part(extremeMaterial, Kind.ARMOR_PLATE), MasterForge.part(extremeMaterial, Kind.ARMOR_LINING));
+        var extremeArmor = community.masterforge.tool.ModularArmor.assembleAtStation(CraftingInput.of(3, 1, extremeParts), 1);
+        check(extremeArmor.getMaxDamage() == Integer.MAX_VALUE, "valid datapack armor durability overflowed");
+        extremeArmor.setDamageValue(Integer.MAX_VALUE / 2);
+        var reforged = community.masterforge.tool.ModularArmor.assemble(CraftingInput.of(4, 1,
+            List.of(extremeArmor, extremeParts.get(0), extremeParts.get(1), extremeParts.get(2))));
+        check(reforged.getMaxDamage() == Integer.MAX_VALUE && reforged.getDamageValue() == extremeArmor.getDamageValue(),
+            "high-durability armor reforge lost wear");
         var armorParts = List.of(MasterForge.part(Material.IRON, Kind.ARMOR_CORE),
             MasterForge.part(Material.IRON, Kind.ARMOR_PLATE), MasterForge.part(Material.WOOD, Kind.ARMOR_LINING));
         var helmet = community.masterforge.tool.ModularArmor.assembleAtStation(CraftingInput.of(3, 1, armorParts), 0);

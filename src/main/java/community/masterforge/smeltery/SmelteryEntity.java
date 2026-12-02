@@ -460,14 +460,22 @@ public final class SmelteryEntity extends BlockEntity {
         boolean completed = false;
         boolean heated = false;
         boolean hotHeated = false;
+        boolean triedColdFuel = false;
+        boolean triedHotFuel = false;
         var iterator = heating.values().iterator();
         while(iterator.hasNext()) {
             Charge charge = iterator.next();
             if(charge.volume > available) continue;
             if (!charge.prepaid) {
                 boolean needsHot = charge.temperature > Melting.LAVA_TEMPERATURE;
-                if (!needsHot && burnTicks == 0 && hotBurnTicks == 0) refuel(false);
-                if ((needsHot || burnTicks == 0) && hotBurnTicks == 0) refuel(true);
+                if (!needsHot && burnTicks == 0 && hotBurnTicks == 0 && !triedColdFuel) {
+                    triedColdFuel = true;
+                    refuel(false);
+                }
+                if ((needsHot || burnTicks == 0) && hotBurnTicks == 0 && !triedHotFuel) {
+                    triedHotFuel = true;
+                    refuel(true);
+                }
                 if (needsHot || burnTicks == 0) {
                     if (hotBurnTicks == 0) continue;
                     hotHeated = true;

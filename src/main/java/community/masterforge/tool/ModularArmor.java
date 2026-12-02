@@ -137,8 +137,11 @@ public final class ModularArmor extends Item {
         var trim = shell.get(DataComponents.TRIM);
         if (trim != null) result.set(DataComponents.TRIM, trim);
         if (reforge) {
-            result.setDamageValue(Math.min(result.getMaxDamage() - 1,
-                Math.round((float) shell.getDamageValue() / (shell.getMaxDamage() * (shell.has(MasterForge.ARMOR_DURABILITY_UPGRADED.get()) ? 1 : 5)) * result.getMaxDamage())));
+            long oldMax = (long) shell.getMaxDamage()
+                * (shell.has(MasterForge.ARMOR_DURABILITY_UPGRADED.get()) ? 1 : 5);
+            double wear = (double) shell.getDamageValue() / Math.max(1L, oldMax);
+            result.setDamageValue((int) Math.clamp(Math.round(wear * result.getMaxDamage()),
+                0L, result.getMaxDamage() - 1L));
         }
         var name = shell.get(DataComponents.CUSTOM_NAME);
         if (name != null) result.set(DataComponents.CUSTOM_NAME, name);
@@ -149,15 +152,16 @@ public final class ModularArmor extends Item {
         var core = parts.head();
         var plate = parts.binding();
         var lining = parts.handle();
-        int grade = Math.max(8, Math.round(
+        long grade = Math.max(8, Math.round(
             (core.armorStats().coreDurability().orElse(core.headDurability * .048F)
                 + plate.armorStats().platesDurability().orElse(plate.extraDurability * .09F)
                 + lining.armorStats().trimDurability().orElse(lining.handleDurability * .12F))
                 * core.armorStats().coreMultiplier() * lining.handleMultiplier));
-        int base = type.getDurability(grade);
-        return 5 * (base + 250 * modifiers.points(ToolModifiers.Upgrade.DIAMOND)
+        long base = grade * type.getDurability(1);
+        long upgraded = base + 250L * modifiers.points(ToolModifiers.Upgrade.DIAMOND)
             + (base / 2) * modifiers.points(ToolModifiers.Upgrade.EMERALD)
-            + (base / 5) * modifiers.points(ToolModifiers.Upgrade.NETHERITE));
+            + (base / 5) * modifiers.points(ToolModifiers.Upgrade.NETHERITE);
+        return (int) Math.min(Integer.MAX_VALUE, 5 * upgraded);
     }
 
     private void updateArmorAttributes(ItemStack stack, Material plate, Material lining) {
@@ -357,7 +361,7 @@ public final class ModularArmor extends Item {
         }
         updateEquipmentAsset(stack);
         if (stack.has(MasterForge.COMPOSITION.get()) && !stack.has(MasterForge.ARMOR_DURABILITY_UPGRADED.get())) {
-            stack.set(DataComponents.MAX_DAMAGE, 5 * stack.getMaxDamage());
+            stack.set(DataComponents.MAX_DAMAGE, (int) Math.clamp(5L * stack.getMaxDamage(), 1L, Integer.MAX_VALUE));
             stack.set(MasterForge.ARMOR_DURABILITY_UPGRADED.get(), true);
         }
     }
