@@ -857,6 +857,19 @@ public final class PartProductionCheck {
         check(bootAttributes.compute(Attributes.STEP_HEIGHT, 0, EquipmentSlot.FEET) == 0.5
             && bootAttributes.compute(Attributes.SAFE_FALL_DISTANCE, 0, EquipmentSlot.FEET) == 1,
             "equipped boot modifiers did not retain both budgets and attributes");
+        var frost = community.masterforge.tool.ModularArmor.applyArmorUpgrade(CraftingInput.of(2, 1,
+            List.of(cushioned, Items.PACKED_ICE.getDefaultInstance())));
+        var enchants = level.registryAccess().lookupOrThrow(Registries.ENCHANTMENT);
+        var frostWalker = enchants.getOrThrow(net.minecraft.world.item.enchantment.Enchantments.FROST_WALKER);
+        check(frost.getAllEnchantments(enchants).getLevel(frostWalker) == 1, "frost walker did not participate in vanilla enchantment hooks");
+        frost.set(MasterForge.BROKEN.get(), true);
+        check(frost.getAllEnchantments(enchants).getLevel(frostWalker) == 0, "broken boots kept frost walker");
+
+        var netherite = community.masterforge.tool.ModularArmor.applyArmorUpgrade(CraftingInput.of(3, 1,
+            List.of(helmet, Items.NETHERITE_UPGRADE_SMITHING_TEMPLATE.getDefaultInstance(), Items.NETHERITE_INGOT.getDefaultInstance())));
+        check(ToolModifiers.of(netherite).points(ToolModifiers.Upgrade.NETHERITE) == 1
+            && netherite.getMaxDamage() > helmet.getMaxDamage(), "netherite recipe did not improve armor durability");
+
         var chestplate = community.masterforge.tool.ModularArmor.assembleAtStation(CraftingInput.of(3, 1, armorParts), 1);
         var fireproof = community.masterforge.tool.ModularArmor.applyArmorUpgrade(CraftingInput.of(2, 1,
             List.of(chestplate, Items.BLAZE_POWDER.getDefaultInstance())));

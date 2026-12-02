@@ -81,8 +81,16 @@ public class ToolPartItem extends Item {
 
     @Override public void appendHoverText(ItemStack stack, TooltipContext context, TooltipDisplay display,
             Consumer<Component> output, TooltipFlag flag) {
-        if(kind == Kind.BOW_LIMB || kind == Kind.BOWSTRING || kind == Kind.FLETCHING || kind == Kind.ARROW_SHAFT) {
-            output.accept(ProjectileMaterials.stats(kind, material));
+        Material actual = materialOf(stack, material);
+        if (kind == Kind.BOW_LIMB || kind == Kind.BOWSTRING || kind == Kind.FLETCHING || kind == Kind.ARROW_SHAFT) {
+            output.accept(ProjectileMaterials.stats(kind, actual));
+        }
+        if (ModularTool.showsTooltipDetails(flag) && kind.patternable()) {
+            output.accept(Component.translatable("tooltip.masterforge.part_material", actual.displayName()));
+            if (kind.supports(actual) && kind.castable()) {
+                output.accept(Component.translatable("tooltip.masterforge.part_volume", community.masterforge.parts.PartProduction.castingVolume(kind)));
+            }
+            actual.packTraits().forEach(trait -> output.accept(trait.tooltip()));
         }
         if(kind == Kind.BOLT_CORE) {
             var shaft = stack.getOrDefault(community.masterforge.MasterForge.BOLT_SHAFT.get(), Material.WOOD);

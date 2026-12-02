@@ -26,16 +26,15 @@ import net.neoforged.neoforge.common.CommonHooks;
 final class CropTools {
     private CropTools() {}
 
-    static InteractionResult reap(UseOnContext context, boolean wide) {
+    static InteractionResult reap(UseOnContext context, ToolType type) {
         var level = context.getLevel();
         BlockPos origin = context.getClickedPos();
         if(!isCrop(level.getBlockState(origin))) return InteractionResult.PASS;
         if(!(context.getPlayer() instanceof ServerPlayer player) || !(level instanceof ServerLevel server)) {
             return InteractionResult.SUCCESS;
         }
-        int size = player.isShiftKeyDown() ? 1 : wide ? 3 : 1;
+        int size = player.isShiftKeyDown() ? 1 : type == ToolType.SCYTHE ? 3 : 1;
         var modifiers = player.isShiftKeyDown() ? ToolModifiers.EMPTY : ToolModifiers.of(context.getItemInHand());
-        var type = wide ? ToolType.SCYTHE : ToolType.KAMA;
         int width = size + modifiers.additionalWidth(type);
         int height = size + modifiers.additionalHeight(type);
         int vertical = size / 2;

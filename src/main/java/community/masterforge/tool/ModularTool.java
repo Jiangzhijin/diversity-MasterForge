@@ -66,7 +66,11 @@ public class ModularTool extends Item {
             if (charge != InteractionResult.PASS) return charge;
         }
         return switch(type) {
-            case KAMA, SCYTHE -> CropTools.reap(context, type == ToolType.SCYTHE);
+            case KAMA, SCYTHE -> CropTools.reap(context, type);
+            case MATTOCK -> {
+                var result = CropTools.reap(context, type);
+                yield result == InteractionResult.PASS ? super.useOn(context) : result;
+            }
             default -> super.useOn(context);
         };
     }

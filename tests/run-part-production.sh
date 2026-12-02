@@ -3,6 +3,7 @@ set -eu
 cd "$(dirname "$0")/.."
 scratch="$(mktemp -d "${TMPDIR:-/tmp}/masterforge-part-production.XXXXXX")"
 log="$scratch/run.log"
+soak_rounds="${MF_SOAK_ROUNDS:-0}"
 printf '%s\n' 'eula=true' > "$scratch/eula.txt"
 printf '%s\n' 'server-ip=127.0.0.1' 'server-port=0' 'online-mode=false' \
   'view-distance=3' 'simulation-distance=3' 'generate-structures=false' 'level-type=minecraft:flat' \
@@ -14,7 +15,7 @@ printf '%s\n' '{"pack":{"min_format":121,"max_format":121,"description":"Fuel re
 printf '%s\n' '{"type":"masterforge:melting","ingredient":"minecraft:amethyst_shard","result":{"id":"masterforge:molten_iron","amount":144},"temperature":1800}' > "$fixture/data/masterforge_test/recipe/hot_melting.json"
 printf 'Test log: %s\n' "$log"
 ./gradlew runServer --offline --no-daemon -I tests/part-production.init.gradle \
-  -Dmasterforge.smoke.dir="$scratch" > "$log" 2>&1 || { tail -75 "$log"; exit 1; }
+  -Dmasterforge.smoke.dir="$scratch" -Dmasterforge.soak.rounds="$soak_rounds" > "$log" 2>&1 || { tail -75 "$log"; exit 1; }
 rg 'RANGED_CHECK_PASSED' "$log"
 rg 'GADGET_CHECK_PASSED' "$log"
 rg 'RACK_CHECK_PASSED' "$log"
@@ -41,3 +42,7 @@ rg "NONMETAL_CASTING_CHECK_PASSED" "$log"
 rg 'CASTING_CHECK_PASSED' "$log"
 rg "MAXIMUM_SMELTERY_CHECK_PASSED" "$log"
 rg 'PART_PRODUCTION_CHECK_PASSED' "$log"
+
+if [ "$soak_rounds" -gt 0 ]; then
+  rg "FOUNDRY_SOAK_PASSED: $soak_rounds " "$log"
+fi
