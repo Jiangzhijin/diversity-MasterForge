@@ -41,16 +41,25 @@ public final class ClientEvents {
     }
 
     private void fluidModels(net.neoforged.neoforge.client.event.RegisterFluidModelsEvent event) {
+        var still = new net.minecraft.client.resources.model.sprite.Material(
+            net.minecraft.resources.Identifier.fromNamespaceAndPath(MasterForge.MOD_ID, "block/molten_metal"));
+        var flowing = new net.minecraft.client.resources.model.sprite.Material(
+            net.minecraft.resources.Identifier.fromNamespaceAndPath(MasterForge.MOD_ID, "block/molten_metal_flow"));
         for(var metal : community.masterforge.smeltery.Metal.values()) {
             if(metal == community.masterforge.smeltery.Metal.WATER || metal == community.masterforge.smeltery.Metal.LAVA
                 || metal == community.masterforge.smeltery.Metal.MILK) continue;
-            var tint = net.neoforged.neoforge.client.fluid.FluidTintSources.constant(MoltenGeometry.tint(metal));
-            var still = new net.minecraft.client.resources.model.sprite.Material(MoltenGeometry.still(metal).texture());
-            var flowing = new net.minecraft.client.resources.model.sprite.Material(MoltenGeometry.flowing(metal).texture());
-            var model = new net.minecraft.client.renderer.block.FluidModel.Unbaked(still, flowing, null, tint);
+            var tint = net.neoforged.neoforge.client.fluid.FluidTintSources.constant(metal.color);
+            boolean slime = community.masterforge.smeltery.MoltenFluids.isIslandSlime(metal);
+            var model = new net.minecraft.client.renderer.block.FluidModel.Unbaked(
+                slime ? slimeTexture("slime_liquid") : still, slime ? slimeTexture("slime_liquid_flow") : flowing, null, tint);
             event.register(model, community.masterforge.smeltery.MoltenFluids.source(metal),
                 community.masterforge.smeltery.MoltenFluids.flowing(metal));
         }
+    }
+
+    private static net.minecraft.client.resources.model.sprite.Material slimeTexture(String name) {
+        return new net.minecraft.client.resources.model.sprite.Material(
+            net.minecraft.resources.Identifier.fromNamespaceAndPath(MasterForge.MOD_ID, "block/" + name));
     }
 
     private void renderers(net.neoforged.neoforge.client.event.EntityRenderersEvent.RegisterRenderers event) {

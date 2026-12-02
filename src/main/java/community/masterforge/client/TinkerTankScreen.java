@@ -64,7 +64,7 @@ final class TinkerTankScreen extends AbstractContainerScreen<TinkerTankMenu> {
                 graphics.enableScissor(leftPos + 8, topPos + top, leftPos + 114, topPos + bottom);
                 var sprite = minecraft.getAtlasManager().get(metal == null ? MoltenGeometry.LAVA : MoltenGeometry.still(metal));
                 for(int x = 8; x < 114; x += 16) for(int y = bottom - 16; y > top - 16; y -= 16) {
-                    graphics.blitSprite(RenderPipelines.GUI_TEXTURED, sprite, leftPos + x, topPos + y, 16, 16, metal == null ? 0xFFFFFFFF : MoltenGeometry.tint(metal));
+                    graphics.blitSprite(RenderPipelines.GUI_TEXTURED, sprite, leftPos + x, topPos + y, 16, 16, metal == null ? 0xFFFFFFFF : color);
                 }
                 graphics.disableScissor();
             }
