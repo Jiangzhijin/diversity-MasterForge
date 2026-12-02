@@ -289,7 +289,7 @@ public final class ModularArmor extends Item {
                 ToolModifiers.Upgrade.BLAST_PROTECTION, ToolModifiers.Upgrade.PROJECTILE_PROTECTION);
             case LEGGINGS -> java.util.List.of(ToolModifiers.Upgrade.SWIFTNESS);
             case BOOTS -> java.util.List.of(ToolModifiers.Upgrade.HIGH_STEP, ToolModifiers.Upgrade.FALL_CUSHION,
-                ToolModifiers.Upgrade.DEPTH_STRIDER);
+                ToolModifiers.Upgrade.DEPTH_STRIDER, ToolModifiers.Upgrade.FROST_WALKER);
             default -> java.util.List.<ToolModifiers.Upgrade>of();
         };
         return choices.stream().filter(upgrade -> reagent.is(upgrade.ingredient.get())).findFirst().orElse(null);

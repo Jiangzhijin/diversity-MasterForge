@@ -1,0 +1,9 @@
+{
+  "title": "book.masterforge.workshop.armory.title",
+  "text": "book.masterforge.workshop.armory.body",
+  "items": [
+    "masterforge:armor_forge",
+    "masterforge:forged_helmet",
+    "masterforge:forged_boots"
+  ]
+}

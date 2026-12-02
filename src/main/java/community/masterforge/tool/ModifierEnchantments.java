@@ -14,9 +14,15 @@ final class ModifierEnchantments {
 
     @SubscribeEvent public static void apply(GetEnchantmentLevelEvent event) {
         var stack = event.getStack();
-        if(!(stack.typeHolder().value() instanceof ModularTool tool) || stack.getOrDefault(MasterForge.BROKEN.get(), false)) return;
+        if (stack.getOrDefault(MasterForge.BROKEN.get(), false)) return;
         var modifiers = stack.get(MasterForge.MODIFIERS.get());
-        if(modifiers == null) return;
+        if (modifiers == null) return;
+        if (stack.is(MasterForge.FORGED_BOOTS.get())) {
+            int frostWalker = modifiers.points(ToolModifiers.Upgrade.FROST_WALKER);
+            if (frostWalker > 0) enchant(event, Enchantments.FROST_WALKER, frostWalker);
+            return;
+        }
+        if (!(stack.typeHolder().value() instanceof ModularTool tool)) return;
         if(modifiers.points(ToolModifiers.Upgrade.SILKTOUCH) > 0) {
             enchant(event, Enchantments.SILK_TOUCH, 1);
         }

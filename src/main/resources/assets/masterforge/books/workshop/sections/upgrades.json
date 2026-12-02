@@ -118,5 +118,10 @@
     "name": "upgrade_soulbound",
     "type": "upgrade",
     "data": "pages/upgrade_soulbound.json"
+  },
+  {
+    "name": "armory",
+    "type": "text",
+    "data": "pages/armory_upgrades.json"
   }
 ]

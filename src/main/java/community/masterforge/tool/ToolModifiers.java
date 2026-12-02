@@ -71,6 +71,7 @@ public record ToolModifiers(Map<Upgrade, Integer> progress) {
         FIRE_PROTECTION("fire_protection", 1, 3, () -> Items.BLAZE_POWDER, null, 0),
         BLAST_PROTECTION("blast_protection", 1, 3, () -> Items.OBSIDIAN, null, 0),
         PROJECTILE_PROTECTION("projectile_protection", 1, 3, () -> Items.ARROW, null, 0),
+        FROST_WALKER("frost_walker", 1, 2, () -> Items.PACKED_ICE, null, 0),
         CREATIVE("creative", 1, 99, () -> MasterForge.CREATIVE_MODIFIER.get(), null, 0);
 
         public final String id;
@@ -115,7 +116,7 @@ public record ToolModifiers(Map<Upgrade, Integer> progress) {
         boolean armorOnly() {
             return switch (this) {
                 case HIGH_STEP, FALL_CUSHION, NIGHT_VISION, RESPIRATION, AQUA_AFFINITY, DEPTH_STRIDER, SWIFTNESS, PROTECTION, FIRE_PROTECTION,
-                    BLAST_PROTECTION, PROJECTILE_PROTECTION -> true;
+                    BLAST_PROTECTION, PROJECTILE_PROTECTION, FROST_WALKER -> true;
                 default -> false;
             };
         }

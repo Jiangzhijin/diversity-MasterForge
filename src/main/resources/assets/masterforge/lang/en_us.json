@@ -2199,5 +2199,8 @@
   "modifier.masterforge.blast_protection": "Blast Protection",
   "modifier.masterforge.projectile_protection": "Projectile Protection",
   "trait.masterforge.duritae": "Duritae: a 12% chance to prevent tool wear",
-  "modifier.masterforge.netherite": "Netherite"
+  "modifier.masterforge.netherite": "Netherite",
+  "modifier.masterforge.frost_walker": "Frost Walker",
+  "book.masterforge.workshop.armory.title": "Modular Armor Upgrades",
+  "book.masterforge.workshop.armory.body": "Forge a core, plates and lining. Hold Shift over armor to see parts and slots. Use slimeballs to restore the Overslime shield.\n\nUse a golden carrot on a helmet for Night Vision, then press its bound key (N by default). Turtle scutes add Respiration and prismarine shards improve underwater mining. Sugar makes leggings faster. Rabbit feet increase boot step height, feathers cushion falls, prismarine crystals improve water movement, and packed ice adds Frost Walker.\n\nChestplates accept iron blocks, blaze powder, obsidian or arrows for general, fire, blast or projectile protection respectively."
 }

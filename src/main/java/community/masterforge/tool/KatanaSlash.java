@@ -19,8 +19,7 @@ final class KatanaSlash {
         if (parts == null) return false;
         int seconds = ticks / 20;
         int cost = 2 + seconds;
-        if (!player.isCreative() && blade.getMaxDamage() - blade.getDamageValue() <= cost
-            && blade.getOrDefault(MasterForge.TOOL_ENERGY.get(), 0) < 120L * cost) return false;
+        if (blade.getOrDefault(MasterForge.BROKEN.get(), false)) return false;
 
         float damage = (float) (1 + ToolModifiers.of(blade).attack(
             MaterialTraits.baseAttack(blade, parts, ToolType.BROADSWORD)) + AlienGrowth.attack(blade, parts));
@@ -49,7 +48,7 @@ final class KatanaSlash {
             var position = eye.lerp(end, f).add(side.scale(Math.sin(f * Math.PI) * radius));
             server.sendParticles(ParticleTypes.SWEEP_ATTACK, position.x, position.y, position.z, 1, 0, 0, 0, 0);
         }
-        if (!player.isCreative() && !community.masterforge.power.PowerCell.pay(blade, cost)) blade.setDamageValue(blade.getDamageValue() + cost);
+        blade.hurtAndBreak(cost, player, player.getUsedItemHand());
         player.getCooldowns().addCooldown(blade, 8);
         return true;
     }

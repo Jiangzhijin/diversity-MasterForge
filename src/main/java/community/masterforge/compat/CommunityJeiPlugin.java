@@ -338,7 +338,7 @@ public final class CommunityJeiPlugin implements IModPlugin {
                 List.of(components.getFirst()), armor, ItemStack.EMPTY).requiring(components.subList(1, 3)));
             for (var reagent : List.of(Items.RABBIT_FOOT, Items.FEATHER, Items.GOLDEN_CARROT, Items.TURTLE_SCUTE,
                     Items.PRISMARINE_SHARD, Items.PRISMARINE_CRYSTALS, Items.SUGAR, Items.IRON_BLOCK, Items.BLAZE_POWDER,
-                    Items.OBSIDIAN, Items.ARROW)) {
+                    Items.OBSIDIAN, Items.ARROW, Items.DIAMOND, Items.EMERALD, Items.PACKED_ICE)) {
                 var input = reagent.getDefaultInstance();
                 var upgraded = community.masterforge.tool.ModularArmor.applyArmorUpgrade(CraftingInput.of(2, 1, List.of(armor, input)));
                 if (!upgraded.isEmpty()) {
@@ -346,6 +346,14 @@ public final class CommunityJeiPlugin implements IModPlugin {
                     examples.add(new ProductionCategory.Entry(id("armor/upgrade/" + slot + "/" + path), armor,
                         List.of(input), upgraded, ItemStack.EMPTY));
                 }
+            }
+            var ingot = Items.NETHERITE_INGOT.getDefaultInstance();
+            var template = Items.NETHERITE_UPGRADE_SMITHING_TEMPLATE.getDefaultInstance();
+            var netherite = community.masterforge.tool.ModularArmor.applyArmorUpgrade(CraftingInput.of(3, 1,
+                List.of(armor, ingot, template)));
+            if (!netherite.isEmpty()) {
+                examples.add(new ProductionCategory.Entry(id("armor/netherite/" + slot), armor,
+                    List.of(ingot), netherite, ItemStack.EMPTY, template));
             }
             var star = Items.NETHER_STAR.getDefaultInstance();
             var soulbound = community.masterforge.tool.ModularArmor.applySoulbound(CraftingInput.of(2, 1, List.of(armor, star)));
