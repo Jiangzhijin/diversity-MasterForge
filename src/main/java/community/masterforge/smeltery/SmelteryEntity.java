@@ -205,7 +205,7 @@ public final class SmelteryEntity extends BlockEntity {
     }
 
     boolean start(Metal metal) {
-        if(!heating.isEmpty() || !canHeat(0) || !start(-1, metal, MoltenFluids.INGOT, metal.ingot().getDefaultInstance(), TICKS_PER_INGOT, 0)) return false;
+        if(!heating.isEmpty() || availableFuelTemperature() == 0 || !start(-1, metal, MoltenFluids.INGOT, metal.ingot().getDefaultInstance(), TICKS_PER_INGOT, 0)) return false;
         setChanged();
         return true;
     }
@@ -229,7 +229,9 @@ public final class SmelteryEntity extends BlockEntity {
         }
         tick();
         if((time & 3) == 0) alloy();
-        if(transferSpace() == 0 || !canHeat(0)) return;
+        if (transferSpace() == 0 || input.occupied.isEmpty()) return;
+        int availableHeat = availableFuelTemperature();
+        if (availableHeat == 0) return;
         for(int slot = input.occupied.nextSetBit(0), count = inputCount();
                 slot >= 0 && slot < count; slot = input.occupied.nextSetBit(slot + 1)) {
             if(heating.containsKey(slot)) continue;
@@ -239,7 +241,7 @@ public final class SmelteryEntity extends BlockEntity {
             var result = recipe.result();
             var metal = MoltenFluids.metal(result.fluid().value());
             int volume = result.amount();
-            if(metal != null && canHeat(recipe.temperature()) && start(slot, metal, volume, stack, recipe.heatingTicks(), recipe.temperature())) {
+            if(metal != null && availableHeat >= recipe.temperature() && start(slot, metal, volume, stack, recipe.heatingTicks(), recipe.temperature())) {
                 input.removeItem(slot, 1);
                 if(transferSpace() == 0) break;
             }
@@ -505,15 +507,19 @@ public final class SmelteryEntity extends BlockEntity {
         return level.getBlockEntity(pos) instanceof SearedTankEntity storage ? storage : null;
     }
 
-    private boolean canHeat(int temperature) {
-        if (hotBurnTicks > 0) return true;
-        if (temperature <= Melting.LAVA_TEMPERATURE &&
-                (burnTicks > 0 || legacyLava > 0 || community.masterforge.power.PowerCell.power(level, worldPosition, 2400, true))) return true;
-        for(BlockPos pos : tanks) {
+    private int availableFuelTemperature() {
+        if (hotBurnTicks > 0) return Melting.BLAZING_BLOOD_TEMPERATURE;
+        int available = burnTicks > 0 || legacyLava > 0 ? Melting.LAVA_TEMPERATURE : 0;
+        for (BlockPos pos : tanks) {
             var storage = fuelTank(pos);
-            if(storage != null && storage.amount() >= LAVA_PER_BURN && storage.fuelTemperature() >= Math.max(1, temperature)) return true;
+            if (storage == null || storage.amount() < LAVA_PER_BURN) continue;
+            available = Math.max(available, storage.fuelTemperature());
+            if (available >= Melting.BLAZING_BLOOD_TEMPERATURE) return available;
         }
-        return false;
+        if (available == 0 && community.masterforge.power.PowerCell.power(level, worldPosition, 2400, true)) {
+            return Melting.LAVA_TEMPERATURE;
+        }
+        return available;
     }
 
     private void refuel(boolean hot) {
