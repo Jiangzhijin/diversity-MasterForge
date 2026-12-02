@@ -116,14 +116,12 @@ public final class ModularArmor extends Item {
         result.set(MasterForge.COMPOSITION.get(), composition);
         result.set(DataComponents.DYED_COLOR, new DyedItemColor(plate.color));
         updateEquipmentAsset(result);
-        int durabilityGrade = Math.max(8, Math.round(
-            (core.armorStats().coreDurability().orElse(core.headDurability * .048F)
-                + plate.armorStats().platesDurability().orElse(plate.extraDurability * .09F)
-                + lining.armorStats().trimDurability().orElse(lining.handleDurability * .12F))
-                * core.armorStats().coreMultiplier() * lining.handleMultiplier));
-        result.set(DataComponents.MAX_DAMAGE, 5 * armor.type.getDurability(durabilityGrade));
+        var modifiers = ToolModifiers.of(shell);
+        if (reforge && !modifiers.fits(shell, composition)) return ItemStack.EMPTY;
+        result.set(DataComponents.MAX_DAMAGE, armor.durability(composition, modifiers));
         result.set(MasterForge.ARMOR_DURABILITY_UPGRADED.get(), true);
-        result.set(MasterForge.MODIFIERS.get(), ToolModifiers.of(shell));
+        result.set(MasterForge.MODIFIERS.get(), modifiers);
+        modifiers.applyNetheriteItemResistance(result);
         if (reforge && shell.has(MasterForge.ARMOR_VISION.get())) {
             result.set(MasterForge.ARMOR_VISION.get(), shell.get(MasterForge.ARMOR_VISION.get()));
         }
@@ -147,11 +145,27 @@ public final class ModularArmor extends Item {
         return result;
     }
 
+    private int durability(ToolComposition parts, ToolModifiers modifiers) {
+        var core = parts.head();
+        var plate = parts.binding();
+        var lining = parts.handle();
+        int grade = Math.max(8, Math.round(
+            (core.armorStats().coreDurability().orElse(core.headDurability * .048F)
+                + plate.armorStats().platesDurability().orElse(plate.extraDurability * .09F)
+                + lining.armorStats().trimDurability().orElse(lining.handleDurability * .12F))
+                * core.armorStats().coreMultiplier() * lining.handleMultiplier));
+        int base = type.getDurability(grade);
+        return 5 * (base + 250 * modifiers.points(ToolModifiers.Upgrade.DIAMOND)
+            + (base / 2) * modifiers.points(ToolModifiers.Upgrade.EMERALD)
+            + (base / 5) * modifiers.points(ToolModifiers.Upgrade.NETHERITE));
+    }
+
     private void updateArmorAttributes(ItemStack stack, Material plate, Material lining) {
         if (stack.getOrDefault(MasterForge.BROKEN.get(), false)) {
             stack.set(DataComponents.ATTRIBUTE_MODIFIERS, ItemAttributeModifiers.builder().build());
             return;
         }
+        var modifiers = ToolModifiers.of(stack);
         int defense = switch (type) {
             case HELMET, BOOTS -> 1 + plate.headDurability / 375;
             case CHESTPLATE -> 3 + plate.headDurability / 260;
@@ -161,17 +175,17 @@ public final class ModularArmor extends Item {
         var slot = EquipmentSlotGroup.bySlot(type.getSlot());
         var id = Identifier.fromNamespaceAndPath(MasterForge.MOD_ID, "forged_" + type.getName());
         var attributes = ItemAttributeModifiers.builder().add(Attributes.ARMOR,
-            new AttributeModifier(id, plate.armorStats().platesArmor().orElse((float) defense), AttributeModifier.Operation.ADD_VALUE), slot);
+            new AttributeModifier(id, plate.armorStats().platesArmor().orElse((float) defense) + modifiers.points(ToolModifiers.Upgrade.DIAMOND), AttributeModifier.Operation.ADD_VALUE), slot);
         float toughness = plate.armorStats().platesToughness().orElse(plate.headDurability / 400F)
             + lining.armorStats().trimToughness().orElse(lining.extraDurability / 140F);
-        float knockback = lining.armorStats().trimKnockbackResistance();
+        toughness += modifiers.points(ToolModifiers.Upgrade.EMERALD) + modifiers.points(ToolModifiers.Upgrade.NETHERITE);
+        float knockback = lining.armorStats().trimKnockbackResistance() + .05F * modifiers.points(ToolModifiers.Upgrade.NETHERITE);
         if (knockback > 0F) {
             attributes.add(Attributes.KNOCKBACK_RESISTANCE,
                 new AttributeModifier(id, knockback, AttributeModifier.Operation.ADD_VALUE), slot);
         }
         attributes.add(Attributes.ARMOR_TOUGHNESS,
             new AttributeModifier(id, toughness, AttributeModifier.Operation.ADD_VALUE), slot);
-        var modifiers = ToolModifiers.of(stack);
         if (modifiers.points(ToolModifiers.Upgrade.HIGH_STEP) > 0) {
             attributes.add(Attributes.STEP_HEIGHT,
                 new AttributeModifier(id, 0.5, AttributeModifier.Operation.ADD_VALUE), slot);
@@ -228,14 +242,17 @@ public final class ModularArmor extends Item {
 
     public static ItemStack applyArmorUpgrade(CraftingInput input) {
         var items = input.items().stream().filter(stack -> !stack.isEmpty()).toList();
-        if (items.size() != 2) return ItemStack.EMPTY;
-        var stack = items.getFirst().getItem() instanceof ModularArmor ? items.getFirst() : items.getLast();
-        var reagent = stack == items.getFirst() ? items.getLast() : items.getFirst();
+        if (items.size() < 2 || items.size() > 3) return ItemStack.EMPTY;
+        var stack = items.stream().filter(item -> item.getItem() instanceof ModularArmor).findFirst().orElse(ItemStack.EMPTY);
         if (!(stack.getItem() instanceof ModularArmor armor)
                 || stack.getOrDefault(MasterForge.BROKEN.get(), false)) return ItemStack.EMPTY;
         var parts = stack.get(MasterForge.COMPOSITION.get());
         if (parts == null) return ItemStack.EMPTY;
-        var upgrade = armor.upgradeFor(reagent);
+        var ingredients = items.stream().filter(item -> item != stack).toList();
+        var upgrade = ingredients.size() == 1 ? armor.upgradeFor(ingredients.getFirst())
+            : ingredients.stream().anyMatch(item -> item.is(Items.NETHERITE_INGOT))
+                && ingredients.stream().anyMatch(item -> item.is(Items.NETHERITE_UPGRADE_SMITHING_TEMPLATE))
+                ? ToolModifiers.Upgrade.NETHERITE : null;
         if (upgrade == null) return ItemStack.EMPTY;
         var modifiers = ToolModifiers.of(stack);
         int points = modifiers.points(upgrade);
@@ -248,11 +265,23 @@ public final class ModularArmor extends Item {
         var updated = new ToolModifiers(progress);
         if (!updated.fits(stack, parts)) return ItemStack.EMPTY;
         result.set(MasterForge.MODIFIERS.get(), updated);
+        if (upgrade == ToolModifiers.Upgrade.NETHERITE || upgrade == ToolModifiers.Upgrade.DIAMOND
+                || upgrade == ToolModifiers.Upgrade.EMERALD) {
+            int max = armor.durability(parts, updated);
+            result.set(DataComponents.MAX_DAMAGE, max);
+            result.set(MasterForge.ARMOR_DURABILITY_UPGRADED.get(), true);
+            if (upgrade == ToolModifiers.Upgrade.EMERALD) {
+                result.setDamageValue(Math.max(0, stack.getDamageValue() - max / 2));
+            }
+        }
+        updated.applyNetheriteItemResistance(result);
         armor.updateArmorAttributes(result, parts.binding(), parts.handle());
         return result;
     }
 
     private ToolModifiers.Upgrade upgradeFor(ItemStack reagent) {
+        if (reagent.is(Items.DIAMOND)) return ToolModifiers.Upgrade.DIAMOND;
+        if (reagent.is(Items.EMERALD)) return ToolModifiers.Upgrade.EMERALD;
         var choices = switch (type) {
             case HELMET -> java.util.List.of(ToolModifiers.Upgrade.NIGHT_VISION, ToolModifiers.Upgrade.RESPIRATION,
                 ToolModifiers.Upgrade.AQUA_AFFINITY);

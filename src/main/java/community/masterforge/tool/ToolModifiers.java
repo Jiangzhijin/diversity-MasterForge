@@ -39,6 +39,7 @@ public record ToolModifiers(Map<Upgrade, Integer> progress) {
     public enum Upgrade implements StringRepresentable {
         DIAMOND("diamond", 1, 1, () -> Items.DIAMOND, null, 0),
         EMERALD("emerald", 1, 1, () -> Items.EMERALD, null, 0),
+        NETHERITE("netherite", 1, 1, () -> Items.NETHERITE_INGOT, null, 0, () -> Items.NETHERITE_UPGRADE_SMITHING_TEMPLATE),
         HASTE("haste", 50, 5, () -> Items.REDSTONE, () -> Items.REDSTONE_BLOCK, 9),
         SHARPNESS("sharpness", 72, 5, () -> Items.QUARTZ, () -> Items.QUARTZ_BLOCK, 4),
         REINFORCED("reinforced", 1, 5, () -> MasterForge.REINFORCEMENT.get(), null, 0),
@@ -330,9 +331,13 @@ public record ToolModifiers(Map<Upgrade, Integer> progress) {
         if(points != start) tool.set(MasterForge.MODIFIERS.get(), modifiers.with(Upgrade.LUCK, points));
     }
 
-    public int durability(int base) { return base + points(Upgrade.DIAMOND) * 500 + points(Upgrade.EMERALD) * (base / 2); }
+    public int durability(int base) {
+        return base + points(Upgrade.DIAMOND) * 500 + points(Upgrade.EMERALD) * (base / 2)
+            + points(Upgrade.NETHERITE) * (base / 5);
+    }
 
     public ToolMaterial harvest(ToolMaterial base) {
+        if (points(Upgrade.NETHERITE) > 0) return ToolMaterial.NETHERITE;
         int level = harvestRank(base);
         if(points(Upgrade.EMERALD) > 0 && level < 2) level++;
         if(points(Upgrade.DIAMOND) > 0 && level < 3) level++;
@@ -346,7 +351,7 @@ public record ToolModifiers(Map<Upgrade, Integer> progress) {
     }
 
     public float miningSpeed(float base) {
-        float speed = base + points(Upgrade.DIAMOND) * 0.5F;
+        float speed = base * (1F + 0.25F * points(Upgrade.NETHERITE)) + points(Upgrade.DIAMOND) * 0.5F;
         int haste = points(Upgrade.HASTE);
         for(int i = 0; i < haste; i++) {
             speed += speed <= 15F ? 0.15F - 0.05F * speed / 15F
@@ -357,7 +362,7 @@ public record ToolModifiers(Map<Upgrade, Integer> progress) {
     }
 
     public float attack(float base) {
-        float damage = base;
+        float damage = base * (1F + 0.2F * points(Upgrade.NETHERITE));
         int sharpness = points(Upgrade.SHARPNESS);
         for(int i = 0; i < sharpness; i++) {
             damage += damage <= 10F ? 0.05F - 0.025F * damage / 10F
@@ -365,6 +370,14 @@ public record ToolModifiers(Map<Upgrade, Integer> progress) {
         }
         damage += (sharpness / Upgrade.SHARPNESS.perLevel) * 0.25F + points(Upgrade.DIAMOND);
         return points(Upgrade.SILKTOUCH) > 0 ? Math.max(1F, damage - 3F) : damage;
+    }
+
+    public void applyNetheriteItemResistance(ItemStack equipment) {
+        if (points(Upgrade.NETHERITE) > 0) {
+            var component = net.minecraft.core.component.DataComponents.DAMAGE_RESISTANT;
+            var resistance = Items.NETHERITE_INGOT.getDefaultInstance().get(component);
+            if (resistance != null) equipment.set(component, resistance);
+        }
     }
 
     public float attackSpeed(ToolType type) {

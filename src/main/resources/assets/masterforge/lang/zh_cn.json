@@ -2216,5 +2216,6 @@
   "modifier.masterforge.fire_protection": "火焰保护",
   "modifier.masterforge.blast_protection": "爆炸保护",
   "modifier.masterforge.projectile_protection": "弹射物保护",
-  "trait.masterforge.duritae": "坚固：有 12% 概率免除工具磨损"
+  "trait.masterforge.duritae": "坚固：有 12% 概率免除工具磨损",
+  "modifier.masterforge.netherite": "下界合金"
 }

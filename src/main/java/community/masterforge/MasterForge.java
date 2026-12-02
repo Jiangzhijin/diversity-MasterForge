@@ -1793,6 +1793,7 @@ public final class MasterForge {
         if (shield > composition.overslimeCapacity()) stack.set(OVERSLIME.get(), composition.overslimeCapacity());
         stack.set(DataComponents.ITEM_MODEL, Identifier.fromNamespaceAndPath(MOD_ID, tool.type.id));
         var modifiers = ToolModifiers.of(stack);
+        modifiers.applyNetheriteItemResistance(stack);
         stack.set(DataComponents.MAX_DAMAGE, tool.durability(stack, composition));
         stack.remove(DataComponents.REPAIRABLE);
         tool.updateAttack(stack, composition, stack.getOrDefault(BROKEN.get(), false));
