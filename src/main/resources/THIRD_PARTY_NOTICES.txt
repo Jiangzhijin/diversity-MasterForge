@@ -41,3 +41,6 @@ Additional tool, modifier, cast, workstation, smeltery and fluid sprites
 are imported from the Minecraft 1.20.1 branch of Tinkers' Construct.
 Source: https://github.com/SlimeKnights/TinkersConstruct/tree/1.20.1
 Copyright (c) 2022 SlimeKnights. See licenses/tconstruct-1.20.1.txt.
+
+Material-specific armor part icons multiply the upstream grayscale sprites
+by the existing MasterForge material colors.
