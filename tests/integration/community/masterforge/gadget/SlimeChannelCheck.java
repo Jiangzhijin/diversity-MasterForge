@@ -44,9 +44,18 @@ public final class SlimeChannelCheck {
         item.setDeltaMovement(Vec3.ZERO);
         item.applyEffectsFromBlocks(edge, edge);
         check(item.getDeltaMovement().distanceTo(new Vec3(0D, .045D, 0D)) < 1E-6, "wall channel did not lift item");
+        for (var liquid : java.util.List.of(MasterForge.BLUE_SLIME_LIQUID, MasterForge.PURPLE_SLIME_LIQUID)) {
+            level.setBlockAndUpdate(pos, liquid.get().defaultBlockState());
+            zombie.setPos(center);
+            zombie.setDeltaMovement(Vec3.ZERO);
+            zombie.baseTick();
+            zombie.travel(new Vec3(1, 0, 0));
+            check(zombie.getX() > center.x, "living entity cannot move through " + liquid.getId());
+        }
+        level.removeBlock(pos, false);
         item.discard();
         zombie.discard();
-        System.out.println("SLIME_CHANNEL_CHECK_PASSED: actual collision scan, floor items and mobs, wall lift and live redstone pause");
+        System.out.println("SLIME_CHANNEL_CHECK_PASSED: actual collision scan, floor items and mobs, wall lift, live redstone pause and island slime swimming");
     }
 
     private static void check(boolean valid, String reason) {

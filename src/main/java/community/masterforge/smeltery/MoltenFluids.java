@@ -5,6 +5,8 @@ import java.util.EnumMap;
 import java.util.Map;
 import java.util.function.Supplier;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.MoverType;
 import net.minecraft.world.item.BucketItem;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.LiquidBlock;
@@ -13,6 +15,7 @@ import net.minecraft.world.level.material.FlowingFluid;
 import net.minecraft.world.level.material.PushReaction;
 import net.minecraft.world.level.material.Fluid;
 import net.minecraft.world.level.material.Fluids;
+import net.minecraft.world.phys.Vec3;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.common.NeoForgeMod;
 import net.neoforged.neoforge.fluids.BaseFlowingFluid;
@@ -35,7 +38,8 @@ public final class MoltenFluids {
         for(var metal : Metal.values()) {
             if(metal == Metal.WATER || metal == Metal.LAVA || metal == Metal.MILK) continue;
             String id = "molten_" + metal.id();
-            var type = TYPES.register(id, () -> new FluidType(fluidType(metal)));
+            var type = TYPES.register(id, () -> isIslandSlime(metal)
+                ? new IslandSlimeFluidType(fluidType(metal)) : new FluidType(fluidType(metal)));
             SOURCES.put(metal, FLUIDS.register(id, () -> new BaseFlowingFluid.Source(properties(metal, type))));
             FLOWS.put(metal, FLUIDS.register("flowing_" + id, () -> new BaseFlowingFluid.Flowing(properties(metal, type))));
         }
@@ -45,6 +49,31 @@ public final class MoltenFluids {
 
     public static boolean isIslandSlime(Metal material) {
         return material == Metal.BLUE_SLIME || material == Metal.PURPLE_SLIME;
+    }
+
+    private static final class IslandSlimeFluidType extends FluidType {
+        private IslandSlimeFluidType(Properties properties) {
+            super(properties);
+        }
+
+        @Override
+        public boolean move(LivingEntity entity, Vec3 input, double gravity) {
+            // 自定义液体需要显式执行游泳移动，否则不会进入原版水或岩浆的移动分支。
+            boolean falling = entity.getDeltaMovement().y <= 0.0;
+            double oldY = entity.getY();
+            float speed = 0.02F * (float) entity.getAttributeValue(NeoForgeMod.SWIM_SPEED);
+            entity.moveRelative(speed, input);
+            entity.move(MoverType.SELF, entity.getDeltaMovement());
+
+            Vec3 motion = entity.getDeltaMovement().multiply(0.8, 0.8, 0.8);
+            motion = entity.getFluidFallingAdjustedMovement(gravity, falling, motion);
+            // 池边有足够空间时抬升实体，使其能越过一格高的池壁。
+            if (entity.horizontalCollision && entity.isFree(motion.x, motion.y + 0.6 - entity.getY() + oldY, motion.z)) {
+                motion = motion.with(net.minecraft.core.Direction.Axis.Y, 0.3);
+            }
+            entity.setDeltaMovement(motion);
+            return true;
+        }
     }
 
     private static FluidType.Properties fluidType(Metal material) {

@@ -6,7 +6,7 @@ MasterForge 是为 **Ominiworld 5** 开发的匠魂风格模组。玩家可以�
 
 | 项目 | 版本 |
 | --- | --- |
-| MasterForge | 0.36.8 |
+| MasterForge | 0.36.9 |
 | Minecraft | 26.3 |
 | NeoForge | 26.3.0.103 或更高的兼容版本 |
 | Java | 25 |
