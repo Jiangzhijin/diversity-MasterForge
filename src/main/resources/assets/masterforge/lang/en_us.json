@@ -2209,5 +2209,9 @@
   "fluid_type.masterforge.molten_rose_gold": "Molten Rose Gold",
   "block.masterforge.molten_rose_gold": "Molten Rose Gold",
   "item.masterforge.molten_rose_gold_bucket": "Rose Gold Bucket",
-  "material.masterforge.rose_gold": "Rose Gold"
+  "material.masterforge.rose_gold": "Rose Gold",
+  "gui.masterforge.smeltery.capacity_details": "Capacity %s mB\nUsed %s mB\nFree %s mB",
+  "gui.masterforge.smeltery.units": "%s: %s blocks, %s ingots, %s nuggets, %s mB",
+  "jade.masterforge.casting_cooling": "Cooling remaining: %s ticks",
+  "config.jade.plugin_masterforge.foundry_contents": "Foundry contents"
 }

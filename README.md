@@ -6,7 +6,7 @@ MasterForge 是为 **Ominiworld 5** 开发的匠魂风格模组。玩家可以�
 
 | 项目 | 版本 |
 | --- | --- |
-| MasterForge | 0.36.9 |
+| MasterForge | 0.36.10 |
 | Minecraft | 26.3 |
 | NeoForge | 26.3.0.103 或更高的兼容版本 |
 | Java | 25 |
@@ -26,6 +26,12 @@ MasterForge 是为 **Ominiworld 5** 开发的匠魂风格模组。玩家可以�
 - `src/main/resources/` 包含贴图、模型、语言文件和游戏数据。
 - `datapacks/ominiworld5-masterforge-materials/` 包含 O5 专用材料数据。
 - `development/` 包含部件和盔甲的贴图生成脚本。
+
+## 冶炼与浇铸自动化
+
+- 浇铸口基础流速为 12 mB/t。相邻水平面放铜块可升至 24 mB/t，放金块可升至 48 mB/t。
+- 浇铸台或浇铸盆的相邻水平面放浮冰或蓝冰，每块分别额外推进 2 或 4 个冷却刻。冷却完成后，下方漏斗可取走成品，留在台上的可复用铸模可继续浇铸。
+- 其他模组在通用 `c:ores/<金属>` 或 `c:raw_materials/<金属>` 标签注册的对应矿物可共用已支持金属的冶炼配方。
 
 ## 从旧命名空间升级
 

@@ -1,6 +1,6 @@
 {
   "type": "masterforge:melting",
-  "ingredient": "masterforge:ardite_ore",
+  "ingredient": "#c:ores/ardite",
   "result": {
     "id": "masterforge:molten_ardite",
     "amount": 288

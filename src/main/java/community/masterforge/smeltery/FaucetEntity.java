@@ -14,7 +14,7 @@ import net.neoforged.neoforge.fluids.FluidStack;
 import net.neoforged.neoforge.transfer.fluid.FluidResource;
 
 public final class FaucetEntity extends BlockEntity {
-    static final int FLOW_PER_TICK = 6;
+    static final int FLOW_PER_TICK = 12;
     private FluidResource fluid = FluidResource.EMPTY;
     private FluidResource filter = FluidResource.EMPTY;
     private boolean manual;

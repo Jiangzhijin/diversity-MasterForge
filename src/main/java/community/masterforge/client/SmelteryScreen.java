@@ -129,8 +129,23 @@ final class SmelteryScreen extends AbstractContainerScreen<SmelteryMenu> {
         }
         Segment hit = liquidAt(mouseX, mouseY);
         if(hit != null) {
-            g.setTooltipForNextFrame(Component.translatable("gui.masterforge.smeltery.liquid_hint",
-                name(hit.metal()), menu.amount(hit.metal())), mouseX, mouseY);
+            int amount = menu.amount(hit.metal());
+            Component label = Component.translatable("gui.masterforge.smeltery.liquid_hint", name(hit.metal()), amount);
+            if(hit.metal().hasIngotCast() && (InputConstants.isKeyDown(InputConstants.KEY_LSHIFT)
+                    || InputConstants.isKeyDown(InputConstants.KEY_RSHIFT))) {
+                int ingot = community.masterforge.smeltery.MoltenFluids.INGOT;
+                int block = hit.metal().basinVolume();
+                int nugget = ingot / 9;
+                int remainder = block > 0 ? amount % block : amount;
+                label = Component.translatable("gui.masterforge.smeltery.units", name(hit.metal()),
+                    block > 0 ? amount / block : 0, remainder / ingot, remainder % ingot / nugget, remainder % nugget);
+            }
+            g.setTooltipForNextFrame(label, mouseX, mouseY);
+        } else if(menu.formed() && isHovering(LIQUID_X, TOP, 52, 52, mouseX, mouseY)) {
+            int used = 0;
+            for(Metal metal : Metal.values()) used += menu.amount(metal);
+            g.setTooltipForNextFrame(Component.translatable("gui.masterforge.smeltery.capacity_details",
+                menu.capacity(), used, Math.max(0, menu.capacity() - used)), mouseX, mouseY);
         } else if(isHovering(FUEL_X, TOP, 12, 52, mouseX, mouseY)) {
             g.setTooltipForNextFrame(Component.translatable("gui.masterforge.smeltery.fuel", menu.fuel(), menu.fuelCapacity())
                 .append("\n").append(Component.translatable("gui.masterforge.smeltery.burn_ticks", menu.burnTicks()))

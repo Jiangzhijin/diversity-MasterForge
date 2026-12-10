@@ -95,7 +95,7 @@ public final class SmelteryEntity extends BlockEntity {
         }
 
         @Override public boolean canPlaceItem(int slot, ItemStack stack) {
-            return !isRemoved() && center != null && slot < inputCount() && canMelt(stack);
+            return !isRemoved() && center != null && slot < inputCount() && !heating.containsKey(slot) && canMelt(stack);
         }
 
         @Override public boolean canPlaceItemThroughFace(int slot, ItemStack stack, Direction side) {
@@ -309,11 +309,17 @@ public final class SmelteryEntity extends BlockEntity {
     }
 
     ItemStack displayedInput(int slot) {
-        ItemStack queued = input.getItem(slot);
         Charge charge = heating.get(slot);
-        if(charge == null) return queued;
-        if(!ItemStack.isSameItemSameComponents(charge.input, queued)) return charge.input;
-        return queued.copyWithCount(Math.min(queued.getMaxStackSize(), queued.getCount() + charge.input.getCount()));
+        return charge == null ? input.getItem(slot) : charge.input;
+    }
+
+    ItemStack takeInput(int slot, int amount) {
+        if(amount <= 0) return ItemStack.EMPTY;
+        Charge charge = heating.remove(slot);
+        if(charge == null) return input.removeItem(slot, amount);
+        reservedVolume -= charge.volume;
+        setChanged();
+        return charge.input;
     }
 
     private Melting meltingRecipe(ItemStack stack) {

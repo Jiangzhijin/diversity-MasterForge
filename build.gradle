@@ -2,7 +2,7 @@ plugins {
     id 'java-library'
     id 'net.neoforged.moddev' version '2.0.148'
 }
-version = '0.36.9'
+version = '0.36.10'
 group = 'community.masterforge'
 base { archivesName = mod_name }
 java.toolchain.languageVersion = JavaLanguageVersion.of(25)
@@ -42,6 +42,8 @@ dependencies {
     def neoMantle = 'curse.maven:neomantle-1809664:9645607'
     compileOnly neoMantle
     compileOnly 'maven.modrinth:ae2:PDPQ4WfW'
+    compileOnly 'maven.modrinth:jade:dVB8U7Td'
+    if (providers.gradleProperty('testJade').isPresent()) runtimeOnly 'maven.modrinth:jade:dVB8U7Td'
     def testNeoMantle = providers.gradleProperty('testNeoMantle').isPresent()
     implementation "mezz.jei:jei-26.3-neoforge:${testNeoMantle ? '31.17.0.95' : '31.13.0.67'}"
     if (testNeoMantle) {

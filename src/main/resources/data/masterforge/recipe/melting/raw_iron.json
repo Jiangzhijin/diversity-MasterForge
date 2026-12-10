@@ -1,6 +1,6 @@
 {
   "type": "masterforge:melting",
-  "ingredient": "minecraft:raw_iron",
+  "ingredient": "#c:raw_materials/iron",
   "result": {
     "id": "masterforge:molten_iron",
     "amount": 144

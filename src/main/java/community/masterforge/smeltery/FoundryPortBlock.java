@@ -37,6 +37,18 @@ import net.minecraft.world.phys.BlockHitResult;
 public final class FoundryPortBlock extends Block implements EntityBlock {
     private static final BooleanProperty POWERED = BlockStateProperties.POWERED;
 
+    private static final java.util.Map<Direction, net.minecraft.world.phys.shapes.VoxelShape> FAUCET_SHAPES =
+        net.minecraft.world.phys.shapes.Shapes.rotateHorizontal(net.minecraft.world.phys.shapes.Shapes.or(
+            box(3, 3, 15, 13, 11, 16), box(4, 4, 10, 12, 6, 15),
+            box(4, 6, 10, 6, 10.5, 15), box(10, 6, 10, 12, 10.5, 15),
+            box(5, 3.5, 11, 11, 4, 15)));
+
+    @Override protected net.minecraft.world.phys.shapes.VoxelShape getShape(BlockState state, BlockGetter level,
+            BlockPos pos, net.minecraft.world.phys.shapes.CollisionContext context) {
+        return state.is(MasterForge.FAUCET.get()) ? FAUCET_SHAPES.get(state.getValue(BlockStateProperties.HORIZONTAL_FACING))
+            : super.getShape(state, level, pos, context);
+    }
+
     public FoundryPortBlock(Properties properties) {
         super(properties);
         registerDefaultState(stateDefinition.any().setValue(BlockStateProperties.HORIZONTAL_FACING, Direction.NORTH).setValue(POWERED, false));
@@ -187,11 +199,7 @@ public final class FoundryPortBlock extends Block implements EntityBlock {
             if (FoundryDrainLinks.controllerAt(level, attached) != smeltery) return null;
         }
         if (smeltery.center() == null) return null;
-        BlockPos origin = smeltery.center();
-        Direction outward = attached.getX() < origin.getX() ? Direction.WEST
-            : attached.getX() >= origin.getX() + smeltery.width() ? Direction.EAST
-            : attached.getZ() < origin.getZ() ? Direction.NORTH : Direction.SOUTH;
-        return facing == outward ? new Outlet(smeltery.liquids(), smeltery) : null;
+        return new Outlet(smeltery.liquids(), smeltery);
     }
 
     static boolean pour(Level level, BlockPos pos, BlockState state) {

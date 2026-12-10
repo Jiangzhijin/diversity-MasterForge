@@ -2227,5 +2227,9 @@
   "fluid_type.masterforge.molten_rose_gold": "熔融玫瑰金",
   "block.masterforge.molten_rose_gold": "熔融玫瑰金",
   "item.masterforge.molten_rose_gold_bucket": "玫瑰金桶",
-  "material.masterforge.rose_gold": "玫瑰金"
+  "material.masterforge.rose_gold": "玫瑰金",
+  "gui.masterforge.smeltery.capacity_details": "总容积 %s mB\n已用 %s mB\n空余 %s mB",
+  "gui.masterforge.smeltery.units": "%s：%s块%s锭%s粒%s mB",
+  "jade.masterforge.casting_cooling": "剩余冷却：%s 刻",
+  "config.jade.plugin_masterforge.foundry_contents": "冶炼与浇铸内容物"
 }

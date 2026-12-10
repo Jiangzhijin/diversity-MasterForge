@@ -237,7 +237,7 @@ public final class CastingEntity extends BlockEntity {
         result = plan.result();
         if(plan.consume()) mold = ItemStack.EMPTY;
         intake.clear();
-        targetVolume = 0;
+        targetVolume = plan.volume();
         startCooling(plan.ticks(), animatePour);
     }
 
@@ -250,7 +250,9 @@ public final class CastingEntity extends BlockEntity {
 
     boolean hasResult() { return !result.isEmpty(); }
 
-    int cooling() { return cooling; }
+    public int cooling() { return cooling; }
+
+    public int visibleCastingAmount() { return cooling > 0 ? targetVolume : 0; }
 
     void tick() {
         if (hasCooledResult() && level instanceof ServerLevel && (level.getGameTime() & 3) == 0) {
@@ -287,6 +289,7 @@ public final class CastingEntity extends BlockEntity {
             }
             cooling = Math.max(0, cooling - rate);
             if(cooling == 0) {
+                targetVolume = 0;
                 liquid = null;
                 recipeFluid = FluidStack.EMPTY;
                 stream = false;

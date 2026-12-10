@@ -1,6 +1,6 @@
 {
   "type": "masterforge:melting",
-  "ingredient": "masterforge:aluminum_ore",
+  "ingredient": "#c:ores/aluminum",
   "result": {
     "id": "masterforge:molten_aluminum",
     "amount": 288

@@ -1,6 +1,6 @@
 {
   "type": "masterforge:melting",
-  "ingredient": "masterforge:raw_tin",
+  "ingredient": "#c:raw_materials/tin",
   "result": {
     "id": "masterforge:molten_tin",
     "amount": 144

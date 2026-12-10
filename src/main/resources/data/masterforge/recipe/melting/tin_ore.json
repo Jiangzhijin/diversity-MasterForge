@@ -1,0 +1,9 @@
+{
+  "type": "masterforge:melting",
+  "ingredient": "#c:ores/tin",
+  "result": {
+    "id": "masterforge:molten_tin",
+    "amount": 288
+  },
+  "temperature": 325
+}

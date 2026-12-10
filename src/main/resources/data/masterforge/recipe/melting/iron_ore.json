@@ -1,9 +1,6 @@
 {
   "type": "masterforge:melting",
-  "ingredient": [
-    "minecraft:iron_ore",
-    "minecraft:deepslate_iron_ore"
-  ],
+  "ingredient": "#c:ores/iron",
   "result": {
     "id": "masterforge:molten_iron",
     "amount": 288

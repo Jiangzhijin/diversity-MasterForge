@@ -1,7 +1,7 @@
 license="MIT"
 [[mods]]
 modId="masterforge"
-version="0.36.9"
+version="0.36.10"
 displayName="MasterForge"
 authors="MasterForge"
 description="""Community reimplementation for Minecraft 26.3. Includes persistent workshops, modular melee and ranged tools, material traits, a multiblock foundry, casting automation, slime islands and an illustrated workshop guide."""

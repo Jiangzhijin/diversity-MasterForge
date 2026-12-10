@@ -70,22 +70,24 @@ public final class NonmetalCastingCheck {
         level.setBlock(basinPos.above(), faucetState, Block.UPDATE_ALL);
         check(basin.place(Items.OAK_PLANKS.getDefaultInstance()), "plank was rejected from the basin");
         var faucet = (FaucetEntity)level.getBlockEntity(basinPos.above());
-        check(faucet.toggle(level) && tank.amount() == 994, "faucet did not start with exactly one 6 mB step");
+        int step = FaucetEntity.FLOW_PER_TICK;
+        int partial = 11 * step;
+        check(faucet.toggle(level) && tank.amount() == 1000 - step, "faucet did not start with exactly one flow step");
         for(int tick = 0; tick < 10; tick++) faucet.tick(level);
-        check(basin.visibleRecipeFluid().getAmount() == 66 && Math.abs(basin.fill(0) - 66F / 250) < .01F,
+        check(basin.visibleRecipeFluid().getAmount() == partial && Math.abs(basin.fill(0) - partial / 250F) < .01F,
             "partial fill or visible height was incorrect");
         var oldBasin = basin.saveWithoutMetadata(level.registryAccess());
         oldBasin.remove("target_volume");
         basin.loadWithComponents(net.minecraft.world.level.storage.TagValueInput.create(
             net.minecraft.util.ProblemReporter.DISCARDING, level.registryAccess(), oldBasin));
         basin.tick();
-        check(Math.abs(basin.fill(0) - 66F / 250) < .01F, "surviving old partial cast did not restore its fluid height");
+        check(Math.abs(basin.fill(0) - partial / 250F) < .01F, "surviving old partial cast did not restore its fluid height");
         var flowing = (FaucetEntity)net.minecraft.world.level.block.entity.BlockEntity.loadStatic(basinPos.above(), faucetState,
             faucet.saveWithFullMetadata(level.registryAccess()), level.registryAccess());
         flowing.setLevel(level);
         check(faucet.toggle(level), "faucet could not stop");
         faucet.tick(level);
-        check(tank.amount() == 934 && !flowing.visibleFluid().isEmpty(), "paused faucet lost remaining liquid or failed to save flow");
+        check(tank.amount() == 1000 - partial && !flowing.visibleFluid().isEmpty(), "paused faucet lost remaining liquid or failed to save flow");
         while(!flowing.visibleFluid().isEmpty()) flowing.tick(level);
         check(tank.amount() == 750 && basin.visibleRecipeFluid().getAmount() == 250, "resumed faucet did not stop at exactly 250 mB");
         basin.tick();

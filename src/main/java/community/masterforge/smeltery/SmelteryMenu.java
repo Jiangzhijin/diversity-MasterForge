@@ -48,13 +48,15 @@ public final class SmelteryMenu extends AbstractContainerMenu {
                 return index(cell) < MAX_INPUT ? furnace.displayedInput(index(cell)) : ItemStack.EMPTY;
             }
             @Override public void setItem(int cell, ItemStack stack) {
-                if(index(cell) < MAX_INPUT) furnace.input().setItem(index(cell), stack);
+                if(index(cell) >= MAX_INPUT) return;
+                if(stack.isEmpty()) furnace.takeInput(index(cell), Integer.MAX_VALUE);
+                else furnace.input().setItem(index(cell), stack);
             }
             @Override public ItemStack removeItem(int cell, int amount) {
-                return index(cell) < MAX_INPUT ? furnace.input().removeItem(index(cell), amount) : ItemStack.EMPTY;
+                return index(cell) < MAX_INPUT ? furnace.takeInput(index(cell), amount) : ItemStack.EMPTY;
             }
             @Override public ItemStack removeItemNoUpdate(int cell) {
-                return index(cell) < MAX_INPUT ? furnace.input().removeItemNoUpdate(index(cell)) : ItemStack.EMPTY;
+                return index(cell) < MAX_INPUT ? furnace.takeInput(index(cell), Integer.MAX_VALUE) : ItemStack.EMPTY;
             }
             @Override public void setChanged() { furnace.setChanged(); }
         };
@@ -65,7 +67,8 @@ public final class SmelteryMenu extends AbstractContainerMenu {
                 @Override public boolean isActive() {
                     return firstVisibleSlot() + index < count.get() || hasItem();
                 }
-                @Override public boolean mayPickup(Player player) { return isActive() && remaining(index) == 0; }
+                @Override public boolean mayPickup(Player player) { return isActive(); }
+                @Override public int getMaxStackSize() { return 1; }
                 @Override public boolean mayPlace(ItemStack stack) {
                     return firstVisibleSlot() + index < count.get() && remaining(index) == 0 && canMelt(stack);
                 }
@@ -181,7 +184,11 @@ public final class SmelteryMenu extends AbstractContainerMenu {
         ItemStack stack = slot.getItem();
         ItemStack original = stack.copy();
         if(index < VISIBLE) {
-            if(!moveItemStackTo(stack, VISIBLE, slots.size(), true)) return ItemStack.EMPTY;
+            ItemStack transfer = stack.copy();
+            if(!moveItemStackTo(transfer, VISIBLE, slots.size(), true)) return ItemStack.EMPTY;
+            ItemStack removed = slot.remove(original.getCount() - transfer.getCount());
+            slot.onTake(player, removed);
+            return original;
         } else if(firstVisibleSlot() >= count.get() || !canMelt(stack) || !moveItemStackTo(stack, 0, Math.min(VISIBLE, count.get() - firstVisibleSlot()), false)) {
             return ItemStack.EMPTY;
         }

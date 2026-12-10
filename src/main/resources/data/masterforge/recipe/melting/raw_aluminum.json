@@ -1,6 +1,6 @@
 {
   "type": "masterforge:melting",
-  "ingredient": "masterforge:raw_aluminum",
+  "ingredient": "#c:raw_materials/aluminum",
   "result": {
     "id": "masterforge:molten_aluminum",
     "amount": 144

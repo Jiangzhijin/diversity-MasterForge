@@ -1,6 +1,6 @@
 {
   "type": "masterforge:melting",
-  "ingredient": "minecraft:raw_copper",
+  "ingredient": "#c:raw_materials/copper",
   "result": {
     "id": "masterforge:molten_copper",
     "amount": 144

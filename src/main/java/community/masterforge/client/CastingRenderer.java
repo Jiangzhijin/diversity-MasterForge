@@ -23,6 +23,7 @@ final class CastingRenderer implements BlockEntityRenderer<CastingEntity, Castin
     static final class State extends BlockEntityRenderState {
         final ItemStackRenderState item = new ItemStackRenderState();
         boolean basin;
+        boolean basinBlock;
         float fill;
         Metal liquid;
         MoltenGeometry.Appearance recipeFluid;
@@ -47,7 +48,10 @@ final class CastingRenderer implements BlockEntityRenderer<CastingEntity, Castin
             var above = table.getLevel().getBlockState(table.getBlockPos().above());
             if(above.is(MasterForge.FAUCET.get())) state.faucet = above.getValue(BlockStateProperties.HORIZONTAL_FACING);
         }
-        context.itemModelResolver().updateForTopItem(state.item, table.displayedItem(), ItemDisplayContext.FIXED,
+        var displayed = table.displayedItem();
+        state.basinBlock = state.basin && table.cooling() == 0 && displayed.getItem() instanceof net.minecraft.world.item.BlockItem;
+        context.itemModelResolver().updateForTopItem(state.item, displayed,
+            state.basinBlock ? ItemDisplayContext.NONE : ItemDisplayContext.FIXED,
             table.getLevel(), null, (int) table.getBlockPos().asLong());
     }
 
@@ -79,9 +83,10 @@ final class CastingRenderer implements BlockEntityRenderer<CastingEntity, Castin
         }
         if(!state.item.isEmpty()) {
             pose.pushPose();
-            pose.translate(0.5F, state.basin ? 0.5F : 0.96F, 0.5F);
+            pose.translate(0.5F, state.basinBlock ? 0.56F : state.basin ? 0.5F : 0.96F, 0.5F);
             if(!state.basin) pose.rotateDegrees(Axis.XP, 90F);
-            pose.scale(0.68F, 0.68F, 0.68F);
+            float scale = state.basinBlock ? 0.75F : 0.68F;
+            pose.scale(scale, scale, scale);
             state.item.submit(pose, nodes, state.lightCoords, OverlayTexture.NO_OVERLAY, 0);
             pose.popPose();
         }

@@ -72,6 +72,12 @@ public final class MaximumSmelteryCheck {
         for(int i = 0; i < 371; i++) restored.tick();
         check(restored.amount(Metal.GOLD) == 1 && restored.input().getItem(last).getCount() == 1
             && restored.occupiedInputExtent() == SmelteryMenu.MAX_INPUT, "last slot progress or material lost on reload");
+        var lastSlot = menu.getSlot(31);
+        check(lastSlot.getMaxStackSize() == 1 && device.progress(last) > 0, "slot limit or active charge is wrong");
+        check(lastSlot.safeTake(1, 64, viewer).is(Items.RAW_GOLD) && device.progress(last) == 0
+            && device.input().getItem(last).getCount() == 1, "taking the charge lost or duplicated the queued item");
+        check(lastSlot.safeTake(1, 64, viewer).is(Items.RAW_GOLD) && lastSlot.getItem().isEmpty(),
+            "queued item could not be taken");
         System.out.println("MAXIMUM_SMELTERY_CHECK_PASSED: 16x16x256, item rollback, last page and saved heating");
     }
 

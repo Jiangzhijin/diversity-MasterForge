@@ -1,9 +1,6 @@
 {
   "type": "masterforge:melting",
-  "ingredient": [
-    "minecraft:copper_ore",
-    "minecraft:deepslate_copper_ore"
-  ],
+  "ingredient": "#c:ores/copper",
   "result": {
     "id": "masterforge:molten_copper",
     "amount": 288
