@@ -2213,5 +2213,7 @@
   "gui.masterforge.smeltery.capacity_details": "Capacity %s mB\nUsed %s mB\nFree %s mB",
   "gui.masterforge.smeltery.units": "%s: %s blocks, %s ingots, %s nuggets, %s mB",
   "jade.masterforge.casting_cooling": "Cooling remaining: %s ticks",
-  "config.jade.plugin_masterforge.foundry_contents": "Foundry contents"
+  "config.jade.plugin_masterforge.foundry_contents": "Foundry contents",
+  "jade.masterforge.casting_result": "Ready to collect: %s ×%s",
+  "jade.masterforge.casting_empty": "No casting contents"
 }

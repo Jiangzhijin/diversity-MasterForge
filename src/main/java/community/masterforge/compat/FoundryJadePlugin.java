@@ -9,6 +9,7 @@ import community.masterforge.smeltery.SmelteryEntity;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;
+import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.resources.Identifier;
 import snownee.jade.api.BlockAccessor;
 import snownee.jade.api.IBlockComponentProvider;
@@ -39,13 +40,18 @@ public final class FoundryJadePlugin implements IWailaPlugin {
         }
 
         @Override public void appendServerData(CompoundTag data, BlockAccessor accessor) {
-            if(accessor.getBlockEntity() instanceof SmelteryEntity furnace) {
+            var contents = new CompoundTag();
+            if (collectContents(contents, accessor.getBlockEntity())) data.put("masterforge_foundry", contents);
+        }
+
+        private static boolean collectContents(CompoundTag data, BlockEntity entity) {
+            if(entity instanceof SmelteryEntity furnace) {
                 data.putInt("capacity", furnace.capacityMb());
                 for(Metal metal : Metal.values()) {
                     int amount = furnace.amountMb(metal);
                     if(amount > 0) data.putInt(metal.id(), amount);
                 }
-            } else if(accessor.getBlockEntity() instanceof CastingEntity casting) {
+            } else if(entity instanceof CastingEntity casting) {
                 var fluid = casting.visibleRecipeFluid();
                 if(!fluid.isEmpty()) {
                     data.putString("casting_fluid", BuiltInRegistries.FLUID.getKey(fluid.getFluid()).toString());
@@ -54,11 +60,23 @@ public final class FoundryJadePlugin implements IWailaPlugin {
                     data.putInt(casting.liquid().id(), casting.visibleCastingAmount());
                 }
                 data.putInt("cooling", casting.cooling());
+                data.putBoolean("casting", true);
+                if(casting.hasCooledResult()) {
+                    var result = casting.displayedItem();
+                    data.putString("casting_result", BuiltInRegistries.ITEM.getKey(result.getItem()).toString());
+                    data.putInt("casting_result_count", result.getCount());
+                }
+            } else {
+                return false;
             }
+            return true;
         }
 
         @Override public void appendTooltip(ITooltip tooltip, BlockAccessor accessor, IPluginConfig config) {
-            CompoundTag data = accessor.getServerData();
+            var serverContents = accessor.getServerData().getCompound("masterforge_foundry");
+            CompoundTag data = serverContents.orElseGet(CompoundTag::new);
+            // 方块实体已通过 Minecraft 同步，只有客户端安装 Jade 时也能显示。
+            if(serverContents.isEmpty() && !collectContents(data, accessor.getBlockEntity())) return;
             int used = 0;
             for(Metal metal : Metal.values()) {
                 int amount = data.getIntOr(metal.id(), 0);
@@ -77,6 +95,16 @@ public final class FoundryJadePlugin implements IWailaPlugin {
             }
             int cooling = data.getIntOr("cooling", 0);
             if(cooling > 0) tooltip.add(Component.translatable("jade.masterforge.casting_cooling", cooling));
+            int resultCount = data.getIntOr("casting_result_count", 0);
+            if(resultCount > 0) {
+                var resultId = Identifier.tryParse(data.getStringOr("casting_result", ""));
+                if(resultId != null) {
+                    var result = BuiltInRegistries.ITEM.getValue(resultId).getDefaultInstance();
+                    tooltip.add(Component.translatable("jade.masterforge.casting_result", result.getHoverName(), resultCount));
+                }
+            } else if(data.getBooleanOr("casting", false) && used == 0 && amount == 0 && cooling == 0) {
+                tooltip.add(Component.translatable("jade.masterforge.casting_empty"));
+            }
         }
 
         private static Component fluidLine(Component name, int amount) {

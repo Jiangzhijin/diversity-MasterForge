@@ -2231,5 +2231,7 @@
   "gui.masterforge.smeltery.capacity_details": "总容积 %s mB\n已用 %s mB\n空余 %s mB",
   "gui.masterforge.smeltery.units": "%s：%s块%s锭%s粒%s mB",
   "jade.masterforge.casting_cooling": "剩余冷却：%s 刻",
-  "config.jade.plugin_masterforge.foundry_contents": "冶炼与浇铸内容物"
+  "config.jade.plugin_masterforge.foundry_contents": "冶炼与浇铸内容物",
+  "jade.masterforge.casting_result": "待取出 %s ×%s",
+  "jade.masterforge.casting_empty": "当前无浇铸内容物"
 }

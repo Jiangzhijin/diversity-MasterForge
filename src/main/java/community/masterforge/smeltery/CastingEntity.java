@@ -104,7 +104,7 @@ public final class CastingEntity extends BlockEntity {
                 ? TableCastingRecipe.clientAccepts(mold, isBasin()) : recipeFor(mold, FluidResource.EMPTY) != null);
     }
 
-    boolean hasCooledResult() { return !isRemoved() && cooling == 0 && !result.isEmpty(); }
+    public boolean hasCooledResult() { return !isRemoved() && cooling == 0 && !result.isEmpty(); }
 
     public float fill(float partialTick) {
         if(hasPendingFluid()) return Math.min(1F, intake.getAmountAsInt(0) / (float)Math.max(1, targetVolume));
