@@ -2215,5 +2215,6 @@
   "jade.masterforge.casting_cooling": "Cooling remaining: %s ticks",
   "config.jade.plugin_masterforge.foundry_contents": "Foundry contents",
   "jade.masterforge.casting_result": "Ready to collect: %s ×%s",
-  "jade.masterforge.casting_empty": "No casting contents"
+  "jade.masterforge.casting_empty": "No casting contents",
+  "jade.masterforge.smeltery_capacity": "Capacity %s mB · Used %s mB · Free %s mB"
 }

@@ -24,19 +24,49 @@ import snownee.jade.api.config.IPluginConfig;
 @WailaPlugin
 public final class FoundryJadePlugin implements IWailaPlugin {
     @Override public void register(IWailaCommonRegistration registration) {
-        registration.registerBlockDataProvider(Contents.INSTANCE, SmelteryEntity.class);
-        registration.registerBlockDataProvider(Contents.INSTANCE, CastingEntity.class);
+        registration.registerBlockDataProvider(ServerContents.INSTANCE, SmelteryEntity.class);
+        registration.registerBlockDataProvider(ServerContents.INSTANCE, CastingEntity.class);
     }
 
     @Override public void registerClient(IWailaClientRegistration registration) {
-        registration.registerBlockComponent(Contents.INSTANCE, FoundryBlock.class);
+        registration.registerBlockComponent(ClientContents.INSTANCE, FoundryBlock.class);
     }
 
-    private enum Contents implements IBlockComponentProvider, IServerDataProvider<BlockAccessor> {
+    private static final Identifier UID = Identifier.fromNamespaceAndPath(MasterForge.MOD_ID, "foundry_contents");
+
+    private static boolean collectContents(CompoundTag data, BlockEntity entity) {
+        if(entity instanceof SmelteryEntity furnace) {
+            data.putInt("capacity", furnace.capacityMb());
+            for(Metal metal : Metal.values()) {
+                int amount = furnace.amountMb(metal);
+                if(amount > 0) data.putInt(metal.id(), amount);
+            }
+        } else if(entity instanceof CastingEntity casting) {
+            var fluid = casting.visibleRecipeFluid();
+            if(!fluid.isEmpty()) {
+                data.putString("casting_fluid", BuiltInRegistries.FLUID.getKey(fluid.getFluid()).toString());
+                data.putInt("casting_amount", fluid.getAmount());
+            } else if(casting.liquid() != null) {
+                data.putInt(casting.liquid().id(), casting.visibleCastingAmount());
+            }
+            data.putInt("cooling", casting.cooling());
+            data.putBoolean("casting", true);
+            if(casting.hasCooledResult()) {
+                var result = casting.displayedItem();
+                data.putString("casting_result", BuiltInRegistries.ITEM.getKey(result.getItem()).toString());
+                data.putInt("casting_result_count", result.getCount());
+            }
+        } else {
+            return false;
+        }
+        return true;
+    }
+
+    private enum ServerContents implements IServerDataProvider<BlockAccessor> {
         INSTANCE;
 
         @Override public Identifier getUid() {
-            return Identifier.fromNamespaceAndPath(MasterForge.MOD_ID, "foundry_contents");
+            return UID;
         }
 
         @Override public void appendServerData(CompoundTag data, BlockAccessor accessor) {
@@ -44,32 +74,13 @@ public final class FoundryJadePlugin implements IWailaPlugin {
             if (collectContents(contents, accessor.getBlockEntity())) data.put("masterforge_foundry", contents);
         }
 
-        private static boolean collectContents(CompoundTag data, BlockEntity entity) {
-            if(entity instanceof SmelteryEntity furnace) {
-                data.putInt("capacity", furnace.capacityMb());
-                for(Metal metal : Metal.values()) {
-                    int amount = furnace.amountMb(metal);
-                    if(amount > 0) data.putInt(metal.id(), amount);
-                }
-            } else if(entity instanceof CastingEntity casting) {
-                var fluid = casting.visibleRecipeFluid();
-                if(!fluid.isEmpty()) {
-                    data.putString("casting_fluid", BuiltInRegistries.FLUID.getKey(fluid.getFluid()).toString());
-                    data.putInt("casting_amount", fluid.getAmount());
-                } else if(casting.liquid() != null) {
-                    data.putInt(casting.liquid().id(), casting.visibleCastingAmount());
-                }
-                data.putInt("cooling", casting.cooling());
-                data.putBoolean("casting", true);
-                if(casting.hasCooledResult()) {
-                    var result = casting.displayedItem();
-                    data.putString("casting_result", BuiltInRegistries.ITEM.getKey(result.getItem()).toString());
-                    data.putInt("casting_result_count", result.getCount());
-                }
-            } else {
-                return false;
-            }
-            return true;
+    }
+
+    private enum ClientContents implements IBlockComponentProvider {
+        INSTANCE;
+
+        @Override public Identifier getUid() {
+            return UID;
         }
 
         @Override public void appendTooltip(ITooltip tooltip, BlockAccessor accessor, IPluginConfig config) {
@@ -85,7 +96,7 @@ public final class FoundryJadePlugin implements IWailaPlugin {
                 tooltip.add(fluidLine(MoltenFluids.source(metal).getFluidType().getDescription(), amount));
             }
             int capacity = data.getIntOr("capacity", 0);
-            if(capacity > 0) tooltip.add(Component.translatable("gui.masterforge.smeltery.capacity_details",
+            if(capacity > 0) tooltip.add(Component.translatable("jade.masterforge.smeltery_capacity",
                 capacity, used, Math.max(0, capacity - used)));
             Identifier id = Identifier.tryParse(data.getStringOr("casting_fluid", ""));
             int amount = data.getIntOr("casting_amount", 0);
